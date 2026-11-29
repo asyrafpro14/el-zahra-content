@@ -7,7 +7,8 @@ def sil(f):
     e = subprocess.run(["ffmpeg", "-i", f, "-af", "silencedetect=noise=-38dB:d=0.12", "-f", "null", "-"], capture_output=True, text=True).stderr
     return list(zip([float(x) for x in re.findall(r"silence_start: ([\d.]+)", e)], [float(x) for x in re.findall(r"silence_end: ([\d.]+)", e)]))
 def dur(f): return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]))
-if os.environ.get("SRC_C"): SRC["c"] = os.environ["SRC_C"]   # rakaman ketiga dan seterusnya: SRC_C=<c.mp3> (a dan b boleh diisi "-")
+for k in "cdefgh":   # rakaman ketiga dan seterusnya: SRC_C=<c.mp3>, SRC_D=<d.mp3> ... (a dan b boleh diisi "-")
+    if os.environ.get("SRC_" + k.upper()): SRC[k] = os.environ["SRC_" + k.upper()]
 SRC = {k: v for k, v in SRC.items() if os.path.exists(v)}; SIL = {k: sil(v) for k, v in SRC.items()}; DUR = {k: dur(v) for k, v in SRC.items()}
 def snap(src, t, last=False):
     # jeda senyap paling hampir dengan sempadan t (dalam 0.6 s); pulangkan (tamat klip sebelum, mula klip selepas)

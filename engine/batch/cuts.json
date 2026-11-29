@@ -148,5 +148,35 @@
   "start": 121.065,
   "end": 143.36,
   "pad": 0.25
+ },
+ "sirah-pembinaan-masjid-nabawi": {
+  "src": "d",
+  "start": 0.0,
+  "end": 44.56,
+  "pad": 0.25
+ },
+ "tips-umrah-musim-sejuk": {
+  "src": "d",
+  "start": 44.56,
+  "end": 69.04,
+  "pad": 0.25
+ },
+ "ziarah-baqi": {
+  "src": "d",
+  "start": 69.04,
+  "end": 101.96,
+  "pad": 0.25
+ },
+ "syarat-sah-tawaf": {
+  "src": "d",
+  "start": 101.96,
+  "end": 129.32,
+  "pad": 0.25
+ },
+ "tips-solat-jenazah-tanah-suci": {
+  "src": "d",
+  "start": 129.32,
+  "end": 166.6,
+  "pad": 0.25
  }
 }
