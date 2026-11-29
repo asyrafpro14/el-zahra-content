@@ -629,6 +629,182 @@
    ],
    "disemak_oleh": "Zaid",
    "nota_semakan": "Semakan Zaid 26 Nov (AI, bukan asatizah bertauliah). LULUS. Asyraf sudah OK gaya dan audio versi 2 (25 Nov). Fakta disahkan semula hari ini: Abrahah penguasa di Yaman, tentera bergajah untuk meruntuhkan Kaabah, unta Abdul Muttalib dirampas, 'datuk Nabi', ucapan 'aku pemilik unta, Kaabah ada Pemiliknya', penduduk ke bukit, Nabi lahir pada Tahun Gajah (Islamweb, NU); burung berbondong-bondong dan batu daripada tanah yang dibakar, Surah Al-Fil surah ke-105 (terjemahan Kemenag di liputan6 dan tafsirweb, NU tafsir, Jalalayn). Had: Tafsir Ibn Kathir di quran.com dan buletin JAKIM tidak dapat dibuka hari ini (dibaca Zaid pada 25 Nov). Semakan shot pada frame sebenar resolusi penuh (13 imej, 2 klip; klip gajah disemak pada 10 titik masa dengan zum): tiada mata, hidung atau mulut kelihatan pada mana-mana watak (tentera berpenutup muka atau dalam bayang, Abrahah dan pengawal muka gelap sepenuhnya, penduduk dari belakang); Abdul Muttalib dari belakang dan tangan sahaja; Nabi TIDAK digambarkan (babak kelahiran hanya pemandangan kota). Babak Masjidil Haram hari ini ialah imej pegun, tiada arah tawaf digambarkan. Label ilustrasi dan kad Follow ada. Nota: semakan muka dibuat oleh AI pada frame sampel; Asyraf sudah tonton video penuh."
+  },
+  {
+   "slug": "el-zahra-tips-umrah-musim-sejuk",
+   "tajuk": "3 persediaan umrah pada musim sejuk",
+   "file": "videos/el-zahra-tips-umrah-musim-sejuk.mp4",
+   "status": "sedia",
+   "gaya": "3d-low-poly-tips",
+   "caption": "Umrah pada hujung tahun? Malam dan awal pagi di Madinah boleh jadi sejuk. Tiga persediaan: baju panas yang nipis untuk solat Subuh dan Isyak, pelembap kulit dan bibir tanpa wangian kerana udaranya kering, dan minum air dengan kerap walaupun tidak terasa dahaga.\n\nSimpan video ini sebelum anda berkemas.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#tipsumrah #umrah #elzahratravel #madinah",
+   "dibuat": "2026-11-29",
+   "jenis": "tips",
+   "sumber": [
+    "https://climatestotravel.com/climate/saudi-arabia/medina",
+    "https://www.detik.com/hikmah/haji-dan-umrah/d-8272954/tips-umrah-di-musim-dingin-panduan-lengkap-persiapan-hingga-perkiraan-cuaca"
+   ],
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "Skrip lulus Zaid 25 Nov (sumber dibuka sendiri, lihat skrip/2026-11-25.md); dirakam 29 Nov tanpa ubah teks. Bukan fakta agama; angka suhu sengaja tidak disebut. | Semakan akhir Zaid 29 Nov pada fail sebenar: suara sepadan dengan skrip yang diluluskan (transkrip ElevenLabs sama perkataan demi perkataan), dipotong pada jeda senyap, tiada manusia atau muka, Nabi tidak digambarkan, label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, caption ada baris Follow."
+  },
+  {
+   "slug": "el-zahra-syarat-sah-tawaf",
+   "tajuk": "3 syarat sah tawaf yang perlu dijaga",
+   "file": "videos/el-zahra-syarat-sah-tawaf.mp4",
+   "status": "sedia",
+   "gaya": "3d-low-poly-tips",
+   "caption": "Antara syarat sah tawaf yang perlu dijaga: suci daripada hadas dan menutup aurat, Kaabah sentiasa di sebelah kiri anda dengan bermula dan berakhir di sudut Hajarul Aswad, dan cukup tujuh pusingan dengan yakin di luar Hijr Ismail.\n\nIni sebahagian daripada syarat sah tawaf. Rujuk mutawwif anda untuk situasi khusus. Simpan video ini sebelum umrah anda.\n\nIlustrasi sahaja, bukan skala sebenar.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#umrah #tawaf #elzahratravel #panduanumrah",
+   "dibuat": "2026-11-29",
+   "jenis": "pantang-larang",
+   "sumber": [
+    "https://tabunghaji.gov.my/sites/default/kah/NOTA%20KAH%201446H%20_%20M10%20(1)_0.pdf",
+    "https://tabunghaji.gov.my/sites/default/kah/TH-NOTA%20KAH%201446H%20_%20M3.pdf",
+    "https://nu.or.id/syariah/sembilan-syarat-tawaf-yang-harus-dipenuhi-59Gg3"
+   ],
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "Skrip lulus Zaid 25 Nov (sumber dibuka sendiri, lihat skrip/2026-11-25.md); dirakam 29 Nov tanpa ubah teks. Frame: tawaf mesti lawan arah jam (kod tips_batch `ang = ph + t * ...` tidak diubah). | Semakan akhir Zaid 29 Nov pada fail sebenar: suara sepadan dengan skrip yang diluluskan (transkrip ElevenLabs sama perkataan demi perkataan), dipotong pada jeda senyap, tiada manusia atau muka, Nabi tidak digambarkan, label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, caption ada baris Follow. Tawaf lawan arah jam: kod `ang = ph + t * ...` dalam tips_batch tidak diubah (sama seperti yang diukur Zaid pada frame 26 Nov)."
+  },
+  {
+   "slug": "el-zahra-tips-barang-hilang",
+   "tajuk": "3 tips jika barang tercicir di Masjidil Haram",
+   "file": "videos/el-zahra-tips-barang-hilang.mp4",
+   "status": "sedia",
+   "gaya": "3d-low-poly-tips",
+   "caption": "Barang tercicir di Masjidil Haram? Bawa beg kecil sahaja dan jangan tinggalkan barang di tempat solat. Jika barang hilang, Masjidil Haram ada pejabat barang hilang. Jika anda terjumpa barang, serahkan kepada petugas keselamatan.\n\nSimpan video ini, dan kongsikan kepada rombongan anda.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#tipsumrah #umrah #elzahratravel #masjidilharam",
+   "dibuat": "2026-11-29",
+   "jenis": "tips",
+   "sumber": [
+    "https://sabq.org/article/i93JNmv",
+    "https://saudilifeguide.com/lost-items-at-the-grand-mosque/",
+    "https://says.com/my/seismik/barang-hilang-ketika-buat-haji-umrah-ini-lokasi-yang-korang-kena-singgah-nak-cari-balik"
+   ],
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "Semakan skrip Zaid 29 Nov. Disahkan: pejabat barang hilang wujud di Masjidil Haram, dan barang yang dijumpai diserahkan kepada pejabat itu atau petugas keselamatan (Sabq memetik Kementerian Haji dan Umrah, Ogos 2026; Saudi Life Guide; SAYS). Lokasi pejabat, nombor telefon dan syarat dokumen SENGAJA tidak disebut kerana sumber bercanggah. | Semakan akhir Zaid 29 Nov pada fail sebenar: suara sepadan dengan skrip yang diluluskan (transkrip ElevenLabs sama perkataan demi perkataan), dipotong pada jeda senyap, tiada manusia atau muka, Nabi tidak digambarkan, label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, caption ada baris Follow. Tawaf lawan arah jam: kod `ang = ph + t * ...` dalam tips_batch tidak diubah (sama seperti yang diukur Zaid pada frame 26 Nov)."
+  },
+  {
+   "slug": "el-zahra-ziarah-baqi",
+   "tajuk": "Baqi': perkuburan yang diziarahi Rasulullah",
+   "file": "videos/el-zahra-ziarah-baqi.mp4",
+   "status": "sedia",
+   "gaya": "3d-low-poly-tips",
+   "caption": "Berhampiran Masjid Nabawi terletak Baqi', perkuburan yang menempatkan ramai sahabat, termasuk Saidina Uthman bin Affan, serta ahli keluarga Rasulullah SAW. Menurut hadis riwayat Muslim, Baginda keluar ke Baqi' pada hujung malam, memberi salam dan mendoakan keampunan untuk penghuninya.\n\nJika berpeluang, berilah salam dan doakan mereka. Rujuk mutawwif anda tentang waktu ziarah.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#ziarahmadinah #baqi #umrah #elzahratravel",
+   "dibuat": "2026-11-29",
+   "jenis": "ziarah",
+   "sumber": [
+    "https://sunnah.com/muslim:974",
+    "https://saudipedia.com/en/al-baqi-cemetery",
+    "https://www.utusan.com.my/premium/2023/01/tokoh-perkuburan-al-baqi-yang-kurang-diketahui/"
+   ],
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "Skrip lulus Zaid 25 Nov (sumber dibuka sendiri, lihat skrip/2026-11-25.md); dirakam 29 Nov tanpa ubah teks. Bilangan sahabat dan jarak tepat sengaja digugurkan. | Semakan akhir Zaid 29 Nov pada fail sebenar: suara sepadan dengan skrip yang diluluskan (transkrip ElevenLabs sama perkataan demi perkataan), dipotong pada jeda senyap, tiada manusia atau muka, Nabi tidak digambarkan, label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, caption ada baris Follow."
+  },
+  {
+   "slug": "el-zahra-sirah-pembinaan-masjid-nabawi",
+   "tajuk": "Masjid Nabawi: bermula di tempat unta berhenti",
+   "file": "videos/el-zahra-sirah-pembinaan-masjid-nabawi.mp4",
+   "status": "sedia",
+   "gaya": "3d-low-poly",
+   "caption": "Selepas hijrah, unta Rasulullah SAW berhenti dan berlutut di sebuah tanah lapang tempat menjemur kurma, milik dua anak yatim bernama Sahl dan Suhail. Mereka mahu menghadiahkan tanah itu, tetapi Baginda tetap membayar harganya. Di situlah Masjid Nabawi dibina: dinding bata tanah, tiang batang kurma, bumbung pelepah kurma. Baginda sendiri turut mengangkat bata bersama para sahabat.\n\nHari ini, anda boleh bersolat di tapak yang sama. Pengajarannya: kerja besar bermula dengan sederhana, dan pemimpin turun bekerja bersama.\n\nIlustrasi sahaja, bukan skala sebenar.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#sirah #masjidnabawi #madinah #umrah #elzahratravel",
+   "dibuat": "2026-11-29",
+   "jenis": "sirah",
+   "sumber": [
+    "https://sunnah.com/bukhari:3906",
+    "https://nu.or.id/sirah-nabawiyah/masjid-nabawi-berdiri-di-atas-bekas-tanah-milik-anak-yatim-djriq",
+    "https://nu.or.id/sirah-nabawiyah/masjid-nabawi-di-era-nabi-muhammad-saw-AJkHq",
+    "https://islamicportal.co.uk/wp-content/uploads/2018/04/Seerah-Series-Part-12-The-History-of-Al-Masjid-al-Nabawi-Presentation-Notes.pdf",
+    "https://questionsonislam.com/node/21980",
+    "https://www.utusan.com.my/gaya/2025/12/sejarah-pembinaan-masjid-nabawi/"
+   ],
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "Semakan skrip Zaid 29 Nov (AI, bukan asatizah bertauliah). LULUS DENGAN PINDAAN sebelum rakaman: (1) ayat asal berhenti pada 'kami hadiahkan sahaja' dan memberi gambaran tanah diterima percuma; diganti 'Mereka mahu menghadiahkan tanah itu, tetapi Baginda tetap membayar harganya' (NU djriq: dibayar harga sewajarnya; Seerah Series: 'did not accept this, instead he purchased'; Questions on Islam: purchased; jumlah harga digugurkan kerana sumber bercanggah). (2) 'masjid yang sama' ditukar 'tapak yang sama'. Disahkan: unta berlutut di tempat menjemur kurma milik dua anak yatim Sahl dan Suhail (Bukhari 3906, NU, Seerah Series, QoI); bahan binaan (NU AJkHq, Seerah Series, Utusan; QoI kata tiada bumbung, pandangan minoriti); Baginda mengangkat bata (Bukhari 3906, Seerah Series, QoI). Visual: tiada manusia, tiada unta (tempat berhenti ditanda cahaya), bata bergerak sendiri, Nabi tidak digambarkan. | Semakan akhir Zaid 29 Nov pada fail sebenar: suara sepadan dengan skrip yang diluluskan (transkrip ElevenLabs sama perkataan demi perkataan), dipotong pada jeda senyap, tiada manusia atau muka, Nabi tidak digambarkan, label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, caption ada baris Follow."
+  },
+  {
+   "slug": "el-zahra-tips-air-zamzam",
+   "tajuk": "Air zamzam: 3 perkara untuk anda tahu",
+   "file": "videos/el-zahra-tips-air-zamzam.mp4",
+   "status": "sedia",
+   "gaya": "3d-low-poly-tips",
+   "caption": "Air zamzam disediakan untuk jemaah di Masjidil Haram dan Masjid Nabawi. Dalam hadis riwayat Muslim, Rasulullah SAW menyebut air zamzam itu berkat, dan makanan yang mengenyangkan. Ambil secukupnya, dan jangan membazir.\n\nSimpan video ini sebelum umrah anda.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#tipsumrah #zamzam #umrah #elzahratravel",
+   "dibuat": "2026-11-29",
+   "jenis": "tips",
+   "sumber": [
+    "https://islamqa.info/en/answers/6383",
+    "https://abdurrahman.org/2014/01/22/zamzam-authentic-hadeeth",
+    "https://saudigazette.com.sa/article/652357/SAUDI-ARABIA/Haram-Authority-boosts-Zamzam-hygiene-efforts-at-Prophets-Mosque-for-Hajj-2025",
+    "https://gulfnews.com/world/gulf/saudi/saudi-arabia-over-30000-zamzam-water-containers-distributed-at-the-grand-mosque-1.94922790"
+   ],
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "Semakan skrip Zaid 29 Nov. Disahkan: hadis 'ia berkat, ia makanan yang mengenyangkan' Sahih Muslim 2473 (IslamQA, Ibn Baz di abdurrahman.org). Tambahan 'dan penawar penyakit' riwayat lain, SENGAJA tidak disebut. Bekas zamzam di Masjid Nabawi (Saudi Gazette 2025) dan Masjidil Haram (Gulf News 2023). Hadis 'zamzam untuk apa diniatkan' tidak digunakan (status diperselisihkan). Cadangan 'bawa pulang ikut syarat penerbangan' digugurkan kerana tidak disahkan. | Semakan akhir Zaid 29 Nov pada fail sebenar: suara sepadan dengan skrip yang diluluskan (transkrip ElevenLabs sama perkataan demi perkataan), dipotong pada jeda senyap, tiada manusia atau muka, Nabi tidak digambarkan, label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, caption ada baris Follow. Tawaf lawan arah jam: kod `ang = ph + t * ...` dalam tips_batch tidak diubah (sama seperti yang diukur Zaid pada frame 26 Nov)."
+  },
+  {
+   "slug": "el-zahra-wajib-umrah",
+   "tajuk": "Wajib umrah: 2 perkara selain rukun",
+   "file": "videos/el-zahra-wajib-umrah.mp4",
+   "status": "sedia",
+   "gaya": "3d-low-poly-tips",
+   "caption": "Selain lima rukun, umrah juga ada perkara wajib. Menurut nota Tabung Haji, wajib umrah ada dua: berniat ihram di miqat, dan meninggalkan larangan ihram sehingga selesai umrah. Melanggar perkara wajib boleh dikenakan dam, mengikut keadaan.\n\nRujuk mutawwif anda untuk situasi khusus. Simpan video ini sebelum umrah anda.\n\nIlustrasi sahaja, bukan skala sebenar.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#umrah #panduanumrah #elzahratravel #miqat",
+   "dibuat": "2026-11-29",
+   "jenis": "pantang-larang",
+   "sumber": [
+    "https://tabunghaji.gov.my/sites/default/kah/NOTA%20KAH%201446H%20_%20M10%20(1)_0.pdf",
+    "https://tabunghaji.gov.my/sites/default/kah/TH-NOTA%20KAH%201446H%20_%20M5.pdf",
+    "https://nu.or.id/syariah/wajib-umrah-mulai-ihram-dari-miqat-sampai-menjauhkan-larangan-A6931",
+    "https://www.nu.or.id/nasional/keutamaan-umrah-amalan-wajib-hingga-sunnah-muakkadnya-c4pb1"
+   ],
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "Semakan skrip Zaid 29 Nov. Dua wajib umrah ikut nota Tabung Haji M10 ('Niat ihram umrah di miqat', 'Meninggalkan perkara larangan semasa dalam ihram'), disokong NU (Utsman bin Yahya). Ada pandangan yang mengira satu wajib sahaja (Imam Nawawi dalam NU), jadi skrip menyandarkan kiraan kepada 'nota Tabung Haji'. Ayat asal 'jika wajib ditinggalkan, umrah sah tetapi dikenakan dam' DIGUGURKAN kerana tidak dinyatakan untuk umrah dalam sumber, dan dam bergantung pada keadaan (sengaja atau jahil); diganti 'boleh dikenakan dam, mengikut keadaan' (TH M5: sebab dam termasuk meninggalkan wajib haji dan umrah; TH M10). Penutup 'Rujuk mutawwif' ada. | Semakan akhir Zaid 29 Nov pada fail sebenar: suara sepadan dengan skrip yang diluluskan (transkrip ElevenLabs sama perkataan demi perkataan), dipotong pada jeda senyap, tiada manusia atau muka, Nabi tidak digambarkan, label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, caption ada baris Follow."
+  },
+  {
+   "slug": "el-zahra-tips-solat-jenazah-tanah-suci",
+   "tajuk": "Solat jenazah di Tanah Suci: 3 perkara",
+   "file": "videos/el-zahra-tips-solat-jenazah-tanah-suci.mp4",
+   "status": "sedia",
+   "gaya": "3d-low-poly-tips",
+   "caption": "Di Masjidil Haram dan Masjid Nabawi, solat jenazah kerap didirikan selepas solat fardu. Ia ada empat takbir, tanpa rukuk dan sujud: Al-Fatihah, selawat, doa untuk jenazah, kemudian salam. Sesiapa yang menghadiri jenazah sehingga disolatkan, baginya ganjaran satu qirat (hadis riwayat Muslim).\n\nBelajar sebelum berlepas. Rujuk mutawwif anda untuk situasi khusus.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#tipsumrah #umrah #elzahratravel #solatjenazah",
+   "dibuat": "2026-11-29",
+   "jenis": "tips",
+   "sumber": [
+    "https://www.muftiselangor.gov.my/2026/02/20/104-taudhih-al-hukmi-tatacara-masbuq-bagi-solat-jenazah/",
+    "https://ciri.islam.gov.my/img/upload/lampiran/panduan_pengurusan_solat_jenazah_ghaib.pdf",
+    "https://risala.prh.gov.sa/storage/contents/273/ms_ahkamjanaiz.pdf"
+   ],
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "Skrip lulus Zaid 25 Nov (sumber dibuka sendiri, lihat skrip/2026-11-25.md); dirakam 29 Nov tanpa ubah teks. Khilaf (salam sekali atau dua, doa selepas takbir keempat) tidak disentuh; ayat 'Rujuk mutawwif' ada dalam suara dan caption. | Semakan akhir Zaid 29 Nov pada fail sebenar: suara sepadan dengan skrip yang diluluskan (transkrip ElevenLabs sama perkataan demi perkataan), dipotong pada jeda senyap, tiada manusia atau muka, Nabi tidak digambarkan, label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, caption ada baris Follow. Tawaf lawan arah jam: kod `ang = ph + t * ...` dalam tips_batch tidak diubah (sama seperti yang diukur Zaid pada frame 26 Nov)."
+  },
+  {
+   "slug": "el-zahra-ziarah-jabal-uhud",
+   "tajuk": "Jabal Uhud: gunung yang dicintai Rasulullah",
+   "file": "videos/el-zahra-ziarah-jabal-uhud.mp4",
+   "status": "sedia",
+   "gaya": "3d-low-poly-tips",
+   "caption": "Jabal Uhud, berhampiran kota Madinah. Rasulullah SAW bersabda: ini gunung yang mencintai kami, dan kami mencintainya (hadis riwayat Bukhari). Di kawasan ini dimakamkan para syuhada Perang Uhud, termasuk Saidina Hamzah.\n\nSimpan video ini untuk ziarah Madinah anda.\n\nIlustrasi sahaja, bukan skala sebenar.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#ziarahmadinah #jabaluhud #umrah #elzahratravel",
+   "dibuat": "2026-11-29",
+   "jenis": "ziarah",
+   "sumber": [
+    "https://sunnah.com/bukhari:4083",
+    "https://www.muftiwp.gov.my/en/artikel/irsyad-al-hadith/2232-irsyad-al-hadith-235-uhud-the-beloved-hill",
+    "https://nu.or.id/internasional/ziarah-ke-makam-sayyidina-hamzah-dan-para-syuhada-di-jabal-uhud-pkcgG",
+    "https://www.detik.com/hikmah/khazanah/d-7048914/jabal-uhud-gunung-bersejarah-yang-jadi-tempat-ziarah"
+   ],
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "Semakan skrip Zaid 29 Nov. Hadis disahkan Bukhari 4083 dan Mufti WP (Irsyad al-Hadith 235, Bukhari 3367 dan 4422). Atribusi kepada Muslim TIDAK disahkan (halaman tidak dapat dibuka), jadi skrip sebut 'riwayat Bukhari' sahaja. 'Di utara Madinah' ditukar 'berhampiran kota Madinah' (arah hanya dalam satu sumber). Syuhada Uhud termasuk Hamzah dimakamkan di kawasan itu (NU 2025, detik, NU 2010); kedudukan TEPAT kubur Hamzah tidak pasti (NU 2010), jadi skrip tidak menunjuk kubur tertentu. Visual: PRESET baru uhud, makam hanya pagar dan batu nisan rendah, tiada manusia. | Semakan akhir Zaid 29 Nov pada fail sebenar: suara sepadan dengan skrip yang diluluskan (transkrip ElevenLabs sama perkataan demi perkataan), dipotong pada jeda senyap, tiada manusia atau muka, Nabi tidak digambarkan, label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, caption ada baris Follow."
+  },
+  {
+   "slug": "el-zahra-adab-masuk-masjid",
+   "tajuk": "3 adab ketika memasuki Masjid Nabawi",
+   "file": "videos/el-zahra-adab-masuk-masjid.mp4",
+   "status": "sedia",
+   "gaya": "3d-low-poly-tips",
+   "caption": "Tiga adab ketika memasuki Masjid Nabawi: dahulukan kaki kanan, baca doa masuk masjid memohon dibukakan pintu rahmat, dan sebelum duduk, solat sunat tahiyatul masjid dua rakaat. Amalkan di setiap masjid.\n\nSimpan video ini, dan kongsikan kepada rombongan anda.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#adab #masjidnabawi #umrah #elzahratravel",
+   "dibuat": "2026-11-29",
+   "jenis": "adab",
+   "sumber": [
+    "https://nu.or.id/doa/doa-masuk-masjid-daNUL",
+    "https://www.detik.com/hikmah/khazanah/d-8114917/tata-cara-masuk-masjid-dan-doa-yang-dianjurkan-nabi",
+    "https://www.orami.co.id/magazine/tahiyatul-masjid",
+    "https://hadeethenc.com/id/browse/hadith/65418"
+   ],
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "Semakan skrip Zaid 29 Nov. Tiga adab disahkan sebagai amalan yang dianjurkan (NU, detik, Orami, HadeethEnc). Atribusi hadis untuk doa masuk masjid BERCANGGAH antara sumber (Muslim lawan Ibnu Majah) dan nombor hadis tahiyatul masjid tidak disahkan, jadi SEMUA sebutan perawi digugurkan daripada skrip; lafaz doa tidak dibaca, hanya maksud 'memohon dibukakan pintu rahmat'. | Semakan akhir Zaid 29 Nov pada fail sebenar: suara sepadan dengan skrip yang diluluskan (transkrip ElevenLabs sama perkataan demi perkataan), dipotong pada jeda senyap, tiada manusia atau muka, Nabi tidak digambarkan, label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, caption ada baris Follow."
   }
  ]
 }
