@@ -150,33 +150,63 @@
   "pad": 0.25
  },
  "sirah-pembinaan-masjid-nabawi": {
-  "src": "d",
+  "src": "e",
   "start": 0.0,
-  "end": 44.56,
+  "end": 49.94,
   "pad": 0.25
  },
  "tips-umrah-musim-sejuk": {
-  "src": "d",
-  "start": 44.56,
-  "end": 69.04,
-  "pad": 0.25
- },
- "ziarah-baqi": {
-  "src": "d",
-  "start": 69.04,
-  "end": 101.96,
-  "pad": 0.25
- },
- "syarat-sah-tawaf": {
-  "src": "d",
-  "start": 101.96,
-  "end": 129.32,
+  "src": "e",
+  "start": 49.94,
+  "end": 74.52,
   "pad": 0.25
  },
  "tips-solat-jenazah-tanah-suci": {
-  "src": "d",
-  "start": 129.32,
-  "end": 166.6,
+  "src": "e",
+  "start": 74.52,
+  "end": 110.92,
+  "pad": 0.25
+ },
+ "syarat-sah-tawaf": {
+  "src": "e",
+  "start": 110.92,
+  "end": 137.12,
+  "pad": 0.25
+ },
+ "ziarah-baqi": {
+  "src": "e",
+  "start": 137.12,
+  "end": 168.76,
+  "pad": 0.25
+ },
+ "tips-barang-hilang": {
+  "src": "e",
+  "start": 168.76,
+  "end": 192.4,
+  "pad": 0.25
+ },
+ "tips-air-zamzam": {
+  "src": "e",
+  "start": 192.4,
+  "end": 218.08,
+  "pad": 0.25
+ },
+ "wajib-umrah": {
+  "src": "e",
+  "start": 218.08,
+  "end": 241.12,
+  "pad": 0.25
+ },
+ "ziarah-jabal-uhud": {
+  "src": "e",
+  "start": 241.12,
+  "end": 266.18,
+  "pad": 0.25
+ },
+ "adab-masuk-masjid": {
+  "src": "e",
+  "start": 266.18,
+  "end": 288.6,
   "pad": 0.25
  }
 }

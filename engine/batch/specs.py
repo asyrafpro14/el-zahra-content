@@ -93,3 +93,20 @@ add("syarat-sah-tawaf", "pantang-larang", "haram", "3 syarat sah tawaf yang perl
 add("ziarah-baqi", "ziarah", "madinah", "Baqi': perkuburan yang diziarahi Rasulullah", "BAQI', MADINAH", ["Perkuburan ", "Baqi'"], "Beri salam dan doakan mereka",
     ["Makam ramai sahabat", "Diziarahi Rasulullah", "Beri salam dan doakan"],
     [["Berhampiran Masjid Nabawi,", "ada sebuah perkuburan", "yang diziarahi Rasulullah."], ["Inilah Baqi'.", "Di sini dimakamkan ramai sahabat,", "termasuk Saidina Uthman bin Affan,", "serta ahli keluarga Baginda."], ["Menurut hadis riwayat Muslim,", "Baginda keluar ke Baqi' pada hujung malam,", "memberi salam,", "dan mendoakan keampunan untuk penghuninya."], ["Jika berpeluang,", "berilah salam dan doakan mereka."], ["#Rujuk mutawwif anda tentang waktu ziarah.", "Simpan video ini untuk ziarah Madinah anda."]])
+
+# Batch 2026-11-29 (skrip/2026-11-29.md). Disemak Zaid 29 Nov sebelum rakaman.
+add("tips-barang-hilang", "tips", "haram", "3 tips jika barang tercicir di Masjidil Haram", "BARANG TERCICIR DI MASJIDIL HARAM?", ["Barang ", "tercicir?"], "Kongsikan kepada rombongan anda",
+    ["Beg kecil, jangan tinggal barang", "Ada pejabat barang hilang", "Terjumpa barang? Serah kepada petugas"],
+    [["Barang tercicir di Masjidil Haram?", "Tiga tips untuk anda."], ["Satu: bawa beg kecil sahaja,", "dan jangan tinggalkan barang di tempat solat."], ["Dua: jika barang hilang,", "Masjidil Haram ada pejabat barang hilang."], ["Tiga: jika anda terjumpa barang,", "serahkan kepada petugas keselamatan."], ["#Simpan video ini, dan kongsikan kepada rombongan anda."]])
+add("tips-air-zamzam", "tips", "haram", "Air zamzam: 3 perkara untuk anda tahu", "AIR ZAMZAM: 3 PERKARA", ["Air ", "zamzam"], "Simpan sebelum umrah anda",
+    ["Disediakan di kedua-dua masjid", "Hadis Muslim: berkat, mengenyangkan", "Ambil secukupnya, jangan membazir"],
+    [["Air zamzam di Tanah Suci.", "Tiga perkara untuk anda tahu."], ["Satu: air zamzam disediakan untuk jemaah", "di Masjidil Haram dan Masjid Nabawi."], ["Dua: dalam hadis riwayat Muslim,", "Rasulullah menyebut air zamzam itu berkat,", "dan makanan yang mengenyangkan."], ["Tiga: ambil secukupnya,", "dan jangan membazir."], ["#Simpan video ini sebelum umrah anda."]])
+add("wajib-umrah", "pantang-larang", "birali", "Wajib umrah: 2 perkara selain rukun", "WAJIB UMRAH: 2 PERKARA", ["Selain rukun, ", "ada wajib"], M,
+    ["Niat ihram di miqat", "Tinggalkan larangan ihram", "Langgar wajib: boleh dikenakan dam"],
+    [["Selain lima rukun,", "umrah juga ada perkara wajib.", "Menurut nota Tabung Haji, ada dua."], ["Satu: berniat ihram di miqat."], ["Dua: meninggalkan larangan ihram,", "sehingga selesai umrah."], ["Melanggar perkara wajib", "boleh dikenakan dam,", "mengikut keadaan."], ["#Simpan video ini. Rujuk mutawwif anda untuk situasi khusus."]])
+add("ziarah-jabal-uhud", "ziarah", "uhud", "Jabal Uhud: gunung yang dicintai Rasulullah", "JABAL UHUD", ["Gunung yang ", "mencintai kami"], "Simpan untuk ziarah Madinah anda",
+    ["Jabal Uhud, berhampiran Madinah", "Hadis Bukhari: gunung yang dicintai", "Makam para syuhada Uhud"],
+    [["Sebuah gunung,", "yang disebut Rasulullah dengan penuh kasih."], ["Inilah Jabal Uhud,", "berhampiran kota Madinah."], ["Rasulullah bersabda:", "ini gunung yang mencintai kami,", "dan kami mencintainya.", "Hadis riwayat Bukhari."], ["Di kawasan ini dimakamkan", "para syuhada Perang Uhud,", "termasuk Saidina Hamzah."], ["#Simpan video ini untuk ziarah Madinah anda."]])
+add("adab-masuk-masjid", "adab", "madinah", "3 adab ketika memasuki Masjid Nabawi", "3 ADAB MASUK MASJID", ["3 adab ", "masuk masjid"], "Kongsikan kepada rombongan anda",
+    ["Dahulukan kaki kanan", "Baca doa masuk masjid", "Solat tahiyatul masjid"],
+    [["Tiga adab", "ketika memasuki Masjid Nabawi."], ["Satu: dahulukan kaki kanan."], ["Dua: baca doa masuk masjid,", "memohon dibukakan pintu rahmat."], ["Tiga: sebelum duduk,", "solat sunat tahiyatul masjid", "dua rakaat."], ["#Amalkan di setiap masjid.", "Simpan video ini, dan kongsikan kepada rombongan anda."]])

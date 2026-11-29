@@ -1,6 +1,6 @@
 # Enjin batch untuk video TIPS / PANTANG LARANG / ZIARAH / ADAB. Spesifikasi dalam batch/specs.py (satu entri setiap video).
 # Guna: SLUG=<slug> FAKE=1 PREVIEW=1,6,12 python3 tips_batch.py   |   SLUG=<slug> WORDS=words/<slug>.json OUT=x.mp4 python3 tips_batch.py
-# PRESET: haram (Kaabah), madinah (Masjid Nabawi), quba, qiblatain, birali (masjid putih; birali = miqat Zulhulaifah), hira (Jabal Nur), masa (laluan sa'i: Safa di selatan, Marwah di utara, Kaabah di barat).
+# PRESET: uhud (rabung Jabal Uhud, kawasan makam syuhada di selatan), haram (Kaabah), madinah (Masjid Nabawi), quba, qiblatain, birali (masjid putih; birali = miqat Zulhulaifah), hira (Jabal Nur), masa (laluan sa'i: Safa di selatan, Marwah di utara, Kaabah di barat).
 from ezlib import *
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "batch")); from specs import V
 SP = V[os.environ["SLUG"]]; PRESET = SP["preset"]; TAJUK, SC, ROWS, LESSON = SP["kad"], SP["sc"], SP["rows"], SP["lesson"]
@@ -21,10 +21,14 @@ def hgt_s(x, y):
     return n * (0.0 if r < 17 else 1.0) + math.exp(-((r - 36) / 7.0) ** 2) * (8 + 2.5 * math.sin(a * 5 + 1) + 1.5 * math.sin(a * 11)) + max(0.0, (r - 66) / 10.0) ** 1.6 * 6
 # PRESET masa: laluan sa'i lurus pada paksi y. Safa di y = -SY (selatan), Marwah di y = +SY (utara), Kaabah di barat (x negatif).
 SY, KX, KY, G0, G1 = 7.6, -5.4, -2.0, -5.0, -2.8   # G0..G1 = kawasan lampu hijau (lebih dekat dengan Safa)
-hgt = hgt_s if PRESET == "masa" else hgt_h if PRESET == "haram" else hgt_g if PRESET == "hira" else hgt_m
+def hgt_u(x, y):   # PRESET uhud: rabung panjang Jabal Uhud (timur-barat), dataran makam syuhada di kakinya (selatan, y negatif)
+    r = math.hypot(x, y); a = math.atan2(y, x)
+    return 0.25 * math.sin(x * 0.21 + 1.3) * math.cos(y * 0.17) * (0.2 if abs(x) < 6 and -19 < y < -9 else 1.0) + 11 * math.exp(-((x / 26.0) ** 2 + ((y - 6) / 9.0) ** 2)) * (1 + 0.12 * math.sin(x * 0.45) + 0.08 * math.sin(x * 1.1 + 1)) + 3 * math.exp(-(((x + 10) / 4.0) ** 2 + ((y + 24) / 3.0) ** 2)) + max(0.0, (r - 66) / 10.0) ** 1.6 * 6
+UH = (0.0, -14.0)   # kawasan makam syuhada Uhud (pagar dan batu nisan rendah sahaja, tiada manusia)
+hgt = hgt_s if PRESET == "masa" else hgt_h if PRESET == "haram" else hgt_g if PRESET == "hira" else hgt_u if PRESET == "uhud" else hgt_m
 GUA = (2.2, -2.6, hgt_g(2.2, -2.6) + 0.5)
 def col(x, y, z):
-    base = np.array([224, 190, 142.0]); k = min(1.0, max(0.0, (z - 1.0) / (9.0 if PRESET == "hira" else 5.0))); return base * (1 - k) + np.array([146, 106, 88.0]) * k
+    base = np.array([224, 190, 142.0]); k = min(1.0, max(0.0, (z - 1.0) / (9.0 if PRESET in ("hira", "uhud") else 5.0))); return base * (1 - k) + np.array([146, 106, 88.0]) * k
 def mosque(sc, wx, wy, nmin, dome):
     sc.quad((-wx - 1.6, -wy - 1.8, 0.04), (wx + 1.6, -wy - 1.8, 0.04), (wx + 1.6, wy + 1.8, 0.04), (-wx - 1.6, wy + 1.8, 0.04), (236, 226, 204), layer=1, ds=True)
     sc.box(0, 0, 0, 2 * wx, 2 * wy, 1.3, (244, 240, 230), top=(250, 248, 242))
@@ -48,6 +52,14 @@ def build():
         for gy_ in (G0, G1):
             sc.quad((-1.62, gy_ - 0.09, 0.07), (1.62, gy_ - 0.09, 0.07), (1.62, gy_ + 0.09, 0.07), (-1.62, gy_ + 0.09, 0.07), (60, 220, 120), layer=1, emit=True)
             for sx_ in (-1.7, 1.7): sc.box(sx_, gy_, 0.5, 0.2, 0.2, 1.1, (60, 220, 120), emit=True)
+    elif PRESET == "uhud":
+        ux, uy = UH
+        for (x0, y0, x1, y1) in ((ux - 4, uy - 3, ux + 4, uy - 3), (ux - 4, uy + 3, ux + 4, uy + 3), (ux - 4, uy - 3, ux - 4, uy + 3), (ux + 4, uy - 3, ux + 4, uy + 3)):
+            sc.box((x0 + x1) / 2, (y0 + y1) / 2, 0, max(0.16, abs(x1 - x0)), max(0.16, abs(y1 - y0)), 0.7, (232, 222, 200))
+        for i in range(7):
+            for j in range(4): sc.box(ux - 3 + i, uy - 1.8 + j * 1.2, 0, 0.35, 0.7, 0.12, (186, 160, 128))
+        for _ in range(26):
+            a = random.uniform(0, 6.283); r = random.uniform(8, 16); palm(sc, hgt, r * math.cos(a) - 4, r * math.sin(a) * 0.5 - 24)
     elif PRESET == "hira":
         gx, gy, gz = GUA; sc.box(gx, gy, gz - 0.9, 1.1, 0.9, 0.9, (58, 42, 40), top=(96, 72, 62))
     else:
@@ -89,6 +101,7 @@ def cam(t):
     if PRESET == "masa":
         zs = [0.0, 0.1, 0.4, 0.2, 0.05, 0.0]; z = lerp(zs[(k - 2) % 6], zs[(k - 1) % 6], u) if k > 1 else 0.0; sw = 2.0 * math.sin(t * 0.16 + VAR)
         return (lerp(4.5, 4.0, z) + sw, lerp(-30.0, -20.0, z), lerp(19.0, 11.5, z)), (lerp(-1.8, -0.6, z), lerp(3.0, 0.5, z), 0.0)
+    if PRESET == "uhud": sw = 0.32 * math.sin(a * 0.6); return (60 * math.sin(sw), -10 - 58 * math.cos(sw), 15 + 0.5 * Hh), (0, -2, 4.5)
     if PRESET == "hira": return ((R * 1.9 + 14) * math.cos(a), (R * 1.9 + 14) * math.sin(a), Hh * 1.2 + 12), (0, 0, 9.0)
     return (R * math.cos(a), R * math.sin(a), Hh), (0, 0, 0.8)
 PA, PB, PC = [("dawn", "day", "dusk"), ("day", "dusk", "night"), ("dusk", "day", "dawn"), ("night", "dawn", "day")][VAR]
@@ -114,7 +127,7 @@ def overlay(base, d, t, proj):
         for txt, anc, t0, t1 in (("Safa", (0, -SY - 0.5, 1.2), T2 + 0.3, t_simpan - 0.5), ("Marwah", (0, SY + 0.5, 0.9), T2 + 0.3, t_simpan - 0.5), ("Lampu hijau", (1.7, (G0 + G1) / 2, 1.0), TS[2] + 0.3, TS[3] - 0.2), ("Laluan kerusi roda", (0, -1.0, 0.2), TS[3] + 0.3, TS[4] - 0.2)):
             pp = proj(anc)
             if pp and pp[1] > y0 + 20: label(base, d, proj, txt, None, anc, t, t0, t1, (30, 120, 70) if "hijau" in txt else GOLDT, ymin=y0, dy=120)
-LBL = {"haram": ("Kaabah", (0, 0, 2.4)), "madinah": ("Masjid Nabawi", (0, 0, 2.4)), "quba": ("Masjid Quba", (0, 0, 2.4)), "qiblatain": ("Masjid Qiblatain", (0, 0, 2.4)), "birali": ("Bir Ali (Zulhulaifah)", (0, 0, 2.4)), "masa": ("Laluan sa'i (Mas'a)", (0, 0, 0.6)), "hira": ("Gua Hira", (GUA[0], GUA[1], GUA[2] + 0.8))}[PRESET]
+LBL = {"haram": ("Kaabah", (0, 0, 2.4)), "madinah": ("Masjid Nabawi", (0, 0, 2.4)), "quba": ("Masjid Quba", (0, 0, 2.4)), "qiblatain": ("Masjid Qiblatain", (0, 0, 2.4)), "birali": ("Bir Ali (Zulhulaifah)", (0, 0, 2.4)), "masa": ("Laluan sa'i (Mas'a)", (0, 0, 0.6)), "hira": ("Gua Hira", (GUA[0], GUA[1], GUA[2] + 0.8)), "uhud": ("Jabal Uhud", (0, 4, 15.5))}[PRESET]
 run(dict(S=S, tag="tb", out=os.environ.get("OUT", "tips.mp4"), build=build, dynamic=dynamic, cam=cam, env=env, overlay=overlay, fogd=0.006,
     hook=[(0.1, HOOK, 330)], labels=[(LBL[0], None, LBL[1], 0.8, T2 - 0.2, GOLDT)], caps=[],
     cta=(t_simpan, t_simpan + 0.8, t_simpan + 1.6), lesson=LESSON,
