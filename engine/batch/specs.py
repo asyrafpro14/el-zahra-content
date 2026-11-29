@@ -110,3 +110,10 @@ add("ziarah-jabal-uhud", "ziarah", "uhud", "Jabal Uhud: gunung yang dicintai Ras
 add("adab-masuk-masjid", "adab", "madinah", "3 adab ketika memasuki Masjid Nabawi", "3 ADAB MASUK MASJID", ["3 adab ", "masuk masjid"], "Kongsikan kepada rombongan anda",
     ["Dahulukan kaki kanan", "Baca doa masuk masjid", "Solat tahiyatul masjid"],
     [["Tiga adab", "ketika memasuki Masjid Nabawi."], ["Satu: dahulukan kaki kanan."], ["Dua: baca doa masuk masjid,", "memohon dibukakan pintu rahmat."], ["Tiga: sebelum duduk,", "solat sunat tahiyatul masjid", "dua rakaat."], ["#Amalkan di setiap masjid.", "Simpan video ini, dan kongsikan kepada rombongan anda."]])
+# Batch 2026-11-30 (skrip/2026-11-30.md). BELUM disemak Zaid dan BELUM dirakam: tiada words/<slug>.json lagi, guna FAKE=1 untuk semak susun atur.
+add("tips-beza-masa", "tips", "haram", "Beza masa 5 jam: 3 cara badan cepat serasi", "BEZA MASA 5 JAM: 3 CARA", ["Beza masa ", "5 jam"], "Simpan sebelum anda berlepas",
+    ["Sebelum berlepas: tidur sedikit lewat", "Di sana: tidur ikut malam tempatan", "Minum air, kurangkan kafein"],
+    [["Makkah lima jam di belakang Malaysia.", "Tiga cara supaya badan anda cepat serasi."], ["Satu: beberapa hari sebelum berlepas,", "tidur sedikit lewat daripada biasa."], ["Dua: di sana, tunggu waktu malam tempatan", "untuk tidur.", "Jika perlu, lelap sekejap sahaja", "pada waktu siang."], ["Tiga: minum air secukupnya,", "dan kurangkan kafein."], ["#Simpan video ini sebelum anda berlepas."]])
+add("tips-kemas-kain-ihram", "tips", "birali", "3 cara supaya kain ihram kemas", "3 CARA KAIN IHRAM KEMAS", ["Kain ihram ", "selalu longgar?"], M,
+    ["Kain bawah: ikat, tali pinggang", "Kain atas: jangan dipin, selitkan", "Berlatih di rumah dahulu"],
+    [["Kain ihram selalu longgar?", "Tiga cara supaya kemas."], ["Satu: kain bawah boleh diikat,", "dan dikemaskan dengan tali pinggang."], ["Dua: kain atas jangan dipin", "atau dibutang.", "Selitkan hujungnya", "ke dalam kain bawah."], ["Tiga: berlatih memakainya di rumah", "sebelum berlepas."], ["#Simpan video ini. Rujuk mutawwif anda untuk situasi khusus."]])
