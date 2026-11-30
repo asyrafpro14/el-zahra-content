@@ -110,11 +110,15 @@ add("ziarah-jabal-uhud", "ziarah", "uhud", "Jabal Uhud: gunung yang dicintai Ras
 add("adab-masuk-masjid", "adab", "madinah", "3 adab ketika memasuki Masjid Nabawi", "3 ADAB MASUK MASJID", ["3 adab ", "masuk masjid"], "Kongsikan kepada rombongan anda",
     ["Dahulukan kaki kanan", "Baca doa masuk masjid", "Solat tahiyatul masjid"],
     [["Tiga adab", "ketika memasuki Masjid Nabawi."], ["Satu: dahulukan kaki kanan."], ["Dua: baca doa masuk masjid,", "memohon dibukakan pintu rahmat."], ["Tiga: sebelum duduk,", "solat sunat tahiyatul masjid", "dua rakaat."], ["#Amalkan di setiap masjid.", "Simpan video ini, dan kongsikan kepada rombongan anda."]])
-# Batch 2026-11-30 (skrip/2026-11-30.md). BELUM disemak Zaid dan BELUM dirakam: tiada words/<slug>.json lagi, guna FAKE=1 untuk semak susun atur.
+# Batch 2026-11-30 (skrip/2026-11-30.md). Beza masa LULUS Zaid 30 Nov, BELUM dirakam: tiada words/<slug>.json lagi, guna FAKE=1 untuk semak susun atur.
 add("tips-beza-masa", "tips", "haram", "Beza masa 5 jam: 3 cara badan cepat serasi", "BEZA MASA 5 JAM: 3 CARA", ["Beza masa ", "5 jam"], "Simpan sebelum anda berlepas",
     ["Sebelum berlepas: tidur sedikit lewat", "Di sana: tidur ikut malam tempatan", "Minum air, kurangkan kafein"],
     [["Makkah lima jam di belakang Malaysia.", "Tiga cara supaya badan anda cepat serasi."], ["Satu: beberapa hari sebelum berlepas,", "tidur sedikit lewat daripada biasa."], ["Dua: di sana, tunggu waktu malam tempatan", "untuk tidur.", "Jika perlu, lelap sekejap sahaja", "pada waktu siang."], ["Tiga: minum air secukupnya,", "dan kurangkan kafein."], ["#Simpan video ini sebelum anda berlepas."]])
-# DITAHAN Zaid 30 Nov: skrip kain ihram menyentuh khilaf (pin kain atas). JANGAN render sehingga skrip ditulis semula; lihat skrip/2026-11-30.md.
+# Batch 2026-12-01 (skrip/2026-12-01.md). BELUM disemak Zaid dan BELUM dirakam (kredit ElevenLabs habis hingga 20 Dis): guna FAKE=1 untuk semak susun atur.
+# Kain ihram ditulis semula ikut cadangan Zaid 30 Nov: sebutan pin, butang dan selitan digugurkan (khilaf).
 add("tips-kemas-kain-ihram", "tips", "birali", "3 cara supaya kain ihram kemas", "3 CARA KAIN IHRAM KEMAS", ["Kain ihram ", "selalu longgar?"], M,
-    ["Kain bawah: ikat, tali pinggang", "Kain atas: jangan dipin, selitkan", "Berlatih di rumah dahulu"],
-    [["Kain ihram selalu longgar?", "Tiga cara supaya kemas."], ["Satu: kain bawah boleh diikat,", "dan dikemaskan dengan tali pinggang."], ["Dua: kain atas jangan dipin", "atau dibutang.", "Selitkan hujungnya", "ke dalam kain bawah."], ["Tiga: berlatih memakainya di rumah", "sebelum berlepas."], ["#Simpan video ini. Rujuk mutawwif anda untuk situasi khusus."]])
+    ["Kain bawah: ikat, tali pinggang", "Kain tidak licin, cukup lebar", "Berlatih di rumah dahulu"],
+    [["Kain ihram selalu longgar?", "Tiga cara supaya kemas,", "untuk jemaah lelaki."], ["Satu: kain bawah boleh diikat,", "dan dikemaskan dengan tali pinggang."], ["Dua: pilih kain yang tidak licin", "dan cukup lebar."], ["Tiga: berlatih memakainya di rumah", "sebelum berlepas."], ["#Simpan video ini. Rujuk mutawwif anda untuk situasi khusus."]])
+add("tahallul-umrah", "pantang-larang", "masa", "Tahallul umrah: 3 perkara untuk anda tahu", "TAHALLUL UMRAH: 3 PERKARA", ["Belum selesai ", "tanpa tahallul"], M,
+    ["Rukun umrah, selepas sa'i", "Sekurang-kurangnya 3 helai rambut", "Lelaki bercukur, wanita bergunting"],
+    [["Umrah anda belum selesai", "tanpa tahallul.", "Tiga perkara untuk anda tahu."], ["Satu: bercukur atau bergunting", "ialah rukun umrah,", "dilakukan selepas sa'i."], ["Dua: sekurang-kurangnya", "tiga helai rambut di kepala."], ["Tiga: lelaki afdal bercukur.", "Wanita memadai bergunting", "hujung rambut."], ["#Simpan video ini. Rujuk mutawwif anda untuk situasi khusus."]])
