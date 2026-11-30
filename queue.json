@@ -654,7 +654,7 @@
    "slug": "el-zahra-syarat-sah-tawaf",
    "tajuk": "3 syarat sah tawaf yang perlu dijaga",
    "file": "videos/el-zahra-syarat-sah-tawaf.mp4",
-   "status": "sedia",
+   "status": "posted",
    "gaya": "3d-low-poly-tips",
    "caption": "Antara syarat sah tawaf yang perlu dijaga: suci daripada hadas dan menutup aurat, Kaabah sentiasa di sebelah kiri anda dengan bermula dan berakhir di sudut Hajarul Aswad, dan cukup tujuh pusingan dengan yakin di luar Hijr Ismail.\n\nIni sebahagian daripada syarat sah tawaf. Rujuk mutawwif anda untuk situasi khusus. Simpan video ini sebelum umrah anda.\n\nIlustrasi sahaja, bukan skala sebenar.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#umrah #tawaf #elzahratravel #panduanumrah",
    "dibuat": "2026-11-29",
@@ -665,7 +665,9 @@
     "https://nu.or.id/syariah/sembilan-syarat-tawaf-yang-harus-dipenuhi-59Gg3"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "Skrip lulus Zaid 25 Nov (sumber dibuka sendiri, lihat skrip/2026-11-25.md); dirakam 29 Nov tanpa ubah teks. Frame: tawaf mesti lawan arah jam (kod tips_batch `ang = ph + t * ...` tidak diubah). | Semakan akhir Zaid 29 Nov pada fail sebenar: suara sepadan dengan skrip yang diluluskan (transkrip ElevenLabs sama perkataan demi perkataan), dipotong pada jeda senyap, tiada manusia atau muka, Nabi tidak digambarkan, label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, caption ada baris Follow. Tawaf lawan arah jam: kod `ang = ph + t * ...` dalam tips_batch tidak diubah (sama seperti yang diukur Zaid pada frame 26 Nov)."
+   "nota_semakan": "Skrip lulus Zaid 25 Nov (sumber dibuka sendiri, lihat skrip/2026-11-25.md); dirakam 29 Nov tanpa ubah teks. Frame: tawaf mesti lawan arah jam (kod tips_batch `ang = ph + t * ...` tidak diubah). | Semakan akhir Zaid 29 Nov pada fail sebenar: suara sepadan dengan skrip yang diluluskan (transkrip ElevenLabs sama perkataan demi perkataan), dipotong pada jeda senyap, tiada manusia atau muka, Nabi tidak digambarkan, label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, caption ada baris Follow. Tawaf lawan arah jam: kod `ang = ph + t * ...` dalam tips_batch tidak diubah (sama seperti yang diukur Zaid pada frame 26 Nov).",
+   "ig_media_id": "18147629716608172",
+   "ig_posted_at": "2026-11-30T08:15:00+08:00"
   },
   {
    "slug": "el-zahra-tips-barang-hilang",
