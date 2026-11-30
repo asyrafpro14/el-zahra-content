@@ -733,7 +733,7 @@
    "slug": "el-zahra-tips-air-zamzam",
    "tajuk": "Air zamzam: 3 perkara untuk anda tahu",
    "file": "videos/el-zahra-tips-air-zamzam.mp4",
-   "status": "sedia",
+   "status": "posted",
    "gaya": "3d-low-poly-tips",
    "caption": "Air zamzam disediakan untuk jemaah di Masjidil Haram dan Masjid Nabawi. Dalam hadis riwayat Muslim, Rasulullah SAW menyebut air zamzam itu berkat, dan makanan yang mengenyangkan. Ambil secukupnya, dan jangan membazir.\n\nSimpan video ini sebelum umrah anda.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#tipsumrah #zamzam #umrah #elzahratravel",
    "dibuat": "2026-11-29",
@@ -745,7 +745,9 @@
     "https://gulfnews.com/world/gulf/saudi/saudi-arabia-over-30000-zamzam-water-containers-distributed-at-the-grand-mosque-1.94922790"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "Semakan skrip Zaid 29 Nov. Disahkan: hadis 'ia berkat, ia makanan yang mengenyangkan' Sahih Muslim 2473 (IslamQA, Ibn Baz di abdurrahman.org). Tambahan 'dan penawar penyakit' riwayat lain, SENGAJA tidak disebut. Bekas zamzam di Masjid Nabawi (Saudi Gazette 2025) dan Masjidil Haram (Gulf News 2023). Hadis 'zamzam untuk apa diniatkan' tidak digunakan (status diperselisihkan). Cadangan 'bawa pulang ikut syarat penerbangan' digugurkan kerana tidak disahkan. | Semakan akhir Zaid 29 Nov pada fail sebenar: suara sepadan dengan skrip yang diluluskan (transkrip ElevenLabs sama perkataan demi perkataan), dipotong pada jeda senyap, tiada manusia atau muka, Nabi tidak digambarkan, label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, caption ada baris Follow. Tawaf lawan arah jam: kod `ang = ph + t * ...` dalam tips_batch tidak diubah (sama seperti yang diukur Zaid pada frame 26 Nov)."
+   "nota_semakan": "Semakan skrip Zaid 29 Nov. Disahkan: hadis 'ia berkat, ia makanan yang mengenyangkan' Sahih Muslim 2473 (IslamQA, Ibn Baz di abdurrahman.org). Tambahan 'dan penawar penyakit' riwayat lain, SENGAJA tidak disebut. Bekas zamzam di Masjid Nabawi (Saudi Gazette 2025) dan Masjidil Haram (Gulf News 2023). Hadis 'zamzam untuk apa diniatkan' tidak digunakan (status diperselisihkan). Cadangan 'bawa pulang ikut syarat penerbangan' digugurkan kerana tidak disahkan. | Semakan akhir Zaid 29 Nov pada fail sebenar: suara sepadan dengan skrip yang diluluskan (transkrip ElevenLabs sama perkataan demi perkataan), dipotong pada jeda senyap, tiada manusia atau muka, Nabi tidak digambarkan, label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, caption ada baris Follow. Tawaf lawan arah jam: kod `ang = ph + t * ...` dalam tips_batch tidak diubah (sama seperti yang diukur Zaid pada frame 26 Nov).",
+   "ig_media_id": "18132943036907824",
+   "ig_posted_at": "2026-11-30T21:20:00+08:00"
   },
   {
    "slug": "el-zahra-wajib-umrah",
