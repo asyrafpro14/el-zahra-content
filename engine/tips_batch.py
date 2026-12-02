@@ -40,6 +40,9 @@ def build():
     if PRESET == "haram":
         city(sc, hgt, 0, 0, 10.5, 200, hole=3.6); sc.quad((-3.2, -3.2, 0.04), (3.2, -3.2, 0.04), (3.2, 3.2, 0.04), (-3.2, 3.2, 0.04), (236, 226, 204), layer=1, ds=True)
         sc.box(0, 0, 0, 1.5, 1.5, 1.8, (26, 24, 26), top=(40, 38, 40)); sc.box(0, 0, 1.25, 1.54, 1.54, 0.16, (212, 170, 70))
+        # Hijr Ismail: tembok rendah melengkung di sisi UTARA Kaabah (y positif). Jejari luar 1.75 < jejari tawaf minimum 2.0, jadi jemaah sentiasa di LUAR Hijr.
+        for i in range(13):
+            a_ = math.pi * i / 12.0; sc.box(1.0 * math.cos(a_), 0.75 + 1.0 * math.sin(a_), 0, 0.3, 0.14, 0.34, (250, 248, 242), rot=a_ + math.pi / 2)
     elif PRESET == "masa":
         city(sc, hgt, -2, 0, 19, 230, hole=12.5); sc.quad((-12, -11, 0.03), (5, -11, 0.03), (5, 11, 0.03), (-12, 11, 0.03), (236, 226, 204), layer=1, ds=True)
         sc.box(KX, KY, 0, 1.5, 1.5, 1.8, (26, 24, 26), top=(40, 38, 40)); sc.box(KX, KY, 1.25, 1.54, 1.54, 0.16, (212, 170, 70))
@@ -129,6 +132,6 @@ def overlay(base, d, t, proj):
             if pp and pp[1] > y0 + 20: label(base, d, proj, txt, None, anc, t, t0, t1, (30, 120, 70) if "hijau" in txt else GOLDT, ymin=y0, dy=120)
 LBL = {"haram": ("Kaabah", (0, 0, 2.4)), "madinah": ("Masjid Nabawi", (0, 0, 2.4)), "quba": ("Masjid Quba", (0, 0, 2.4)), "qiblatain": ("Masjid Qiblatain", (0, 0, 2.4)), "birali": ("Bir Ali (Zulhulaifah)", (0, 0, 2.4)), "masa": ("Laluan sa'i (Mas'a)", (0, 0, 0.6)), "hira": ("Gua Hira", (GUA[0], GUA[1], GUA[2] + 0.8)), "uhud": ("Jabal Uhud", (0, 4, 15.5))}[PRESET]
 run(dict(S=S, tag="tb", out=os.environ.get("OUT", "tips.mp4"), build=build, dynamic=dynamic, cam=cam, env=env, overlay=overlay, fogd=0.006,
-    hook=[(0.1, HOOK, 330)], labels=[(LBL[0], None, LBL[1], 0.8, T2 - 0.2, GOLDT)], caps=[],
+    hook=[(0.1, HOOK, 330)], labels=[(LBL[0], None, LBL[1], 0.8, T2 - 0.2, GOLDT)] + ([("Hijr Ismail", None, (0, 1.9, 0.5), 0.8, T2 - 0.2, GOLDT)] if SP["slug"] == "ziarah-hijr-ismail" else []), caps=[],
     cta=(t_simpan, t_simpan + 0.8, t_simpan + 1.6), lesson=LESSON,
     events={"whoosh": list(TS[1:]), "boom": [[0.05, 0.6]], "ticks": [x + 0.2 for x in TS[1:-1]], "riser_end": T2, "shimmer": TL, "pop": [t_simpan, t_simpan + 0.8]}))

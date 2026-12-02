@@ -18,3 +18,6 @@
 - Gaya baru untuk video sirah: lukisan AI sinematik (rujukan reel kisah Bilal yang Asyraf hantar). Asyraf putuskan: watak manusia BOLEH dilukis, dengan MUKA DITUTUP (cahaya, bayang, kain, atau dari belakang). Ini menggantikan peraturan "tanpa manusia" untuk gaya lukisan sahaja.
 - Kekal: Nabi Muhammad SAW dan para nabi TIDAK digambarkan dalam apa-apa bentuk (bukan susuk, bukan bayang, bukan cahaya berbentuk manusia). Had ini ditambah oleh Idris sebagai langkah berhati-hati; Asyraf belum mengubahnya.
 - Percubaan pertama: Tahun Gajah. Kos dilaporkan kepada Asyraf sebelum menjana.
+
+## 2026-12-03
+- Kredit ElevenLabs sudah ditambah oleh Asyraf (had akaun kini 231,031). Arahan kepada Yusuf: "Jom settlekan video". Dibaca sebagai: rakam dan siapkan 7 skrip yang sudah lulus Zaid; kerja Idris dijalankan dalam sesi Asyraf ini.

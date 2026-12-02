@@ -208,5 +208,59 @@
   "start": 266.18,
   "end": 288.6,
   "pad": 0.25
+ },
+ "sirah-peletakan-hajarul-aswad": {
+  "src": "f",
+  "start": 0.0,
+  "end": 56.41,
+  "pad": 0.25
+ },
+ "tips-beza-masa": {
+  "src": "f",
+  "start": 56.41,
+  "end": 84.03,
+  "pad": 0.25
+ },
+ "tahallul-umrah": {
+  "src": "f",
+  "start": 84.03,
+  "end": 110.03,
+  "pad": 0.25
+ },
+ "tips-kemas-kain-ihram": {
+  "src": "f",
+  "start": 110.03,
+  "end": 133.37,
+  "pad": 0.25
+ },
+ "sirah-hajar-dan-zamzam": {
+  "src": "f",
+  "start": 133.37,
+  "end": 187.37,
+  "pad": 0.25
+ },
+ "tips-kereta-api-haramain": {
+  "src": "f",
+  "start": 187.37,
+  "end": 215.53,
+  "pad": 0.25
+ },
+ "ziarah-hijr-ismail": {
+  "src": "f",
+  "start": 215.53,
+  "end": 247.23,
+  "pad": 0.25
+ },
+ "fathu-fix-a": {
+  "src": "f",
+  "start": 247.23,
+  "end": 251.07,
+  "pad": 0.25
+ },
+ "fathu-fix-b": {
+  "src": "f",
+  "start": 251.07,
+  "end": 254.48,
+  "pad": 0.25
  }
 }
