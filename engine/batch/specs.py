@@ -120,7 +120,7 @@ add("tips-kemas-kain-ihram", "tips", "birali", "3 cara supaya kain ihram kemas",
     ["Kain bawah: ikat, tali pinggang", "Kain tidak licin, cukup lebar", "Berlatih di rumah dahulu"],
     [["Kain ihram selalu longgar?", "Tiga cara supaya kemas,", "untuk jemaah lelaki."], ["Satu: kain bawah boleh diikat,", "dan dikemaskan dengan tali pinggang."], ["Dua: pilih kain yang tidak licin", "dan cukup lebar."], ["Tiga: berlatih memakainya di rumah", "sebelum berlepas."], ["#Simpan video ini. Rujuk mutawwif anda untuk situasi khusus."]])
 add("tahallul-umrah", "pantang-larang", "masa", "Tahallul umrah: 3 perkara untuk anda tahu", "TAHALLUL UMRAH: 3 PERKARA", ["Belum selesai ", "tanpa tahallul"], M,
-    ["Rukun umrah, selepas sa'i", "Sekurang-kurangnya 3 helai rambut", "Lelaki bercukur, wanita bergunting"],
+    ["Rukun umrah, selepas sa'i", "Sekurang-kurangnya 3 helai rambut", "Lelaki afdal cukur, wanita memadai gunting"],
     [["Umrah anda belum selesai", "tanpa tahallul.", "Tiga perkara untuk anda tahu."], ["Satu: bercukur atau bergunting", "ialah rukun umrah,", "dilakukan selepas sa'i."], ["Dua: sekurang-kurangnya", "tiga helai rambut di kepala."], ["Tiga: lelaki afdal bercukur.", "Wanita memadai bergunting", "hujung rambut."], ["#Simpan video ini. Rujuk mutawwif anda untuk situasi khusus."]])
 # Batch 2026-12-02 (skrip/2026-12-02.md). BELUM disemak Zaid dan BELUM dirakam (kredit ElevenLabs habis hingga 20 Dis): guna FAKE=1 untuk semak susun atur.
 # Hijr Ismail: PRESET haram belum melukis tembok Hijr; perlu ditambah di sisi UTARA Kaabah sebelum render sebenar, dan Zaid semak pada frame.

@@ -35,7 +35,7 @@ def mk_city():
         CITY.append((x, y, sx, sy, random.uniform(0.9, 2.4), random.uniform(0.88, 1.08)))
         if len(CITY) >= 120: break
 mk_city()
-TAWAF = [(random.uniform(1.6, 3.2), random.uniform(0, 6.283), random.uniform(0.8, 1.2)) for _ in range(60)]
+TAWAF = [(random.uniform(2.1, 3.5), random.uniform(0, 6.283), random.uniform(0.8, 1.2)) for _ in range(60)]
 SAI = [(random.uniform(0, 2), random.uniform(0.060, 0.085), random.uniform(0.5, 1.4)) for _ in range(110)]
 def build():
     sc = Scene(); terrain(sc, hgt, col, n=66, ext=84.0)

@@ -126,9 +126,10 @@ def overlay(base, d, t, proj):
         dd.text((128, y + 37), txt, font=font("bold", fs), fill=(252, 248, 238, int(255 * p)), anchor="lm")
     paste(base, im, W / 2, 300 + hh / 2, a)
     if PRESET == "masa":
-        y0 = 300 + hh + 70
+        y0 = 300 + hh + 70; SAI_LBL = SP["slug"] == "tips-sai-pertama"   # "Lampu hijau" dan "Laluan kerusi roda" hanya untuk video sa'i
         for txt, anc, t0, t1 in (("Safa", (0, -SY - 0.5, 1.2), T2 + 0.3, t_simpan - 0.5), ("Marwah", (0, SY + 0.5, 0.9), T2 + 0.3, t_simpan - 0.5), ("Lampu hijau", (1.7, (G0 + G1) / 2, 1.0), TS[2] + 0.3, TS[3] - 0.2), ("Laluan kerusi roda", (0, -1.0, 0.2), TS[3] + 0.3, TS[4] - 0.2)):
             pp = proj(anc)
+            if txt not in ("Safa", "Marwah") and not SAI_LBL: continue
             if pp and pp[1] > y0 + 20: label(base, d, proj, txt, None, anc, t, t0, t1, (30, 120, 70) if "hijau" in txt else GOLDT, ymin=y0, dy=120)
 LBL = {"haram": ("Kaabah", (0, 0, 2.4)), "madinah": ("Masjid Nabawi", (0, 0, 2.4)), "quba": ("Masjid Quba", (0, 0, 2.4)), "qiblatain": ("Masjid Qiblatain", (0, 0, 2.4)), "birali": ("Bir Ali (Zulhulaifah)", (0, 0, 2.4)), "masa": ("Laluan sa'i (Mas'a)", (0, 0, 0.6)), "hira": ("Gua Hira", (GUA[0], GUA[1], GUA[2] + 0.8)), "uhud": ("Jabal Uhud", (0, 4, 15.5))}[PRESET]
 run(dict(S=S, tag="tb", out=os.environ.get("OUT", "tips.mp4"), build=build, dynamic=dynamic, cam=cam, env=env, overlay=overlay, fogd=0.006,

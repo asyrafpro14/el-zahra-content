@@ -42,7 +42,7 @@ mk_blocks()
 FLAGS = [(176, 52, 46), (40, 110, 170), (214, 150, 40), (120, 70, 150)]; BODY = [(92, 62, 58), (58, 72, 96), (104, 84, 56), (80, 62, 96)]
 GDIR = [(1, 0.15), (-0.2, -1), (0.75, -0.75), (0.2, 1)]; GDIR = [(a / math.hypot(a, b), b / math.hypot(a, b)) for a, b in GDIR]   # arah datang setiap kabilah (relatif kepada batu)
 GOFF = [[(random.uniform(-0.9, 0.9), random.uniform(-0.9, 0.9), random.uniform(0, 6)) for _ in range(5)] for _ in range(4)]
-TAWAF = [(random.uniform(2.6, 6.4), random.uniform(0, 6.283), random.uniform(0.8, 1.2)) for _ in range(150)]
+TAWAF = [(random.uniform(3.2, 6.4), random.uniform(0, 6.283), random.uniform(0.8, 1.2)) for _ in range(150)]
 def build():
     sc = Scene(); terrain(sc, hgt, col, n=64, ext=80.0); city(sc, hgt, 0, 0, 19.0, 150, hole=10.5)
     return sc

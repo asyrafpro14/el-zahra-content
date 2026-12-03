@@ -832,7 +832,7 @@
    "slug": "el-zahra-sirah-peletakan-hajarul-aswad",
    "tajuk": "Hajarul Aswad: perselisihan yang selesai dengan sehelai kain",
    "file": "videos/el-zahra-sirah-peletakan-hajarul-aswad.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "gaya": "3d-low-poly-sirah",
    "caption": "Sebelum kenabian, satu perselisihan besar di Makkah selesai dengan sehelai kain. Ketika Quraisy membina semula Kaabah, setiap kabilah mahu meletakkan Hajarul Aswad. Nabi Muhammad SAW meminta setiap kabilah memegang tepi kain itu, supaya semua mendapat bahagian. Hari ini, tawaf anda bermula di sudut yang sama.\n\nSimpan video ini, dan kongsikan kepada rombongan anda.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#sirah #hajarulaswad #kaabah #umrah #elzahratravel",
    "dibuat": "2026-12-03",
@@ -847,13 +847,13 @@
     "https://islamiccenter.org/?p=7813"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "Skrip dan caption LULUS Zaid 30 Nov (skrip/2026-11-30.md), sebelum rakaman. Dirakam 3 Dis; transkrip ElevenLabs sama perkataan demi perkataan dengan skrip lulus; dipotong pada jeda senyap. BELUM ada semakan akhir Zaid pada fail sebenar (visual: arah tawaf, kedudukan, tiada susuk)."
+   "nota_semakan": "Skrip dan caption LULUS Zaid 30 Nov (skrip/2026-11-30.md), sebelum rakaman. Dirakam 3 Dis; transkrip ElevenLabs sama perkataan demi perkataan dengan skrip lulus; dipotong pada jeda senyap. | Semakan akhir Zaid 3 Dis pada fail sebenar (penyemak berasingan dalam sesi Asyraf, frame 1 sesaat + potongan resolusi penuh): tiada susuk manusia, Nabi tidak digambarkan, tawaf lawan arah jam (pasangan frame + kod), label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, teks skrin disokong skrip lulus, caption sama dengan caption lulus. Pusingan pertama DITAHAN (blok tawaf melanggar tembok Hijr Ismail); jejari tawaf dibetulkan, dirender semula, LULUS pada semakan kedua."
   },
   {
    "slug": "el-zahra-tips-beza-masa",
    "tajuk": "Beza masa 5 jam: 3 cara badan cepat serasi",
    "file": "videos/el-zahra-tips-beza-masa.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "gaya": "3d-low-poly-tips",
    "caption": "Makkah lima jam di belakang Malaysia, jadi badan perlu masa untuk serasi. Tiga cara mudah: beberapa hari sebelum berlepas, tidur sedikit lewat daripada biasa. Di sana, tunggu waktu malam tempatan untuk tidur, dan jika perlu lelap sekejap sahaja pada waktu siang. Minum air secukupnya dan kurangkan kafein.\n\nSimpan video ini sebelum anda berlepas.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#tipsumrah #umrah #makkah #elzahratravel",
    "dibuat": "2026-12-03",
@@ -865,19 +865,18 @@
     "https://citytimediff.com/compare/saudi-arabia/kuala-lumpur"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "Skrip dan caption LULUS Zaid 30 Nov (skrip/2026-11-30.md), sebelum rakaman. Dirakam 3 Dis; transkrip ElevenLabs sama perkataan demi perkataan dengan skrip lulus; dipotong pada jeda senyap. BELUM ada semakan akhir Zaid pada fail sebenar (visual: arah tawaf, kedudukan, tiada susuk)."
+   "nota_semakan": "Skrip dan caption LULUS Zaid 30 Nov (skrip/2026-11-30.md), sebelum rakaman. Dirakam 3 Dis; transkrip ElevenLabs sama perkataan demi perkataan dengan skrip lulus; dipotong pada jeda senyap. | Semakan akhir Zaid 3 Dis pada fail sebenar (penyemak berasingan dalam sesi Asyraf, frame 1 sesaat + potongan resolusi penuh): tiada susuk manusia, Nabi tidak digambarkan, tawaf lawan arah jam (pasangan frame + kod), label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, teks skrin disokong skrip lulus, caption sama dengan caption lulus."
   },
   {
    "slug": "el-zahra-tahallul-umrah",
    "tajuk": "Tahallul umrah: 3 perkara untuk anda tahu",
    "file": "videos/el-zahra-tahallul-umrah.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "gaya": "3d-low-poly-tips",
    "caption": "Umrah anda belum selesai tanpa tahallul. Bercukur atau bergunting ialah rukun umrah, dilakukan selepas sa'i, sekurang-kurangnya tiga helai rambut di kepala. Lelaki afdal bercukur, manakala wanita memadai bergunting hujung rambut. Rujuk mutawwif anda untuk situasi khusus.\n\nSimpan video ini sebelum umrah anda.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#tahallul #rukunumrah #umrah #elzahratravel",
    "dibuat": "2026-12-03",
    "jenis": "pantang-larang",
    "sumber": [
-    "https://tabunghaji.gov.my/sites/default/kah/NOTA%20KAH%201446H%20_%20M10%20(1)_0.pdf",
     "https://tabunghaji.gov.my/sites/default/kah/TH-NOTA%20KAH%201446H%20_%20M4%20.pdf",
     "https://muftiwp.gov.my/en/artikel/bayan-li-al-haj/689-bayan-li-al-haj-series-30-the-meaning-of-tahallul",
     "https://muftiwp.gov.my/artikel/bayan-li-al-haj/689-bayan-li-al-haj-siri-ke-30-pengertian-tahallul",
@@ -885,29 +884,29 @@
     "https://nu.or.id/syariah/5-rukun-umrah-yang-tidak-boleh-ditinggalkan-1KXoV"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "Skrip dan caption LULUS Zaid 1 Dis (skrip/2026-12-01.md), sebelum rakaman. Dirakam 3 Dis; transkrip ElevenLabs sama perkataan demi perkataan dengan skrip lulus; dipotong pada jeda senyap. BELUM ada semakan akhir Zaid pada fail sebenar (visual: arah tawaf, kedudukan, tiada susuk)."
+   "nota_semakan": "Skrip dan caption LULUS Zaid 1 Dis (skrip/2026-12-01.md), sebelum rakaman. Dirakam 3 Dis; transkrip ElevenLabs sama perkataan demi perkataan dengan skrip lulus; dipotong pada jeda senyap. | Semakan akhir Zaid 3 Dis pada fail sebenar (penyemak berasingan dalam sesi Asyraf, frame 1 sesaat + potongan resolusi penuh): tiada susuk manusia, Nabi tidak digambarkan, tawaf lawan arah jam (pasangan frame + kod), label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, teks skrin disokong skrip lulus, caption sama dengan caption lulus. Pusingan pertama DITAHAN (label 'Lampu hijau' dan 'Laluan kerusi roda' tiada kaitan; baris kad 3 gugurkan 'afdal'/'memadai'); dibetulkan, dirender semula, LULUS pada semakan kedua."
   },
   {
    "slug": "el-zahra-tips-kemas-kain-ihram",
    "tajuk": "3 cara supaya kain ihram kemas",
    "file": "videos/el-zahra-tips-kemas-kain-ihram.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "gaya": "3d-low-poly-tips",
    "caption": "Kain ihram selalu longgar? Tiga cara supaya kemas untuk jemaah lelaki: kain bawah boleh diikat dan dikemaskan dengan tali pinggang, pilih kain yang tidak licin dan cukup lebar, dan berlatih memakainya di rumah sebelum berlepas. Rujuk mutawwif anda untuk situasi khusus.\n\nSimpan video ini sebelum umrah anda.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#tipsumrah #ihram #umrah #elzahratravel",
    "dibuat": "2026-12-03",
    "jenis": "tips",
    "sumber": [
     "https://seekersguidance.org/answers/hajj-shafii-fiqh/can-i-tie-a-knot-in-my-lower-garment-of-ihram-to-secure-it/",
-    "https://muftiwp.gov.my/en/artikel/irsyad-fatwa/irsyad-fatwa-haji-korban-cat/3896-irsyad-al-fatwa-haji-dan-korban-siri-ke-29-hukum-menggunakan-pin-baju-pada-kain-ihram-sewaktu-mengerjakan-umrah"
+    "https://www.muftiwp.gov.my/ms/artikel/irsyad-hukum/edisi-haji-korban/3896-irsyad-al-fatwa-haji-dan-korban-siri-ke-29-hukum-menggunakan-pin-baju-pada-kain-ihram-sewaktu-mengerjakan-umrah"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "Skrip dan caption LULUS Zaid 1 Dis (skrip/2026-12-01.md), sebelum rakaman. Dirakam 3 Dis; transkrip ElevenLabs sama perkataan demi perkataan dengan skrip lulus; dipotong pada jeda senyap. BELUM ada semakan akhir Zaid pada fail sebenar (visual: arah tawaf, kedudukan, tiada susuk)."
+   "nota_semakan": "Skrip dan caption LULUS Zaid 1 Dis (skrip/2026-12-01.md), sebelum rakaman. Dirakam 3 Dis; transkrip ElevenLabs sama perkataan demi perkataan dengan skrip lulus; dipotong pada jeda senyap. | Semakan akhir Zaid 3 Dis pada fail sebenar (penyemak berasingan dalam sesi Asyraf, frame 1 sesaat + potongan resolusi penuh): tiada susuk manusia, Nabi tidak digambarkan, tawaf lawan arah jam (pasangan frame + kod), label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, teks skrin disokong skrip lulus, caption sama dengan caption lulus."
   },
   {
    "slug": "el-zahra-sirah-hajar-dan-zamzam",
    "tajuk": "Hajar dan zamzam: asal sa'i anda",
    "file": "videos/el-zahra-sirah-hajar-dan-zamzam.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "gaya": "3d-low-poly-sirah",
    "caption": "Sa'i yang anda lakukan bermula dengan langkah seorang ibu. Hajar ditinggalkan bersama bayinya, Ismail, di lembah Makkah yang ketika itu tiada penduduk dan tiada air. Beliau berulang-alik di antara Safa dan Marwah sebanyak tujuh kali, dan Rasulullah menyebut itulah asal sa'i (hadis riwayat Bukhari). Hari ini, anda bersa'i di laluan yang sama.\n\nPengajarannya: tawakal itu berusaha sehabis daya, sambil yakin kepada Allah.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#sirah #sai #zamzam #umrah #elzahratravel",
    "dibuat": "2026-12-03",
@@ -919,13 +918,13 @@
     "https://haj.gov.sa/en/Hajj/saai"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "Skrip dan caption LULUS Zaid 2 Dis (skrip/2026-12-02.md), sebelum rakaman. Dirakam 3 Dis; transkrip ElevenLabs sama perkataan demi perkataan dengan skrip lulus; dipotong pada jeda senyap. BELUM ada semakan akhir Zaid pada fail sebenar (visual: arah tawaf, kedudukan, tiada susuk)."
+   "nota_semakan": "Skrip dan caption LULUS Zaid 2 Dis (skrip/2026-12-02.md), sebelum rakaman. Dirakam 3 Dis; transkrip ElevenLabs sama perkataan demi perkataan dengan skrip lulus; dipotong pada jeda senyap. | Semakan akhir Zaid 3 Dis pada fail sebenar (penyemak berasingan dalam sesi Asyraf, frame 1 sesaat + potongan resolusi penuh): tiada susuk manusia, Nabi tidak digambarkan, tawaf lawan arah jam (pasangan frame + kod), label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, teks skrin disokong skrip lulus, caption sama dengan caption lulus. Pusingan pertama DITAHAN (blok tawaf melanggar tembok Hijr Ismail); jejari tawaf dibetulkan, dirender semula, LULUS pada semakan kedua."
   },
   {
    "slug": "el-zahra-tips-kereta-api-haramain",
    "tajuk": "Kereta api laju Makkah ke Madinah: 3 perkara",
    "file": "videos/el-zahra-tips-kereta-api-haramain.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "gaya": "3d-low-poly-tips",
    "caption": "Makkah ke Madinah dengan kereta api laju? Kereta api Haramain menghubungkan Makkah, Jeddah dan Madinah dengan lima stesen, pada kelajuan sehingga 300 kilometer sejam. Stesen Makkah bukan di sebelah Masjidil Haram, jadi rancang perjalanan anda ke stesen.\n\nSimpan video ini untuk perjalanan anda.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#tipsumrah #haramain #madinah #umrah #elzahratravel",
    "dibuat": "2026-12-03",
@@ -938,13 +937,13 @@
     "https://houseofsaud.com/travel/haramain-train-guide/"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "Skrip dan caption LULUS Zaid 2 Dis (skrip/2026-12-02.md), sebelum rakaman. Dirakam 3 Dis; transkrip ElevenLabs sama perkataan demi perkataan dengan skrip lulus; dipotong pada jeda senyap. BELUM ada semakan akhir Zaid pada fail sebenar (visual: arah tawaf, kedudukan, tiada susuk)."
+   "nota_semakan": "Skrip dan caption LULUS Zaid 2 Dis (skrip/2026-12-02.md), sebelum rakaman. Dirakam 3 Dis; transkrip ElevenLabs sama perkataan demi perkataan dengan skrip lulus; dipotong pada jeda senyap. | Semakan akhir Zaid 3 Dis pada fail sebenar (penyemak berasingan dalam sesi Asyraf, frame 1 sesaat + potongan resolusi penuh): tiada susuk manusia, Nabi tidak digambarkan, tawaf lawan arah jam (pasangan frame + kod), label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, teks skrin disokong skrip lulus, caption sama dengan caption lulus."
   },
   {
    "slug": "el-zahra-ziarah-hijr-ismail",
    "tajuk": "Hijr Ismail: kenapa tawaf di luarnya",
    "file": "videos/el-zahra-ziarah-hijr-ismail.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "gaya": "3d-low-poly-tips",
    "caption": "Tembok rendah melengkung di sisi utara Kaabah ini ialah Hijr Ismail. Rasulullah menyebut ia sebahagian daripada Kaabah; Quraisy tidak memasukkannya ketika membina semula kerana kekurangan belanja (hadis riwayat Bukhari). Kerana itu, tawaf dilakukan di luar Hijr Ismail. Rujuk mutawwif anda untuk situasi khusus.\n\nSimpan video ini sebelum umrah anda.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#hijrismail #kaabah #tawaf #umrah #elzahratravel",
    "dibuat": "2026-12-03",
@@ -958,7 +957,7 @@
     "https://www.sunnah.com/bukhari:7243"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "Skrip dan caption LULUS Zaid 2 Dis (skrip/2026-12-02.md), sebelum rakaman. Dirakam 3 Dis; transkrip ElevenLabs sama perkataan demi perkataan dengan skrip lulus; dipotong pada jeda senyap. BELUM ada semakan akhir Zaid pada fail sebenar (visual: arah tawaf, kedudukan, tiada susuk)."
+   "nota_semakan": "Skrip dan caption LULUS Zaid 2 Dis (skrip/2026-12-02.md), sebelum rakaman. Dirakam 3 Dis; transkrip ElevenLabs sama perkataan demi perkataan dengan skrip lulus; dipotong pada jeda senyap. | Semakan akhir Zaid 3 Dis pada fail sebenar (penyemak berasingan dalam sesi Asyraf, frame 1 sesaat + potongan resolusi penuh): tiada susuk manusia, Nabi tidak digambarkan, tawaf lawan arah jam (pasangan frame + kod), label 'Ilustrasi, bukan skala sebenar' dan kad 'Follow @elzahratravel' ada, teks skrin disokong skrip lulus, caption sama dengan caption lulus."
   }
  ]
 }
