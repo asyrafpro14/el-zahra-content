@@ -1,12 +1,12 @@
 from ezlib import *
 random.seed(43)
-SC = [["Sepuluh ribu tentera mara ke sebuah kota.", "Tetapi hari itu berakhir dengan kemaafan.", "Inilah Fathu Makkah."],
+SC = [["Sekitar sepuluh ribu tentera mara ke sebuah kota.", "Tetapi hari itu berakhir dengan kemaafan.", "Inilah Fathu Makkah."],
       ["Tahun kelapan Hijrah.", "Malam sebelum memasuki Makkah,", "setiap tentera diperintah menyalakan api.", "Ribuan unggun api menerangi bukit."],
-      ["Esoknya, tentera Islam masuk dari empat arah.", "Penduduk dijamin selamat jika berada di rumah,", "atau di Masjidil Haram."],
+      ["Esoknya, tentera Islam masuk dari beberapa arah.", "Penduduk dijamin selamat jika berada di rumah,", "atau di Masjidil Haram."],
       ["Makkah dibuka hampir tanpa pertempuran.", "Berhala di sekeliling Kaabah dimusnahkan,", "dan penduduknya dimaafkan."],
       ["Hari ini, jutaan jemaah bertawaf", "di tempat yang sama.", "#Simpan video ini, dan ingat: kemenangan paling besar ialah memaafkan."]]
-S = Script(SC, "we3.json"); T1, T2, T3, T4, T5 = S.TS
-t_tetapi = S.t("Tetapi"); t_inilah = S.t("Inilah"); t_malam = S.t("Malam", 1); t_api = S.t("menyalakan", 1); t_ribuan = S.t("Ribuan", 1); t_masuk = S.t("masuk", 2); t_empat = S.t("empat", 2); t_penduduk = S.t("Penduduk", 2); t_haram = S.t("Masjidil", 2)
+S = Script(SC, os.environ.get("WORDS", "sirah-fathu-makkah.json")); T1, T2, T3, T4, T5 = S.TS
+t_tetapi = S.t("Tetapi"); t_inilah = S.t("Inilah"); t_malam = S.t("Malam", 1); t_api = S.t("menyalakan", 1); t_ribuan = S.t("Ribuan", 1); t_masuk = S.t("masuk", 2); t_empat = S.t("beberapa", 2); t_penduduk = S.t("Penduduk", 2); t_haram = S.t("Masjidil", 2)
 t_dibuka = S.t("dibuka", 3); t_berhala = S.t("Berhala", 3); t_musnah = S.t("dimusnahkan", 3); t_maaf = S.t("dimaafkan", 3); t_tawaf = S.t("bertawaf", 4); t_simpan = S.t("Simpan", 4); t_ingat = S.t("ingat", 4); t_menang = S.t("kemenangan", 4)
 def hgt(x, y):
     r = math.hypot(x, y); a = math.atan2(y, x); n = 0.22 * math.sin(x * 0.21 + 1.3) * math.cos(y * 0.17) + 0.14 * math.sin(x * 0.53 + y * 0.41)
@@ -70,14 +70,14 @@ def env(t):
     if t < T5: return pmix("day", "dawn", (t - (t_maaf - 0.4)) / 1.0)
     return PAL["dawn"]
 def cnt(t):
-    v = int(10000 * ease((t - 0.1) / 0.9)); v = v // 100 * 100 if v < 10000 else 10000; return (("{:,}".format(v), GRN), (" tentera", INK))
+    v = int(10000 * ease((t - 0.1) / 0.9)); v = v // 100 * 100 if v < 10000 else 10000; return (("Sekitar ", INK), ("{:,}".format(v), GRN), (" tentera", INK))
 run(dict(S=S, tag="e3", out=os.environ.get("OUT", "e3.mp4"), build=build, dynamic=dynamic, cam=lambda t: camera(K, t), env=env, fogd=0.006,
     hook=[(0.1, cnt, 330), (t_tetapi - 0.1, [("Berakhir dengan ", INK), ("kemaafan", GOLDT)], 462)],
-    labels=[("Makkah", None, (0, 0, 2.4), 1.2, T2 - 0.2, INK), ("Unggun api", "ribuan, di sekeliling bukit", (-14, 14, 6.0), t_ribuan, T3 - 0.3, GOLDT), ("Utara", None, (0, 15, 1.6), t_empat, t_penduduk - 0.3, GRN), ("Selatan", None, (0, -15, 1.6), t_empat + 0.15, t_penduduk - 0.3, GRN),
-            ("Timur", None, (15, 0, 1.6), t_empat + 0.3, t_penduduk - 0.3, GRN), ("Barat", None, (-15, 0, 1.6), t_empat + 0.45, t_penduduk - 0.3, GRN), ("Masjidil Haram", "selamat", (0, 0, 2.2), t_haram, T4 - 0.3, GOLDT),
+    labels=[("Makkah", None, (0, 0, 2.4), 1.2, T2 - 0.2, INK), ("Unggun api", "ribuan, di sekeliling bukit", (-14, 14, 6.0), t_ribuan, T3 - 0.3, GOLDT),
+            ("Masjidil Haram", "selamat", (0, 0, 2.2), t_haram, T4 - 0.3, GOLDT),
             ("Di rumah", "selamat", (6, -5, 1.4), t_penduduk + 1.7, T4 - 0.3, GRN), ("Kaabah", None, (0, 0, 2.2), t_berhala + 1.3, T5 - 0.3, GOLDT)],
     caps=[(T2 + 0.3, t_malam - 0.2, [("Tahun ", INK), ("8 Hijrah", GOLDT)]), (t_malam - 0.1, t_ribuan - 0.2, [("Malam sebelum ", INK), ("memasuki Makkah", GOLDT)]), (t_ribuan - 0.1, T3 - 0.2, [("Ribuan ", GOLDT), ("unggun api", INK)]),
-          (T3 + 0.2, t_penduduk - 0.2, [("Masuk dari ", INK), ("empat arah", GRN)]), (t_penduduk - 0.1, T4 - 0.2, [("Penduduk ", INK), ("dijamin selamat", GRN)]), (T4 + 0.2, t_berhala - 0.2, [("Hampir tanpa ", INK), ("pertempuran", GRN)]),
+          (T3 + 0.2, t_penduduk - 0.2, [("Masuk dari ", INK), ("beberapa arah", GRN)]), (t_penduduk - 0.1, T4 - 0.2, [("Penduduk ", INK), ("dijamin selamat", GRN)]), (T4 + 0.2, t_berhala - 0.2, [("Hampir tanpa ", INK), ("pertempuran", GRN)]),
           (t_berhala - 0.1, t_maaf - 0.3, [("Berhala ", INK), ("dimusnahkan", REDT)]), (t_maaf - 0.2, T5 - 0.2, [("Penduduk ", INK), ("dimaafkan", GOLDT)]), (T5 + 0.3, t_simpan - 0.2, [("Tawaf ", GOLDT), ("di tempat yang sama", INK)])],
     cta=(t_simpan, t_ingat, t_menang + 1.2), lesson="Kemenangan paling besar ialah memaafkan", white=[t_maaf],
     events={"whoosh": [T2, T3, T4, T5], "boom": [[0.05, 0.7], [t_masuk, 0.6], [t_musnah, 0.8]], "ticks": [t_empat, t_empat + 0.15, t_empat + 0.3, t_empat + 0.45], "riser_end": t_maaf, "shimmer": t_maaf, "pop": [t_simpan, t_ingat]}))

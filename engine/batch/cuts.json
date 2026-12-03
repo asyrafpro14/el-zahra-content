@@ -251,16 +251,10 @@
   "end": 247.23,
   "pad": 0.25
  },
- "fathu-fix-a": {
-  "src": "f",
-  "start": 247.23,
-  "end": 251.07,
-  "pad": 0.25
- },
- "fathu-fix-b": {
-  "src": "f",
-  "start": 251.07,
-  "end": 254.48,
+ "sirah-fathu-makkah": {
+  "src": "g",
+  "start": 0.0,
+  "end": 45.2,
   "pad": 0.25
  }
 }
