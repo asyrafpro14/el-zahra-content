@@ -151,3 +151,11 @@ add("tips-kerusi-roda-masjidil-haram", "tips", "haram", "Kerusi roda di Masjidil
 add("ziarah-maqam-ibrahim", "ziarah", "haram", "Maqam Ibrahim: bukan kubur, tetapi batu", "MAQAM IBRAHIM", ["Maqam Ibrahim ", "bukan kubur"], M,
     ["Batu, bukan kubur", "Ada bekas dua tapak kaki", "Solat sunat tawaf di belakangnya"],
     [["Maqam Ibrahim", "bukan sebuah kubur."], ["Ia sebongkah batu,", "tempat Nabi Ibrahim berdiri", "ketika membina Kaabah.", "Padanya ada bekas dua tapak kaki."], ["Hari ini, batu itu terletak", "berhampiran Kaabah,", "di dalam bekas berkaca."], ["Selepas tawaf,", "jemaah solat sunat dua rakaat", "di belakangnya."], ["#Simpan video ini untuk umrah anda.", "Rujuk mutawwif anda untuk situasi khusus."]])
+
+# Batch 2026-12-06 (skrip/2026-12-06.md). BELUM disemak Zaid dan BELUM dirakam (mp3 disekat dari sesi cloud): guna FAKE=1 untuk semak susun atur.
+add("tips-gelang-keselamatan", "tips", "haram", "Gelang keselamatan di Masjidil Haram: 3 perkara", "GELANG KESELAMATAN: 3 PERKARA", ["Risau anak ", "terpisah?"], "Tanya mutawwif anda di mana mengambilnya",
+    ["Perkhidmatan percuma", "Ada maklumat pengenalan", "Tempat ambil boleh berubah"],
+    [["Risau anak terpisah", "dalam kesesakan Masjidil Haram?", "Tiga perkara tentang gelang keselamatan."], ["Satu: ia perkhidmatan percuma", "untuk kanak-kanak, warga emas", "dan orang kurang upaya."], ["Dua: gelang itu mengandungi", "maklumat pengenalan,", "supaya petugas boleh menghubungi keluarga", "jika terpisah."], ["Tiga: tempat mengambilnya", "boleh berubah,", "jadi tanya mutawwif anda."], ["#Simpan video ini, dan kongsikan kepada keluarga anda."]])
+add("tips-beg-besar-masjidil-haram", "tips", "haram", "Beg besar di Masjidil Haram: 3 perkara", "BEG BESAR: 3 PERKARA", ["Bawa ", "beg besar?"], "Bawa beg kecil sahaja",
+    ["Beg besar tidak dibenarkan masuk", "Ada simpanan bagasi percuma", "Lokasi dan syarat boleh berubah"],
+    [["Bawa beg besar ke Masjidil Haram?", "Tiga perkara untuk anda tahu."], ["Satu: beg besar dan bagasi", "tidak dibenarkan dibawa masuk."], ["Dua: ada perkhidmatan", "simpanan bagasi percuma", "di sekitar masjid,", "untuk tempoh yang terhad."], ["Tiga: lokasi dan syaratnya", "boleh berubah,", "jadi tanya mutawwif anda."], ["#Bawa beg kecil sahaja.", "Simpan video ini sebelum umrah anda."]])
