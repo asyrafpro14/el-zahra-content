@@ -104,6 +104,8 @@ def cam(t):
     R, Hh, Rp, Hp = RR[(k - 1) % 6], HH[(k - 1) % 6], RR[(k - 2) % 6], HH[(k - 2) % 6]
     R = lerp(Rp, R, u) if k > 1 else R; Hh = lerp(Hp, Hh, u) if k > 1 else Hh; a = -1.4 + 1.57 * VAR + (0.10 if VAR % 2 == 0 else -0.10) * t + 0.5 * (k - 1 + u - 1)
     if MOSQ: R, Hh = R * 1.5, Hh * 1.3
+    if MAQAM:   # blok 3 (batu itu terletak berhampiran Kaabah): kamera di sisi TIMUR supaya bekas Maqam kelihatan penuh di hadapan Kaabah dan titik label jatuh padanya
+        w_ = smooth((t - TS[2]) / 1.2) * (1 - smooth((t - TS[3]) / 1.2)); am = 0.18 + 0.05 * (t - TS[2]); da = (am - a + math.pi) % (2 * math.pi) - math.pi; a = a + w_ * da; R = lerp(R, 9.5, w_); Hh = lerp(Hh, 6.0, w_)
     if PRESET == "masa":
         zs = [0.0, 0.1, 0.4, 0.2, 0.05, 0.0]; z = lerp(zs[(k - 2) % 6], zs[(k - 1) % 6], u) if k > 1 else 0.0; sw = 2.0 * math.sin(t * 0.16 + VAR)
         return (lerp(4.5, 4.0, z) + sw, lerp(-30.0, -20.0, z), lerp(19.0, 11.5, z)), (lerp(-1.8, -0.6, z), lerp(3.0, 0.5, z), 0.0)
@@ -136,6 +138,6 @@ def overlay(base, d, t, proj):
             if pp and pp[1] > y0 + 20: label(base, d, proj, txt, None, anc, t, t0, t1, (30, 120, 70) if "hijau" in txt else GOLDT, ymin=y0, dy=120)
 LBL = {"haram": ("Kaabah", (0, 0, 2.4)), "madinah": ("Masjid Nabawi", (0, 0, 2.4)), "quba": ("Masjid Quba", (0, 0, 2.4)), "qiblatain": ("Masjid Qiblatain", (0, 0, 2.4)), "birali": ("Masjid Aisyah (Tan'im)" if TANIM else "Bir Ali (Zulhulaifah)", (0, 0, 2.4)), "masa": ("Laluan sa'i (Mas'a)", (0, 0, 0.6)), "hira": ("Gua Hira", (GUA[0], GUA[1], GUA[2] + 0.8)), "uhud": ("Jabal Uhud", (0, 4, 15.5))}[PRESET]
 run(dict(S=S, tag="tb", out=os.environ.get("OUT", "tips.mp4"), build=build, dynamic=dynamic, cam=cam, env=env, overlay=overlay, fogd=0.006,
-    hook=[(0.1, HOOK, 330)], labels=[(LBL[0], None, LBL[1], 0.8, T2 - 0.2, GOLDT)] + ([("Hijr Ismail", None, (0, 1.9, 0.5), 0.8, T2 - 0.2, GOLDT)] if SP["slug"] == "ziarah-hijr-ismail" else []) + ([("Maqam Ibrahim", None, (1.42, 0.25, 0.7), TS[2] + 0.3, TS[3] - 0.2, GOLDT)] if MAQAM else []), caps=[],
+    hook=[(0.1, HOOK, 330)], labels=[(LBL[0], None, LBL[1], 0.8, T2 - 0.2, GOLDT)] + ([("Hijr Ismail", None, (0, 1.9, 0.5), 0.8, T2 - 0.2, GOLDT)] if SP["slug"] == "ziarah-hijr-ismail" else []) + ([("Maqam Ibrahim", None, (1.42, 0.25, 0.7), TS[2] + 1.3, TS[3] - 0.2, GOLDT)] if MAQAM else []), caps=[],
     cta=(t_simpan, t_simpan + 0.8, t_simpan + 1.6), lesson=LESSON,
     events={"whoosh": list(TS[1:]), "boom": [[0.05, 0.6]], "ticks": [x + 0.2 for x in TS[1:-1]], "riser_end": T2, "shimmer": TL, "pop": [t_simpan, t_simpan + 0.8]}))

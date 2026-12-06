@@ -36,7 +36,7 @@ def col(x, y, z):
 TAWAF = [(random.uniform(RMIN + 0.05, 6.4), random.uniform(0, 6.283), random.uniform(0.8, 1.2)) for _ in range(150)]   # jemaah hari ini
 GRP = [(random.uniform(RMIN, 5.3), random.uniform(0.0, 1.5), random.uniform(0, 6.283)) for _ in range(44)]            # kaum Muslimin (blok sahaja): jejari, sudut di belakang, fasa
 HL0, HLD = 0.7, 1.4                                 # hook: tiga gelang emas (pembilang 1, 2, 3)
-RUN0, RUN1 = t_perintah + 0.6, t_baginda + 1.7      # babak 4: tiga pusingan laju, kemudian perlahan
+RUN0, RUN1 = t_perintah - 0.2, t_baginda + 1.7      # babak 4: tiga pusingan berlari-lari anak (bukan pecut), kemudian perlahan
 WSLOW = 0.5
 def theta(t):   # sudut kumpulan: sentiasa BERTAMBAH dengan masa (lawan arah jam)
     if t <= RUN0: return 0.0
@@ -59,11 +59,17 @@ def ring(d, r, a0, a1, colr, w=0.06):
     for i in range(n):
         p, q = a0 + (a1 - a0) * i / n, a0 + (a1 - a0) * (i + 1) / n
         d.quad(((r - w) * math.cos(p), (r - w) * math.sin(p), 0.07), ((r + w) * math.cos(p), (r + w) * math.sin(p), 0.07), ((r + w) * math.cos(q), (r + w) * math.sin(q), 0.07), ((r - w) * math.cos(q), (r - w) * math.sin(q), 0.07), colr, ds=True, emit=True)
+def kaabah(d):   # Kaabah hari ini: setiap dinding = tiga quad SESATAH (hitam, jalur emas, hitam) + bumbung. Tiada kotak emas berasingan,
+    h = (KS + 0.04) / 2; z1 = KH * 0.68; z2 = z1 + 0.24; z3 = KH + 0.1; c = [(-h, -h), (h, -h), (h, h), (-h, h)]   # jadi jalur emas tidak boleh dilukis di atas bumbung dari mana-mana sudut kamera
+    d.quad(*[(x, y, z3) for x, y in c], (40, 38, 40))
+    for i in range(4):
+        a, b = c[i], c[(i + 1) % 4]
+        for za, zb, colr in ((0, z1, (26, 24, 26)), (z1, z2, (212, 170, 70)), (z2, z3, (26, 24, 26))): d.quad((a[0], a[1], za), (b[0], b[1], za), (b[0], b[1], zb), (a[0], a[1], zb), colr)
 def dynamic(t):
     d = Scene(); glows = []; modern = t < T2 or t >= t_hari
     if modern:
         d.quad((-7.4, -7.4, 0.03), (7.4, -7.4, 0.03), (7.4, 7.4, 0.03), (-7.4, 7.4, 0.03), (238, 232, 218), layer=1, ds=True)
-        d.box(0, 0, 0, KS + 0.04, KS + 0.04, KH + 0.1, (26, 24, 26), top=(40, 38, 40)); d.box(0, 0, KH * 0.68, KS + 0.1, KS + 0.1, 0.24, (212, 170, 70))
+        kaabah(d)
         for i in range(13):   # Hijr Ismail: tembok rendah melengkung di sisi utara (+y)
             a_ = math.pi * i / 12.0; d.box(HJR * math.cos(a_), HJY + HJR * math.sin(a_), 0, 0.33, 0.14, 0.4, (250, 248, 242), rot=a_ + math.pi / 2)
         for r, ph, sp in TAWAF:   # tawaf LAWAN ARAH JAM: sudut bertambah dengan masa
@@ -80,7 +86,7 @@ def dynamic(t):
     if s > 0.03:
         th = theta(t); fast = RUN0 < t < RUN1
         for r, off, ph in GRP:
-            ang = A0 - off + th; z = 0.03 + (0.10 * abs(math.sin(t * 13 + ph)) if fast else 0.0)
+            ang = A0 - off + th; z = 0.03 + (0.08 * abs(math.sin(t * 10 + ph)) if fast else 0.0)
             d.box(r * math.cos(ang), r * math.sin(ang), z, 0.24 * s, 0.24 * s, 0.34 * s, (248, 246, 240), rot=ang)
     return d, glows
 MAP = ((3.0, -50.0, 80.0), (3.0, 14.0, 0.0))
@@ -90,7 +96,12 @@ K = [(0.0, (16.5, -10.5, 10.5), (0, 0, 1.3)), (T2 - 0.2, (17.5, -8.0, 10.0), (0,
      (T4 + 1.4, (9.5, -14.5, 12.5), (0, 0, 0.6)), (t_baginda, (11.5, -13.5, 12.5), (0, 0, 0.6)), (T5 - 0.2, (13.5, -12.0, 12.0), (0, 0, 0.6)),
      (T5 + 1.6, (2.0, -44.0, 70.0), (2.0, 13.0, 0.0)), (T6 - 0.1, (3.0, -50.0, 80.0), (3.0, 14.0, 0.0)),
      (T6 + 1.6, (14, 18, 13.5), (0, 0, 1.2)), (t_peng, (10.5, 20, 13), (0, 0, 1.2)), (t_follow, (7, 21.5, 14), (0, 0, 1.2)), (S.END, (5, 22, 15), (0, 0, 1.2))]   # penutup dari sisi utara: tembok Hijr kelihatan
-def cam(t): return camera(K, t, lift=0)
+CA, CB = T6 - 0.1, T6 + 1.6   # peralihan peta -> penutup: lengkung mengelilingi sisi timur (azimut -90 -> 52 darjah), TIDAK melintas tepat di atas Kaabah (ufuk tidak senget)
+def cam(t):
+    if CA < t < CB:
+        u = smooth((t - CA) / (CB - CA)); az = lerp(-math.pi / 2, math.atan2(18.0, 14.0), u); rad = lerp(64.0, math.hypot(14.0, 18.0), u); g = np.array([3.0, 14.0, 0.0]) * (1 - u) + np.array([0.0, 0.0, 1.2]) * u
+        return g + np.array([rad * math.cos(az), rad * math.sin(az), lerp(80.0, 12.3, u)]), g
+    return camera(K, t, lift=0)
 def env(t):
     if t < T2: return PAL["day"]
     if t < T3: return pmix("day", "dawn", (t - T2) / 1.5)

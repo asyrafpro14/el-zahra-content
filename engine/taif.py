@@ -17,6 +17,7 @@ t_abu = S.t("Abu", 1); t_baginda = S.t("baginda", 1); t_ke = S.t("ke", 1); t_tai
 t_menolak = S.t("menolak", 2); t_dilontar = S.t("dilontar", 2); t_batu = S.t("batu", 2)
 t_malaikat = S.t("malaikat", 3); t_gunung = S.t("gunung", 3); t_himpit = S.t("menghimpit", 3); t_dua = S.t("dua", 3)
 t_aku = S.t("aku", 4); t_ketu = S.t("keturunan", 4); t_sembah = S.t("menyembah", 4); t_kemudian = S.t("Kemudian", 4); t_penduduk = S.t("penduduk", 4)
+TC = t_kemudian - 0.08   # potongan ke Taif: SELEPAS jawapan baginda tamat ("semata-mata"); sebelum itu dunia dua gunung tanpa kota (semakan Zaid 6 Dis 2026)
 t_hari = S.t("Hari", 5); t_makkah = S.t("Makkah", 5); t_peng = S.t("Pengajarannya", 5); t_follow = S.t("Follow", 5); t_untuk = S.t("untuk", 5)
 STORM = ((0.62, 0.60, 0.72), (0.30, 0.30, 0.40), (96, 90, 112), (30, 30, 54), (124, 106, 122))
 def cat(*As): return [np.concatenate(x) for x in zip(*As)]
@@ -133,9 +134,11 @@ CARS = [(k / 7.0 + random.uniform(-0.03, 0.03), random.choice([(248, 246, 240), 
 random.setstate(st0)
 def dynamic(t):
     if t < T2: return Dyn(WU), []
-    if T4 <= t < T5:   # dua gunung, awan gelap; gunung TIDAK bergerak
-        d = Dyn(WG)
-        for x, y, z, sx, sy, h, ph in CLG: cloud(d, x + 1.6 * math.sin(t * 0.25 + ph), y, z, sx, sy, h)
+    if T4 <= t < TC:   # dua gunung, awan gelap; gunung TIDAK bergerak. Sepanjang jawapan baginda awan terbuka ke tepi (cahaya melalui env sahaja); TIADA kota dalam dunia ini
+        d = Dyn(WG); op = smooth((t - t_aku) / (t_ketu + 0.4 - t_aku)) if t >= T5 else 0.0
+        if op < 0.985:
+            for x, y, z, sx, sy, h, ph in CLG:
+                s_ = 1 - 0.85 * op; cloud(d, x + 1.6 * math.sin(t * 0.25 + ph) + (1 if x >= 0 else -1) * 46 * op, y, z + 4 * op, sx * s_, sy * s_, h * s_)
         return d, []
     if t >= T6:   # Taif hari ini: kenderaan kecil di jalan gunung dari Makkah
         d = Dyn(WMOD)
@@ -153,11 +156,7 @@ def dynamic(t):
             x, y, _ = tfp(RWL + lerp(a0, a1, k), lerp(b0, b1, k)); d.box(x, y, PZ + 0.05 + 0.04 * abs(math.sin(t * 8 + ph)), 0.3, 0.3, 0.42, colr, rot=GA)
         for a, b, s_, r_, tone in STONES:
             x, y, _ = tfp(RWL + a, b); d.box(x, y, PZ + 0.04, s_, s_ * 0.8, s_ * 0.6, (98 * tone, 92 * tone, 90 * tone), top=(128 * tone, 122 * tone, 118 * tone), rot=r_)
-    else:   # awan gelap terbuka di atas Taif, cahaya pagi (melalui env sahaja)
-        op = smooth((t - t_aku) / (t_ketu + 0.4 - t_aku))
-        if op < 0.985:
-            for a, b, z, sx, sy, h, ph in CLT:
-                s_ = 1 - 0.85 * op; x, y, _ = tfp(a, b + (1 if b >= 0 else -1) * 30 * op + 0.8 * math.sin(t * 0.3 + ph)); cloud(d, x, y, PZ + z + 3 * op, sx * s_, sy * s_, h * s_, rot=GA + 1.5708)
+    # t >= TC: Taif pada siang cerah, TIADA awan gelap (awan dan dua gunung hanya dalam dunia G)
     return d, []
 def P(a, b, z): return tfp(a, b, PZ + z)
 GZ = (0.0, 7.0, 15.0)
@@ -165,7 +164,8 @@ K = [(0.0, (7, -66, 8.5), (0, UY, 10.5)), (T2 - 0.002, (4, -56, 7.5), (0, UY, 10
      (T2, (MK[0] + O[0] * 80, MK[1] + O[1] * 80, 51), pt(0.31, 0) + (0.0,)), (t_ke, (MK[0] + O[0] * 78, MK[1] + O[1] * 78, 50), pt(0.32, 0) + (0.0,)), (T3 - 0.002, (MK[0] + O[0] * 74, MK[1] + O[1] * 74, 48), pt(0.34, 0) + (0.0,)),
      (T3, P(RWL + 14, 3.5, 4.6), P(RWL + 1.2, 0, 0.5)), (t_menolak + 0.4, P(RWL + 12.5, 2.8, 4.0), P(RWL + 1.6, 0, 0.5)), (t_batu, P(RWL + 22, 1.6, 3.2), P(RWL + 8, 0, 0.2)), (T4 - 0.002, P(RWL + 23, 1.0, 3.0), P(RWL + 8.5, 0, 0.2)),
      (T4, (0, -78, 5), GZ), (T5 - 0.002, (0, -64, 6.5), GZ),
-     (T5, P(47, -3, 6.5), P(0, 0, 5.2)), (t_ketu, P(45, 0, 8.5), P(0, 0, 4.2)), (T6 - 0.002, P(43, 4, 12), P(0, 0, 2.6)),
+     (T5, (-5, -70, 8), (0.0, 7.0, 15.5)), (TC - 0.002, (4, -58, 12), (0.0, 7.0, 17.0)),
+     (TC, P(23, 8, 35), P(0, 0, 0)), (T6 - 0.002, P(20, 6, 31), P(0, 0, 0)),   # Taif dari atas (tiada ufuk, tiada puncak mengapit kota)
      (T6, P(-8, 46, 13), P(0, 0, 3.0)), (t_makkah - 0.6, P(-40, 16, 30), P(18, 0, -2.0)), (t_peng, P(-44, 7, 33), P(20, 0, -2.5)), (S.END, P(-47, -2, 35), P(21, 0, -2.5))]
 def cam(t): return camera(K, t, lift=0)
 def env(t):
@@ -173,7 +173,7 @@ def env(t):
     if t < T3: return pmix("dawn", "day", (t - T2) / 2.5)
     if t < T4: return pmix("day", "war", (t - t_menolak + 0.5) / 1.2)
     if t < T5: return STORM
-    if t < T6: return pmix(pmix(STORM, "dawn", (t - t_aku) / (t_ketu + 0.4 - t_aku)), "day", (t - t_kemudian) / 2.0)
+    if t < T6: return pmix(pmix(STORM, "dawn", (t - t_aku) / (t_ketu + 0.4 - t_aku)), "day", (t - t_sembah) / 1.6)   # siang penuh sebelum potongan ke Taif
     return PAL["day"]
 def overlay(base, d, t, proj):   # satu label "Dua gunung" dengan dua garisan ke dua puncak
     t0, t1 = t_gunung - 0.1, T5 - 0.3
@@ -190,14 +190,14 @@ run(dict(S=S, tag="taif", out=os.environ.get("OUT", "taif.mp4"), build=build, dy
     labels=[("Jabal Uhud", None, (0, UY, 17.5), 0.6, T2 - 0.3, INK),
             ("Makkah", None, (MK[0], MK[1], 2.0), T2 + 0.5, T3 - 0.3, INK), ("Taif", None, (TF[0], TF[1], PZ + 1.5), t_taif - 0.1, T3 - 0.3, GOLDT),
             ("Taif", None, P(RWL, 0, 1.8), T3 + 0.4, t_dilontar - 0.2, INK),
-            ("Keturunan mereka", None, P(0, 0, 1.6), t_ketu - 0.1, t_kemudian - 0.2, GRN), ("Taif", None, P(0, 0, 1.6), t_penduduk - 0.1, T6 - 0.3, GRN),
+            ("Taif", None, P(0, 0, 1.6), t_penduduk - 0.1, T6 - 0.3, GRN),
             ("Taif", "hari ini", P(0, 0, 3.2), T6 + 0.5, t_follow - 0.3, GRN), ("Makkah", None, (MK[0], MK[1], 2.0), t_makkah - 0.3, t_follow - 0.3, INK)],
     caps=[(T2 + 0.3, t_baginda - 0.3, [("Selepas pemergian ", INK), ("Abu Talib", GOLDT)]), (t_ke - 0.1, T3 - 0.2, [("Ke Taif ", GOLDT), ("untuk berdakwah", INK)]),
           (T3 + 0.25, t_dilontar - 0.25, [("Penduduknya ", INK), ("menolak", REDT)]), (t_batu - 0.3, T4 - 0.2, [("Lebih berat ", INK), ("daripada Uhud", REDT)]),
           (T4 + 0.3, t_malaikat - 0.2, [("Hadis riwayat ", INK), ("Bukhari dan Muslim", GOLDT)]),
-          (t_aku - 0.1, t_sembah - 0.3, [("Aku ", INK), ("berharap", GRN)]), (t_sembah - 0.1, t_kemudian - 0.25, [("Menyembah ", INK), ("Allah semata-mata", GRN)]),
+          (t_aku - 0.1, t_sembah - 0.3, [("Aku ", INK), ("berharap", GRN)]), (t_sembah - 0.1, TC - 0.3, [("Menyembah ", INK), ("Allah semata-mata", GRN)]),
           (t_penduduk - 0.1, T6 - 0.2, [("Penduduk Taif ", INK), ("memeluk Islam", GRN)]),
           (T6 + 0.3, t_peng - 0.3, [("Ziarah Taif ", GOLDT), ("dari Makkah", INK)]), (t_peng + 0.2, t_follow - 0.2, [("Balas dengan ", INK), ("doa dan harapan", GRN)])],
-    cta=(t_follow, t_untuk, t_untuk + 0.8), lesson="Balas keburukan dengan doa dan harapan", white=[t_hari],
-    events={"whoosh": [T2, T3, T4, T5, T6], "boom": [[t_menolak, 0.5], [t_batu, 0.4]], "ticks": [t_ke, t_ke + 0.6, t_ke + 1.2, t_ke + 1.8, t_ke + 2.4],
+    cta=(t_follow, t_untuk, t_untuk + 0.8), lesson="Balas keburukan dengan doa dan harapan", white=[TC, t_hari],
+    events={"whoosh": [T2, T3, T4, T5, TC, T6], "boom": [[t_menolak, 0.5], [t_batu, 0.4]], "ticks": [t_ke, t_ke + 0.6, t_ke + 1.2, t_ke + 1.8, t_ke + 2.4],
             "riser_end": t_ketu, "shimmer": t_ketu + 0.1, "wind": [T4 - 0.2, t_aku + 1.5], "pop": [t_follow, t_untuk]}))
