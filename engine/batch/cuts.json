@@ -256,5 +256,95 @@
   "start": 0.0,
   "end": 45.2,
   "pad": 0.25
+ },
+ "sirah-umrah-qada-asal-ramal": {
+  "src": "g",
+  "start": 0.0,
+  "end": 52.701,
+  "pad": 0.25
+ },
+ "tips-bank-kuasa": {
+  "src": "g",
+  "start": 52.701,
+  "end": 80.154,
+  "pad": 0.25
+ },
+ "tips-bawa-ubat": {
+  "src": "g",
+  "start": 80.154,
+  "end": 103.461,
+  "pad": 0.25
+ },
+ "sirah-khutbah-arafah": {
+  "src": "g",
+  "start": 103.461,
+  "end": 152.901,
+  "pad": 0.25
+ },
+ "tips-suntikan-meningitis": {
+  "src": "g",
+  "start": 152.901,
+  "end": 180.181,
+  "pad": 0.25
+ },
+ "syarat-sah-sai": {
+  "src": "g",
+  "start": 180.181,
+  "end": 207.861,
+  "pad": 0.25
+ },
+ "sirah-perjalanan-ke-taif": {
+  "src": "g",
+  "start": 207.861,
+  "end": 256.501,
+  "pad": 0.25
+ },
+ "tips-kerusi-roda-masjidil-haram": {
+  "src": "g",
+  "start": 256.501,
+  "end": 283.621,
+  "pad": 0.25
+ },
+ "ziarah-maqam-ibrahim": {
+  "src": "g",
+  "start": 283.621,
+  "end": 309.28,
+  "pad": 0.25
+ },
+ "sirah-persaudaraan-muhajirin-ansar": {
+  "src": "h",
+  "start": 0.0,
+  "end": 45.715,
+  "pad": 0.25
+ },
+ "tips-gelang-keselamatan": {
+  "src": "h",
+  "start": 45.715,
+  "end": 72.408,
+  "pad": 0.25
+ },
+ "tips-beg-besar-masjidil-haram": {
+  "src": "h",
+  "start": 72.408,
+  "end": 96.115,
+  "pad": 0.25
+ },
+ "talbiah-umrah": {
+  "src": "h",
+  "start": 96.115,
+  "end": 120.328,
+  "pad": 0.25
+ },
+ "ziarah-masjid-aisyah-tanim": {
+  "src": "h",
+  "start": 120.328,
+  "end": 145.368,
+  "pad": 0.25
+ },
+ "adab-bergambar-masjidil-haram": {
+  "src": "h",
+  "start": 145.368,
+  "end": 168.24,
+  "pad": 0.25
  }
 }

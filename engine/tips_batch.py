@@ -3,7 +3,9 @@
 # PRESET: uhud (rabung Jabal Uhud, kawasan makam syuhada di selatan), haram (Kaabah), madinah (Masjid Nabawi), quba, qiblatain, birali (masjid putih; birali = miqat Zulhulaifah), hira (Jabal Nur), masa (laluan sa'i: Safa di selatan, Marwah di utara, Kaabah di barat).
 from ezlib import *
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "batch")); from specs import V
-SP = V[os.environ["SLUG"]]; PRESET = SP["preset"]; TAJUK, SC, ROWS, LESSON = SP["kad"], SP["sc"], SP["rows"], SP["lesson"]
+SP = V[os.environ["SLUG"]]; PRESET = SP["preset"]; TANIM = PRESET == "tanim"; PRESET = "birali" if TANIM else PRESET   # tanim: masjid putih yang sama, label Masjid Aisyah
+MAQAM = SP["slug"] == "ziarah-maqam-ibrahim"   # bekas kecil emas di sisi TIMUR Kaabah (x positif, sisi pintu), di dalam jejari tawaf minimum 2.0; tiada tapak kaki atau susuk
+TAJUK, SC, ROWS, LESSON = SP["kad"], SP["sc"], SP["rows"], SP["lesson"]
 HOOK = [(SP["hook"][0], GOLDT), (SP["hook"][1], INK)]
 SEED = sum(ord(c) for c in SP["slug"]); random.seed(SEED); VAR = SEED % 4
 S = Script(SC, os.environ.get("WORDS", "words/%s.json" % SP["slug"])); TS = S.TS; T2 = TS[1]; TL = TS[-1]; t_simpan = S.st(S.SC_FIRST[-1])
@@ -43,6 +45,7 @@ def build():
         # Hijr Ismail: tembok rendah melengkung di sisi UTARA Kaabah (y positif). Jejari luar 1.75 < jejari tawaf minimum 2.0, jadi jemaah sentiasa di LUAR Hijr.
         for i in range(13):
             a_ = math.pi * i / 12.0; sc.box(1.0 * math.cos(a_), 0.75 + 1.0 * math.sin(a_), 0, 0.3, 0.14, 0.34, (250, 248, 242), rot=a_ + math.pi / 2)
+        if MAQAM: sc.box(1.42, 0.25, 0, 0.2, 0.2, 0.42, (212, 170, 70), top=(236, 200, 110)); sc.pyramid(1.42, 0.25, 0.42, 0.15, 0.2, (190, 150, 56), n=6)
     elif PRESET == "masa":
         city(sc, hgt, -2, 0, 19, 230, hole=12.5); sc.quad((-12, -11, 0.03), (5, -11, 0.03), (5, 11, 0.03), (-12, 11, 0.03), (236, 226, 204), layer=1, ds=True)
         sc.box(KX, KY, 0, 1.5, 1.5, 1.8, (26, 24, 26), top=(40, 38, 40)); sc.box(KX, KY, 1.25, 1.54, 1.54, 0.16, (212, 170, 70))
@@ -131,8 +134,8 @@ def overlay(base, d, t, proj):
             pp = proj(anc)
             if txt not in ("Safa", "Marwah") and not SAI_LBL: continue
             if pp and pp[1] > y0 + 20: label(base, d, proj, txt, None, anc, t, t0, t1, (30, 120, 70) if "hijau" in txt else GOLDT, ymin=y0, dy=120)
-LBL = {"haram": ("Kaabah", (0, 0, 2.4)), "madinah": ("Masjid Nabawi", (0, 0, 2.4)), "quba": ("Masjid Quba", (0, 0, 2.4)), "qiblatain": ("Masjid Qiblatain", (0, 0, 2.4)), "birali": ("Bir Ali (Zulhulaifah)", (0, 0, 2.4)), "masa": ("Laluan sa'i (Mas'a)", (0, 0, 0.6)), "hira": ("Gua Hira", (GUA[0], GUA[1], GUA[2] + 0.8)), "uhud": ("Jabal Uhud", (0, 4, 15.5))}[PRESET]
+LBL = {"haram": ("Kaabah", (0, 0, 2.4)), "madinah": ("Masjid Nabawi", (0, 0, 2.4)), "quba": ("Masjid Quba", (0, 0, 2.4)), "qiblatain": ("Masjid Qiblatain", (0, 0, 2.4)), "birali": ("Masjid Aisyah (Tan'im)" if TANIM else "Bir Ali (Zulhulaifah)", (0, 0, 2.4)), "masa": ("Laluan sa'i (Mas'a)", (0, 0, 0.6)), "hira": ("Gua Hira", (GUA[0], GUA[1], GUA[2] + 0.8)), "uhud": ("Jabal Uhud", (0, 4, 15.5))}[PRESET]
 run(dict(S=S, tag="tb", out=os.environ.get("OUT", "tips.mp4"), build=build, dynamic=dynamic, cam=cam, env=env, overlay=overlay, fogd=0.006,
-    hook=[(0.1, HOOK, 330)], labels=[(LBL[0], None, LBL[1], 0.8, T2 - 0.2, GOLDT)] + ([("Hijr Ismail", None, (0, 1.9, 0.5), 0.8, T2 - 0.2, GOLDT)] if SP["slug"] == "ziarah-hijr-ismail" else []), caps=[],
+    hook=[(0.1, HOOK, 330)], labels=[(LBL[0], None, LBL[1], 0.8, T2 - 0.2, GOLDT)] + ([("Hijr Ismail", None, (0, 1.9, 0.5), 0.8, T2 - 0.2, GOLDT)] if SP["slug"] == "ziarah-hijr-ismail" else []) + ([("Maqam Ibrahim", None, (1.42, 0.25, 0.7), TS[2] + 0.3, TS[3] - 0.2, GOLDT)] if MAQAM else []), caps=[],
     cta=(t_simpan, t_simpan + 0.8, t_simpan + 1.6), lesson=LESSON,
     events={"whoosh": list(TS[1:]), "boom": [[0.05, 0.6]], "ticks": [x + 0.2 for x in TS[1:-1]], "riser_end": T2, "shimmer": TL, "pop": [t_simpan, t_simpan + 0.8]}))
