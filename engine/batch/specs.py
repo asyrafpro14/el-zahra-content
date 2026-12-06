@@ -168,3 +168,11 @@ add("ziarah-masjid-aisyah-tanim", "ziarah", "tanim", "Masjid Aisyah di Tan'im: 3
 add("adab-bergambar-masjidil-haram", "adab", "haram", "3 adab bergambar di Masjidil Haram", "3 ADAB BERGAMBAR", ["Bergambar ", "di Kaabah?"], "Utamakan ibadah, hormati jemaah lain",
     ["Utamakan ibadah, jangan leka", "Minta izin sebelum merakam", "Jangan halang laluan jemaah"],
     [["Mahu bergambar di depan Kaabah?", "Tiga adab yang pernah diingatkan", "Kementerian Haji dan Umrah", "Arab Saudi."], ["Satu: jangan leka bergambar,", "utamakan ibadah anda."], ["Dua: jangan rakam jemaah lain", "tanpa izin mereka."], ["Tiga: jangan berhenti lama", "untuk bergambar,", "supaya laluan jemaah", "tidak terhalang."], ["#Simpan video ini,", "dan kongsikan kepada rombongan anda."]])
+
+# Batch 2026-12-07 (skrip/2026-12-07.md). BELUM disemak Zaid dan BELUM dirakam (mp3 disekat dari sesi cloud): guna FAKE=1 untuk semak susun atur.
+add("tips-latihan-berjalan", "tips", "masa", "Latihan berjalan sebelum umrah: 3 persediaan", "LATIHAN BERJALAN: 3 PERSEDIAAN", ["Larat berjalan ", "3 kilometer?"], "Mulakan dari sekarang",
+    ["Berjalan kaki setiap hari", "Senaman ikut tahap kesihatan", "Simpan tenaga sebelum berlepas"],
+    [["Sa'i sahaja lebih kurang", "tiga kilometer berjalan kaki.", "Tiga persediaan sebelum umrah."], ["Satu: jadikan berjalan kaki", "rutin harian anda,", "mulai sekarang."], ["Dua: bersenam mengikut", "tahap kesihatan anda,", "lebih awal dan kerap."], ["Tiga: simpan tenaga", "menjelang hari berlepas,", "jangan terlalu penat."], ["#Simpan video ini,", "dan kongsikan kepada rombongan anda."]])
+add("larangan-tanah-haram", "pantang-larang", "haram", "3 larangan di Tanah Haram Makkah", "3 LARANGAN DI TANAH HARAM", ["Tanah Haram ", "ada larangan"], M,
+    ["Jangan memburu binatang buruan", "Jangan potong atau cabut pokok", "Barang tercicir: maklumkan petugas"],
+    [["Tiga larangan di Tanah Haram Makkah", "yang ramai tidak tahu."], ["Satu: jangan memburu", "atau mengganggu binatang buruan."], ["Dua: jangan memotong", "atau mencabut pokok", "dan tumbuhannya."], ["Tiga: jangan mengambil", "barang tercicir untuk diri sendiri.", "Maklumkan kepada petugas."], ["Larangan ini disebut", "dalam hadis riwayat Bukhari."], ["#Simpan video ini.", "Rujuk mutawwif anda untuk situasi khusus."]])
