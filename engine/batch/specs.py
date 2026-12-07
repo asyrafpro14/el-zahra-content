@@ -169,7 +169,7 @@ add("adab-bergambar-masjidil-haram", "adab", "haram", "3 adab bergambar di Masji
     ["Utamakan ibadah, jangan leka", "Minta izin sebelum merakam", "Jangan halang laluan jemaah"],
     [["Mahu bergambar di depan Kaabah?", "Tiga adab yang pernah diingatkan", "Kementerian Haji dan Umrah", "Arab Saudi."], ["Satu: jangan leka bergambar,", "utamakan ibadah anda."], ["Dua: jangan rakam jemaah lain", "tanpa izin mereka."], ["Tiga: jangan berhenti lama", "untuk bergambar,", "supaya laluan jemaah", "tidak terhalang."], ["#Simpan video ini,", "dan kongsikan kepada rombongan anda."]])
 
-# Batch 2026-12-07 (skrip/2026-12-07.md). BELUM disemak Zaid dan BELUM dirakam (mp3 disekat dari sesi cloud): guna FAKE=1 untuk semak susun atur.
+# Batch 2026-12-07 (skrip/2026-12-07.md). Semakan Zaid 7 Dis: tips-latihan-berjalan LULUS (belum dirakam); larangan-tanah-haram DITAHAN, JANGAN rakam atau render sehingga skrip dibetulkan dan disemak semula.
 add("tips-latihan-berjalan", "tips", "masa", "Latihan berjalan sebelum umrah: 3 persediaan", "LATIHAN BERJALAN: 3 PERSEDIAAN", ["Larat berjalan ", "3 kilometer?"], "Mulakan dari sekarang",
     ["Berjalan kaki setiap hari", "Senaman ikut tahap kesihatan", "Simpan tenaga sebelum berlepas"],
     [["Sa'i sahaja lebih kurang", "tiga kilometer berjalan kaki.", "Tiga persediaan sebelum umrah."], ["Satu: jadikan berjalan kaki", "rutin harian anda,", "mulai sekarang."], ["Dua: bersenam mengikut", "tahap kesihatan anda,", "lebih awal dan kerap."], ["Tiga: simpan tenaga", "menjelang hari berlepas,", "jangan terlalu penat."], ["#Simpan video ini,", "dan kongsikan kepada rombongan anda."]])
