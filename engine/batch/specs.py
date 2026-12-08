@@ -184,3 +184,11 @@ add("tips-cecair-beg-tangan", "tips", "madinah", "Cecair dalam beg tangan: 3 per
 add("ziarah-kiswah-kaabah", "ziarah", "haram", "Kiswah Kaabah: 3 fakta", "KISWAH KAABAH: 3 FAKTA", ["Kain hitam ", "Kaabah"], "Perhatikan sulamannya",
     ["Sutera asli, dicelup hitam", "Ayat Al-Quran, benang perak bersalut emas", "Diganti setiap tahun, 1 Muharam"],
     [["Kain hitam yang menyelubungi Kaabah", "dipanggil Kiswah.", "Tiga fakta untuk anda tahu."], ["Satu: ia ditenun daripada", "sutera asli yang dicelup hitam."], ["Dua: ayat-ayat Al-Quran", "disulam padanya dengan", "benang perak bersalut emas."], ["Tiga: ia diganti setiap tahun,", "kini pada satu Muharam."], ["Apabila tiba di Masjidil Haram,", "perhatikan sulamannya."], ["#Simpan video ini."]])
+
+# Batch 2026-12-09 (skrip/2026-12-09.md). BELUM disemak Zaid, BELUM dirakam: guna FAKE=1 untuk semak susun atur. Isytihar kastam: angka had sengaja digugurkan (sumber bercanggah).
+add("tips-nombor-kecemasan", "tips", "haram", "3 nombor telefon untuk disimpan sebelum umrah", "3 NOMBOR UNTUK DISIMPAN", ["Simpan ", "3 nombor ini"], "Simpan juga nombor mutawwif anda",
+    ["911: kecemasan dan keselamatan", "937: Kementerian Kesihatan, 24 jam", "1966: Kementerian Haji dan Umrah"],
+    [["Tiga nombor telefon", "untuk disimpan sebelum umrah."], ["Satu: sembilan satu satu,", "untuk kecemasan dan keselamatan."], ["Dua: sembilan tiga tujuh,", "talian Kementerian Kesihatan Arab Saudi,", "dua puluh empat jam."], ["Tiga: satu sembilan enam enam,", "pusat khidmat jemaah", "Kementerian Haji dan Umrah."], ["#Simpan video ini,", "dan simpan juga nombor mutawwif anda."]])
+add("tips-isytihar-kastam", "tips", "madinah", "Isytihar kastam Arab Saudi: 3 perkara", "ISYTIHAR KASTAM: 3 PERKARA", ["Bawa wang ", "atau emas?"], "Semak dengan agensi anda",
+    ["Wang, emas, barang kemas bernilai tinggi", "Borang isytihar dalam talian", "Had boleh berubah, semak dahulu"],
+    [["Bawa wang tunai atau emas", "yang banyak ke Arab Saudi?", "Tiga perkara."], ["Satu: wang, emas dan barang kemas", "bernilai tinggi perlu diisytihar", "kepada kastam,", "semasa masuk dan keluar."], ["Dua: borang isytihar boleh diisi", "secara dalam talian,", "di laman kastam Arab Saudi."], ["Tiga: hadnya boleh berubah,", "jadi semak dengan agensi anda", "sebelum berlepas."], ["#Simpan video ini."]])
