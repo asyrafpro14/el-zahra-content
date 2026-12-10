@@ -57,11 +57,9 @@ def dynamic(t):
     if t < T3 + 0.4:
         v = 1 - smooth((t - T3 + 0.2) / 0.5)
         for x, y, ph in F12: flag(d, x, y, t, ph, ease((t - t_dua - 0.06 * ph) / 0.35) * v)
-        if t > t_lalu: glows.append((AQ[0], AQ[1], hgt(*AQ) + 0.6, 1.5 * v))
     if T4 - 0.2 < t < T5 + 0.4:
         v = 1 - smooth((t - T5 + 0.2) / 0.5)
         for i, (x, y, ph) in enumerate(F70): flag(d, x, y, t, ph, ease((t - t_lebih - 0.03 * i) / 0.35) * v)
-        if t > t_berjanji: glows.append((AQ[0], AQ[1], hgt(*AQ) + 0.6, 2.2 * v))
     # garisan bertitik emas pada peta: babak 3 (Mus'ab diutus ke Yathrib), babak 5 (jalan hijrah ke Madinah)
     u3 = clamp((t - t_utus) / max(0.6, t_ajar - t_utus)) * (1 - smooth((t - T4 + 0.3) / 0.5)) if t < T4 + 0.3 else 0.0
     u5 = clamp((t - t_baiah - 0.3) / max(0.6, t_madinah - t_baiah)) * (1 - smooth((t - T6 + 0.2) / 0.5)) if t > T5 - 0.2 else 0.0

@@ -29,9 +29,11 @@ PATH = [(HX, HY), (-15.0, -18.5), (-9.5, -13.5), (-5.0, -10.5), (-0.5, -8.0), (3
 ND = 46; DOTS = [polyline(PATH, i / (ND - 1.0)) for i in range(ND)]
 def build():
     sc = Scene(); terrain(sc, hgt, col, n=70, ext=84.0); city(sc, hgt, MK[0], MK[1], 9.5, 120, hole=0.0)
-    gx, gy, gz = GUA; z0 = gz - 0.9   # gua: bongkah batu berwarna gunung dengan bukaan gelap di muka selatan (bukan kiub hitam)
-    sc.box(gx, gy, z0, 1.6, 1.1, 1.0, (128, 96, 80), top=(150, 114, 94)); sc.pyramid(gx - 0.2, gy + 0.1, z0 + 1.0, 0.8, 0.5, (138, 104, 86), n=5)
-    sc.quad((gx - 0.32, gy - 0.56, z0), (gx + 0.32, gy - 0.56, z0), (gx + 0.24, gy - 0.56, z0 + 0.7), (gx - 0.24, gy - 0.56, z0 + 0.7), (30, 22, 22), ds=True, emit=True)
+    gx, gy, gz = GUA; z0 = gz - 0.9   # gua: longgokan batu tidak sekata berwarna perang (kekal perang pada waktu malam), bukaan gelap di muka selatan; BUKAN kiub
+    R1, R2, R3 = (150, 112, 88), (168, 128, 100), (132, 98, 78)
+    sc.box(gx, gy + 0.1, z0, 2.0, 1.2, 0.62, R1, top=R2, emit=True); sc.box(gx - 0.35, gy + 0.25, z0 + 0.62, 1.2, 0.8, 0.3, R3, top=R2, rot=-0.35, emit=True)
+    sc.pyramid(gx + 0.55, gy + 0.3, z0 + 0.62, 0.6, 0.45, R2, n=5, rot=0.4, emit=True); sc.pyramid(gx - 1.25, gy - 0.1, z0 - 0.1, 0.7, 0.7, R3, n=5, emit=True); sc.pyramid(gx + 1.3, gy + 0.1, z0 - 0.1, 0.6, 0.55, R1, n=6, rot=0.7, emit=True)
+    sc.quad((gx - 0.36, gy - 0.52, z0), (gx + 0.36, gy - 0.52, z0), (gx + 0.2, gy - 0.52, z0 + 0.52), (gx - 0.2, gy - 0.52, z0 + 0.52), (22, 16, 16), ds=True, emit=True)
     return sc
 GOLD, WARM = (255, 214, 120), (255, 176, 96)
 def ring(d, c, r, w, col):
@@ -54,7 +56,7 @@ def dynamic(t):
     for tp in PULSE:
         age = t - tp
         if 0 <= age < 2.2: ring(d, (gx, gy - 0.5, gz - 0.2), 0.5 + age * 3.4, max(0.06, 0.34 - 0.13 * age), GOLD)
-    if t_malaikat - 0.3 < t < T4 + 0.8 or t > t_hari: glows.append((gx, gy, gz, (3.0 if t < T6 else 2.0) + 0.5 * math.sin(t * 2.4)))
+    if t_bacalah < t < T4 + 0.8 or t > t_hari: glows.append((gx, gy, gz, (3.0 if t < T6 else 2.0) + 0.5 * math.sin(t * 2.4)))
     # rumah di Makkah: lebih besar sedikit, tingkap menyala hangat apabila Baginda pulang (tiada susuk)
     z0 = hgt(HX, HY); d.box(HX, HY, z0 - 0.05, 2.0, 1.7, 1.5, (212, 174, 128), top=(240, 210, 164))
     lit = smooth((t - t_pulang - 0.6) / 1.2)
@@ -79,7 +81,7 @@ GC = (GUA[0], GUA[1], GUA[2] + 0.8)
 run(dict(S=S, tag="wy", out=os.environ.get("OUT", "wahyu.mp4"), build=build, dynamic=dynamic, cam=cam, env=env, fogd=0.0058,
     hook=[(0.1, [("Wahyu ", GOLDT), ("pertama", INK)], 330)],
     labels=[("Jabal Nur", None, (0, 0, 16.0), 0.6, T2 - 0.3, GOLDT), ("Gua Hira", None, GC, t_gua - 0.1, T3 - 0.3, GOLDT), ("Makkah", None, (MK[0], MK[1], 1.6), T2 + 1.0, T3 - 0.3, INK),
-            ("Gua Hira", None, GC, T3 + 1.2, t_bacalah - 0.2, GOLDT), ("Surah al-Alaq", "ayat-ayat pertama", GC, t_surah - 0.2, T4 - 0.2, GOLDT),
+            ("Gua Hira", None, GC, T3 + 1.2, t_surah - 0.4, GOLDT), ("Surah al-Alaq", "ayat-ayat pertama", GC, t_surah - 0.2, T4 - 0.2, GOLDT),
             ("Rumah Khadijah", None, (HX, HY, 1.9), t_selimut - 0.4, t_demi - 0.3, GOLDT), ("Gua Hira", None, GC, t_hari + 1.3, t_jabal - 0.3, GOLDT), ("Jabal Nur, Makkah", None, (-1.0, 0.5, 16.0), t_jabal, 999, INK)],
     caps=[(t_ibadah - 0.1, t_lalu - 0.2, [("Menyendiri ", INK), ("beberapa malam", GOLDT)]), (t_bacalah - 0.15, t_jawab - 0.15, [("“Bacalah”", GOLDT)]),
           (t_aku - 0.1, t_tiga - 0.2, [("“Aku tidak tahu ", INK), ("membaca”", GOLDT)]), (t_tiga - 0.1, t_sebelum - 0.1, [("Tiga ", GOLDT), ("kali", INK)]),

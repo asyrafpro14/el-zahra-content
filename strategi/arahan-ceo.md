@@ -21,3 +21,6 @@
 
 ## 2026-12-03
 - Kredit ElevenLabs sudah ditambah oleh Asyraf (had akaun kini 231,031). Arahan kepada Yusuf: "Jom settlekan video". Dibaca sebagai: rakam dan siapkan 7 skrip yang sudah lulus Zaid; kerja Idris dijalankan dalam sesi Asyraf ini.
+
+## 2026-12-10
+- Asyraf tanya "Mana video baru" dan minta link muat turun mp3 ("Bagi link nak download mp3"). Dibaca sebagai: rakam 9 skrip yang sudah lulus Zaid dan siapkan videonya. Satu rakaman dibuat (4,196 kredit), Asyraf download dan attach mp3; kerja Idris (render) dan Zaid (semakan akhir) dijalankan dalam sesi Asyraf ini. 9 video masuk giliran sebagai sedia.
