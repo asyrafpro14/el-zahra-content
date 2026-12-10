@@ -346,5 +346,59 @@
   "start": 145.368,
   "end": 168.24,
   "pad": 0.25
+ },
+ "sirah-baiah-aqabah": {
+  "src": "i",
+  "start": 0.0,
+  "end": 43.96,
+  "pad": 0.25
+ },
+ "tips-latihan-berjalan": {
+  "src": "i",
+  "start": 43.96,
+  "end": 68.01,
+  "pad": 0.25
+ },
+ "sirah-asal-usul-azan": {
+  "src": "i",
+  "start": 68.01,
+  "end": 111.63,
+  "pad": 0.25
+ },
+ "tips-cecair-beg-tangan": {
+  "src": "i",
+  "start": 111.63,
+  "end": 137.02,
+  "pad": 0.25
+ },
+ "ziarah-kiswah-kaabah": {
+  "src": "i",
+  "start": 137.02,
+  "end": 161.36,
+  "pad": 0.25
+ },
+ "larangan-tanah-haram": {
+  "src": "i",
+  "start": 161.36,
+  "end": 186.47,
+  "pad": 0.25
+ },
+ "sirah-wahyu-pertama": {
+  "src": "i",
+  "start": 186.47,
+  "end": 241.05,
+  "pad": 0.25
+ },
+ "tips-nombor-kecemasan": {
+  "src": "i",
+  "start": 241.05,
+  "end": 266.7,
+  "pad": 0.25
+ },
+ "tips-isytihar-kastam": {
+  "src": "i",
+  "start": 266.7,
+  "end": 293.329,
+  "pad": 0.25
  }
 }
