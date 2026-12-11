@@ -24,3 +24,6 @@
 
 ## 2026-12-10
 - Asyraf tanya "Mana video baru" dan minta link muat turun mp3 ("Bagi link nak download mp3"). Dibaca sebagai: rakam 9 skrip yang sudah lulus Zaid dan siapkan videonya. Satu rakaman dibuat (4,196 kredit), Asyraf download dan attach mp3; kerja Idris (render) dan Zaid (semakan akhir) dijalankan dalam sesi Asyraf ini. 9 video masuk giliran sebagai sedia.
+
+## 2026-12-11
+- Asyraf (balasan dalam sesi run pagi Idris): "Buat siap2 20-30 video stock simpanan". Dibaca sebagai: siapkan stok 24 video (6 skrip sedia ada + 18 baru) dalam had 15,000 kredit seminggu; kerja Idris (skrip, rakaman) dan Zaid (semakan sebelum rakaman) dijalankan dalam sesi Asyraf ini. 23 skrip lulus dan dirakam dalam 3 fail (4,897 kredit); 1 ditahan Zaid (wuduk batal ketika tawaf). Render menunggu Asyraf attach 3 mp3.
