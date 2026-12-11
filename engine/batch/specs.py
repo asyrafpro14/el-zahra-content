@@ -206,12 +206,8 @@ add("tips-pasport-hilang", "tips", "haram", "Pasport hilang di Tanah Suci: 3 lan
     ["Maklumkan mutawwif segera", "Buat laporan polis", "Hubungi perwakilan Malaysia"],
     [["Pasport hilang di Tanah Suci?", "Jangan panik. Tiga langkah."], ["Satu: maklumkan mutawwif anda", "dengan segera."], ["Dua: buat laporan polis", "tentang kehilangan itu."], ["Tiga: hubungi perwakilan Malaysia,", "seperti Konsulat Jeneral Malaysia", "di Jeddah, untuk urusan", "dokumen perjalanan pulang."], ["Sebelum berlepas, simpan", "salinan pasport, dan bawa", "MyKad anda."], ["#Simpan video ini."]])
 add("ziarah-payung-masjid-nabawi", "ziarah", "madinah", "Payung gergasi Masjid Nabawi: 3 fakta", "PAYUNG MASJID NABAWI: 3 FAKTA", ["Payung gergasi ", "Masjid Nabawi"], "Bersyukur atas setiap teduhan",
-<<<<<<< Updated upstream
     ["Sekitar 250 payung di dataran", "Buka dan tutup secara automatik", "Kipas kabus sejukkan udara"],
     [["Pernah nampak payung gergasi", "di Masjid Nabawi?", "Tiga fakta."], ["Satu: ada sekitar dua ratus", "lima puluh payung", "di dataran masjid."], ["Dua: payung ini dibuka", "dan ditutup secara automatik."], ["Tiga: di dataran itu juga", "ada kipas semburan kabus", "untuk menyejukkan udara."], ["Apabila anda solat di dataran,", "bersyukurlah atas teduhan ini."], ["#Simpan video ini."]])
-=======
-    ["Sekitar 250 payung di dataran", "Buka dan tutup secara automatik", "Kipas kabus dan lampu"],
-    [["Pernah nampak payung gergasi", "di Masjid Nabawi?", "Tiga fakta."], ["Satu: ada sekitar dua ratus", "lima puluh payung", "di dataran masjid."], ["Dua: payung ini dibuka", "dan ditutup secara automatik."], ["Tiga: padanya ada kipas", "semburan kabus untuk", "menyejukkan udara, dan lampu", "untuk waktu malam."], ["Apabila anda solat di dataran,", "bersyukurlah atas teduhan ini."], ["#Simpan video ini."]])
 
 # 2026-12-11 (Idris, sesi Asyraf 'stok simpanan'): 15 spec baru. Semakan Zaid dalam skrip/2026-12-11-stok.md.
 add("tips-aplikasi-nusuk", "tips", "haram", "Aplikasi Nusuk: 3 kegunaan", "APLIKASI NUSUK: 3 KEGUNAAN", ["Sudah ada ", "aplikasi Nusuk?"], "Muat turun sebelum berlepas",
@@ -256,4 +252,3 @@ add("ziarah-perkuburan-mala", "ziarah", "haram", "Perkuburan Ma'la di Makkah: 3 
 add("ziarah-masjid-ghamamah", "ziarah", "madinah", "Masjid al-Ghamamah: 3 fakta", "MASJID AL-GHAMAMAH: 3 FAKTA", ["Masjid bersejarah ", "di Madinah"], "Cari ketika berjalan kaki",
     ["Sekitar 200 meter di barat daya", "Tempat solat raya dan minta hujan", "Ghamamah bermaksud awan"],
     [["Lebih kurang dua ratus meter", "dari Masjid Nabawi, ada sebuah", "masjid bersejarah: Masjid al-", "Ghamamah. Tiga fakta."], ["Satu: ia terletak di barat daya", "Masjid Nabawi."], ["Dua: menurut catatan sejarah,", "di kawasan inilah Rasulullah", "menunaikan solat hari raya, dan", "solat minta hujan."], ["Tiga: Ghamamah bermaksud awan;", "diriwayatkan, awan pernah", "menaungi Baginda di sini."], ["#Simpan video ini."]])
->>>>>>> Stashed changes
