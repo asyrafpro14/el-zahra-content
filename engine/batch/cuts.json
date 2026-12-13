@@ -400,5 +400,143 @@
   "start": 266.7,
   "end": 293.329,
   "pad": 0.25
+ },
+ "sirah-batang-kurma-menangis": {
+  "src": "j",
+  "start": 0.0,
+  "end": 49.363,
+  "pad": 0.25
+ },
+ "tips-adapter-plag": {
+  "src": "j",
+  "start": 49.363,
+  "end": 75.408,
+  "pad": 0.25
+ },
+ "tawaf-wada-umrah": {
+  "src": "j",
+  "start": 75.408,
+  "end": 99.63,
+  "pad": 0.25
+ },
+ "sirah-musab-bin-umair": {
+  "src": "j",
+  "start": 99.63,
+  "end": 147.2,
+  "pad": 0.25
+ },
+ "tips-pasport-hilang": {
+  "src": "j",
+  "start": 147.2,
+  "end": 171.806,
+  "pad": 0.25
+ },
+ "sirah-suraqah-bin-malik": {
+  "src": "j",
+  "start": 198.271,
+  "end": 250.427,
+  "pad": 0.25
+ },
+ "tips-aplikasi-nusuk": {
+  "src": "j",
+  "start": 250.427,
+  "end": 271.882,
+  "pad": 0.25
+ },
+ "sirah-telaga-rumah-uthman": {
+  "src": "k",
+  "start": 0.0,
+  "end": 44.799,
+  "pad": 0.25
+ },
+ "tips-insurans-visa-umrah": {
+  "src": "k",
+  "start": 44.799,
+  "end": 72.375,
+  "pad": 0.25
+ },
+ "tips-kad-debit-luar-negara": {
+  "src": "k",
+  "start": 72.375,
+  "end": 95.781,
+  "pad": 0.25
+ },
+ "miqat-qarnul-manazil": {
+  "src": "k",
+  "start": 95.781,
+  "end": 124.517,
+  "pad": 0.25
+ },
+ "ziarah-rukun-yamani": {
+  "src": "k",
+  "start": 124.517,
+  "end": 154.047,
+  "pad": 0.25
+ },
+ "tips-elak-keletihan-haba": {
+  "src": "k",
+  "start": 154.047,
+  "end": 177.512,
+  "pad": 0.25
+ },
+ "tips-barang-tajam-beg-kabin": {
+  "src": "k",
+  "start": 177.512,
+  "end": 202.564,
+  "pad": 0.25
+ },
+ "ragu-bilangan-tawaf": {
+  "src": "k",
+  "start": 202.564,
+  "end": 229.878,
+  "pad": 0.25
+ },
+ "sirah-abu-ayyub-al-ansari": {
+  "src": "l",
+  "start": 0.0,
+  "end": 46.793,
+  "pad": 0.25
+ },
+ "tips-penerbangan-jauh": {
+  "src": "l",
+  "start": 46.793,
+  "end": 71.843,
+  "pad": 0.25
+ },
+ "tips-bagasi-tidak-sampai": {
+  "src": "l",
+  "start": 71.843,
+  "end": 92.234,
+  "pad": 0.25
+ },
+ "tips-elak-keracunan-makanan": {
+  "src": "l",
+  "start": 92.234,
+  "end": 113.651,
+  "pad": 0.25
+ },
+ "solat-sunat-tawaf": {
+  "src": "l",
+  "start": 113.651,
+  "end": 137.8,
+  "pad": 0.25
+ },
+ "ziarah-perkuburan-mala": {
+  "src": "l",
+  "start": 137.8,
+  "end": 168.285,
+  "pad": 0.25
+ },
+ "ziarah-masjid-ghamamah": {
+  "src": "l",
+  "start": 168.285,
+  "end": 198.113,
+  "pad": 0.25
+ },
+ "ziarah-payung-masjid-nabawi": {
+  "src": "m",
+  "start": 0.0,
+  "end": 24.999,
+  "pad": 0.25
  }
 }
