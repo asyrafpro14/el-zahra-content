@@ -84,15 +84,13 @@ def trunk(d, t, v, amp):
         c = (156, 112, 72) if i % 2 == 0 else (134, 94, 60)
         prism(d, TR[0] + ox, TR[1] + oy, z0 + i * hh, r * 0.86, r, hh, c, rot=0.45 * i, top=(218, 180, 124) if i == n - 1 else (120, 84, 54))
 def mimbar(d, t, v):
-    # mimbar kayu tiga anak tangga, muncul satu demi satu; anak tangga bercahaya ketika "naik" (tiada susuk)
+    # mimbar kayu tiga anak tangga, muncul satu demi satu; tiada cahaya atau susuk
     z0 = hgt(SX, SY)
     for k in range(3):
         s = ease((t - (t_dibuat + (t_mimbar - t_dibuat) * k / 2.5)) / 0.3) * v
         if s <= 0.03: continue
         y = MB[1] - 0.42 * k; h = 0.26 * (k + 1) * s
         d.box(MB[0], y, z0, 0.9 * s, 0.42, h, WOOD, top=WOODT)
-        g = math.exp(-((t - (t_naik + 0.28 * k)) / 0.28) ** 2) if t > t_naik - 1 else 0.0
-        if g > 0.05: d.box(MB[0], y, z0 + h, 0.8 * g, 0.34 * g, 0.02, GOLD, emit=True)
     s = ease((t - t_mimbar + 0.1) / 0.35) * v
     if s > 0.03:
         for px in (-0.45, 0.45): d.box(MB[0] + px, MB[1] - 1.1, z0, 0.1, 0.1, 1.25 * s, WOOD, top=WOODT)
@@ -116,10 +114,6 @@ def dynamic(t):
             age = t - RING0 - k * RSTEP; k += 1
             if age < 2.3: ring(d, (TR[0], TR[1], z0 + 1.0), 0.32 + age * 1.5, max(0.02, 0.15 - 0.055 * age), GOLD)
         if t > t_tiba and t < t_peluk: glows.append((TR[0], TR[1], z0 + 1.0, 0.35 * amp))
-        # "dipeluk" dan "beransur tenang": cahaya hangat bulat tanpa bentuk di sekeliling batang
-        gs = ease((t - t_peluk + 0.3) / 1.2)
-        if gs > 0.03: glows.append((TR[0], TR[1], z0 + 1.0, gs * (0.8 + 0.05 * math.sin(t * 2.6))))
-    if t > t_hari + 0.6: glows.append((SX + 1.6, SY - 2.0, z0 + 2.6, 1.2 + 0.15 * math.sin(t * 3)))
     return d, glows
 TC = (TR[0], TR[1], 1.0)
 MC = (SX + 0.1, SY - 2.0, 0.8)   # antara batang kurma dan mimbar
@@ -148,4 +142,4 @@ run(dict(S=S, tag="hn", out=os.environ.get("OUT", "hannanah.mp4"), build=build, 
           (t_peng + 0.2, t_bagaimana - 0.2, [("Kayu pun menangis ", INK), ("kerana zikir", GRN)]), (t_bagaimana - 0.1, t_follow - 0.2, [("Bagaimana dengan ", INK), ("hati kita?", GRN)])],
     cta=(t_follow, t_untuk, t_untuk + 0.8), lesson="Bagaimana dengan hati kita?", white=[t_hari],
     events={"whoosh": [T2, T3, T4, T5, T6], "boom": [[t_tiba, 0.5], [t_hari, 0.3]], "ticks": [t_dibuat + (t_mimbar - t_dibuat) * k / 2.5 for k in range(3)] + [t_hadis],
-            "riser_end": t_tiba, "shimmer": t_peluk, "pop": [t_follow, t_untuk]}))
+            "riser_end": t_tiba, "shimmer": t_tenang, "pop": [t_follow, t_untuk]}))

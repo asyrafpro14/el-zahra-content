@@ -110,8 +110,8 @@ def dynamic(t):
         Pm = MSP.copy(); Pm[:, :, 2] = ZMD + (Pm[:, :, 2] - ZMD) * km; d.P.extend(Pm)
         for k_ in "CLDET": getattr(d, k_).extend(getattr(MS, k_))
     vis = ease((t - (T2 - 0.5)) / 0.5) * (1 - smooth((t - (T6 - 0.2)) / 0.8)); cb = bpos(t)
-    # garisan laluan bertitik Makkah ke Madinah (rombongan TIDAK digambarkan; hanya garisan ini). Babak 6: sapuan terang di sepanjang laluan (perjalanan hari ini)
-    drawn = clamp((t - 0.7) / (t_ganjaran + 1.6 - 0.7)); sweep = (t - t_dari) / max(0.8, t_sahaja + 0.4 - t_dari) if t > T6 else -1
+    # garisan laluan bertitik Makkah ke Madinah (rombongan TIDAK digambarkan; hanya garisan ini). Garisan kekal statik
+    drawn = clamp((t - 0.7) / (t_ganjaran + 1.6 - 0.7)); sweep = -1   # sapuan terang dibuang (Zaid 13 Dis): garisan kekal statik
     for i, (x, y) in enumerate(DOTS):
         u = i / (ND - 1.0)
         if u > drawn: break

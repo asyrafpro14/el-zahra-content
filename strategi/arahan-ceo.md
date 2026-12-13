@@ -27,3 +27,6 @@
 
 ## 2026-12-11
 - Asyraf (balasan dalam sesi run pagi Idris): "Buat siap2 20-30 video stock simpanan". Dibaca sebagai: siapkan stok 24 video (6 skrip sedia ada + 18 baru) dalam had 15,000 kredit seminggu; kerja Idris (skrip, rakaman) dan Zaid (semakan sebelum rakaman) dijalankan dalam sesi Asyraf ini. 23 skrip lulus dan dirakam dalam 3 fail (4,897 kredit); 1 ditahan Zaid (wuduk batal ketika tawaf). Render menunggu Asyraf attach 3 mp3.
+
+## 2026-12-13
+- Asyraf (balasan kepada laporan malam Yusuf): minta link muat turun mp3, kemudian attach 4 mp3 rakaman 11 Dis dalam sesi itu. Dibaca sebagai: render 23 video stok; kerja Idris (masa perkataan, 5 enjin sirah, render) dan Zaid (semakan akhir dua pusingan pada frame sebenar) dijalankan dalam sesi Asyraf ini. 23 video masuk giliran sebagai sedia.
