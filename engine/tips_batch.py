@@ -137,6 +137,7 @@ def overlay(base, d, t, proj):
             if txt not in ("Safa", "Marwah") and not SAI_LBL: continue
             if pp and pp[1] > y0 + 20: label(base, d, proj, txt, None, anc, t, t0, t1, (30, 120, 70) if "hijau" in txt else GOLDT, ymin=y0, dy=120)
 LBL = {"haram": ("Kaabah", (0, 0, 2.4)), "madinah": ("Masjid Nabawi", (0, 0, 2.4)), "quba": ("Masjid Quba", (0, 0, 2.4)), "qiblatain": ("Masjid Qiblatain", (0, 0, 2.4)), "birali": ("Masjid Aisyah (Tan'im)" if TANIM else "Bir Ali (Zulhulaifah)", (0, 0, 2.4)), "masa": ("Laluan sa'i (Mas'a)", (0, 0, 0.6)), "hira": ("Gua Hira", (GUA[0], GUA[1], GUA[2] + 0.8)), "uhud": ("Jabal Uhud", (0, 4, 15.5))}[PRESET]
+if SP.get("label"): LBL = (SP["label"], LBL[1])   # label tempat khusus (contoh Masjid Jumu'ah guna PRESET quba)
 run(dict(S=S, tag="tb", out=os.environ.get("OUT", "tips.mp4"), build=build, dynamic=dynamic, cam=cam, env=env, overlay=overlay, fogd=0.006,
     hook=[(0.1, HOOK, 330)], labels=[(LBL[0], None, LBL[1], 0.8, T2 - 0.2, GOLDT)] + ([("Hijr Ismail", None, (0, 1.9, 0.5), 0.8, T2 - 0.2, GOLDT)] if SP["slug"] == "ziarah-hijr-ismail" else []) + ([("Maqam Ibrahim", None, (1.42, 0.25, 0.7), TS[2] + 1.3, TS[3] - 0.2, GOLDT)] if MAQAM else []), caps=[],
     cta=(t_simpan, t_simpan + 0.8, t_simpan + 1.6), lesson=LESSON,
