@@ -296,7 +296,7 @@ add("tips-peha-melecet-umrah", "tips", "haram", "Peha melecet ketika umrah: 3 na
 add("ziarah-pintu-kaabah", "ziarah", "haram", "Pintu Kaabah: 3 fakta", "PINTU KAABAH: 3 FAKTA", ["Pintu ", "Kaabah"], "Perhatikan ketika tawaf anda",
     ["Sisi timur, lebih 2 meter dari lantai", "Dibuat pada zaman Raja Khalid", "Diperbuat daripada emas tulen"],
     [["Pintu Kaabah yang anda lihat", "ketika tawaf: tiga fakta."], ["Satu: ia terletak di sisi timur Kaabah,", "lebih dua meter", "dari lantai tawaf."], ["Dua: pintu yang ada sekarang", "dibuat pada zaman Raja Khalid,", "lebih empat puluh tahun lalu."], ["Tiga: ia diperbuat", "daripada emas tulen."], ["#Simpan video ini", "untuk tawaf anda."]])
-# 19 Dis 2026 (skrip/2026-12-19.md; menunggu semakan Zaid, belum dirakam)
+# 19 Dis 2026 (skrip/2026-12-19.md; lulus semakan Zaid 19 Dis, belum dirakam)
 add("tips-jemaah-asma-umrah", "tips", "madinah", "Jemaah asma: 3 nasihat sebelum umrah", "JEMAAH ASMA: 3 NASIHAT", ["Ada asma, ", "mahu umrah?"], "Kongsikan kepada keluarga anda",
     ["Jumpa doktor sebelum berangkat", "Bawa inhaler sentiasa, bekalan cukup", "Elak kesesakan, pilih waktu lengang"],
     [["Ada asma, dan mahu menunaikan umrah?", "Tiga nasihat Kementerian", "Kesihatan Arab Saudi."], ["Satu: jumpa doktor anda", "sebelum berangkat."], ["Dua: bawa inhaler anda sentiasa,", "dengan bekalan yang cukup."], ["Tiga: elakkan kesesakan, dan pilih", "waktu yang kurang sesak."], ["Jika serangan tidak reda", "dengan inhaler, terus ke", "pusat kesihatan terdekat."], ["#Simpan video ini, dan kongsikan", "kepada keluarga anda."]])
