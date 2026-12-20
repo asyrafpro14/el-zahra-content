@@ -560,42 +560,42 @@
  "sirah-abu-talhah": {
   "src": "c",
   "start": 103.213,
-  "end": 160.504,
+  "end": 158.886,
   "pad": 0.25
  },
  "tips-teksi-berlesen-makkah": {
   "src": "c",
-  "start": 160.763,
+  "start": 158.886,
   "end": 186.133,
   "pad": 0.25
  },
  "sirah-penyapu-masjid": {
   "src": "c",
   "start": 186.6,
-  "end": 243.92,
+  "end": 241.95,
   "pad": 0.25
  },
  "tips-bercukur-selamat": {
   "src": "c",
-  "start": 244.315,
-  "end": 271.031,
+  "start": 241.95,
+  "end": 269.206,
   "pad": 0.25
  },
  "haid-ketika-umrah": {
   "src": "c",
-  "start": 271.472,
+  "start": 269.206,
   "end": 305.789,
   "pad": 0.25
  },
  "sirah-abu-hurairah-susu": {
   "src": "d",
   "start": 0.0,
-  "end": 57.11,
+  "end": 55.8,
   "pad": 0.25
  },
  "tips-jemaah-kencing-manis": {
   "src": "d",
-  "start": 57.406,
+  "start": 55.8,
   "end": 82.7,
   "pad": 0.25
  },
