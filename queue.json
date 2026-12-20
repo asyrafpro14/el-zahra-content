@@ -2227,6 +2227,120 @@
    ],
    "disemak_oleh": "Zaid",
    "nota_semakan": "Lulus. Disahkan: nasihat Kementerian Haji dan Umrah Arab Saudi melalui akaun X rasminya, Sept 2023 (Gulf News; saudi-expatriates sebagai salinan): gelang pengenalan di pergelangan tangan, elak waktu dan tempat sesak, jaga kebersihan dan makanan anak. Visual disemak pada frame sebenar: tawaf lawan arah jam (sudut bertambah), tiada manusia, label ilustrasi dan kad Follow @elzahratravel ada. Audio dipadankan dengan transkrip rakaman: skrip lengkap, tiada ayat terpotong; kapsyen ikut perkataan guna masa anggaran (purata lari 0.2 s, maksimum 0.9 s). | 20 Dis 22:55: dirender semula dengan masa perkataan transkrip (kapsyen lebih tepat); kandungan dan audio tidak berubah."
+  },
+  {
+   "slug": "el-zahra-sirah-thumamah-bin-uthal",
+   "tajuk": "Thumamah bin Uthal: tawanan di tiang masjid",
+   "file": "videos/el-zahra-sirah-thumamah-bin-uthal.mp4",
+   "status": "menunggu-semakan",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "gaya": "3d-low-poly",
+   "caption": "Thumamah bin Uthal ditawan dan diikat di sebatang tiang masjid di Madinah. Rasulullah SAW bertanya kepadanya: apa yang ada padamu, wahai Thumamah? Selepas beberapa hari, Baginda bersabda: lepaskan Thumamah. Beliau pergi mandi, masuk semula ke masjid, lalu mengucap syahadah. Katanya, beliau ditawan ketika mahu menunaikan umrah, lalu Baginda menyuruhnya menunaikan umrah. (HR Bukhari dan Muslim)\n\nPengajarannya: kemaafan boleh membuka hati.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#sirah #sahabatnabi #masjidnabawi #madinah #elzahratravel",
+   "dibuat": "2026-12-21",
+   "jenis": "sirah",
+   "sumber": [
+    "https://sunnah.com/bukhari/64/398",
+    "https://sunnah.com/urn/40640",
+    "https://sunnah.com/bukhari:2423",
+    "https://en.tohed.com/hadith/muslim/1764",
+    "https://hadithanswers.com/the-islam-of-thumamah-ibn-uthal-radiyallahu-anhu/",
+    "https://islamweb.net/en/print.php?id=134500"
+   ],
+   "disemak_oleh": null,
+   "nota_semakan": "Skrip lulus Zaid sebelum rakaman; suara rakaman 17 Dis (potongan Zaid 20 Dis, transkrip sepadan dengan skrip). Dirender Idris 21 Dis dengan engine/thumamah.py (tanpa manusia; objek, label dan laluan bertitik sahaja). MENUNGGU semakan akhir Zaid pada frame sebenar dan audio."
+  },
+  {
+   "slug": "el-zahra-sirah-abu-talhah-kebun-bairuha",
+   "tajuk": "Abu Talhah: kebun kesayangan yang disedekahkan",
+   "file": "videos/el-zahra-sirah-abu-talhah-kebun-bairuha.mp4",
+   "status": "menunggu-semakan",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "gaya": "3d-low-poly",
+   "caption": "Abu Talhah ialah orang Ansar yang paling banyak kebun kurma di Madinah. Kebun yang paling disayanginya bernama Bairuha, menghadap masjid. Apabila turun ayat 92 surah Ali Imran, tentang membelanjakan sebahagian daripada apa yang kita sayangi, beliau datang kepada Rasulullah SAW dan menyedekahkan kebun itu kerana Allah. Baginda mencadangkan supaya ia diberikan kepada kaum kerabat, lalu Abu Talhah membahagikannya kepada kerabat dan sepupunya. (HR Bukhari dan Muslim)\n\nPengajarannya: beri daripada apa yang kita sayang.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#sirah #sahabatnabi #sedekah #madinah #elzahratravel",
+   "dibuat": "2026-12-21",
+   "jenis": "sirah",
+   "sumber": [
+    "https://hadithunlocked.com/bukhari:1461",
+    "https://sunnah.com/urn/178830",
+    "https://hadithunlocked.com/bukhari:2769",
+    "https://hadithunlocked.com/bukhari:5611",
+    "https://en.tohed.com/hadith/riyad-al-salihin/297/",
+    "https://tafsiralquran.id/abu-thalhah-al-anshari-sahabat-dermawan-yang-diapresiasi-alquran/",
+    "https://www.detik.com/hikmah/kisah/d-8157507/kisah-sedekahnya-abu-thalhah-dan-kebun-kurma-bairuha"
+   ],
+   "disemak_oleh": null,
+   "nota_semakan": "Skrip lulus Zaid sebelum rakaman; suara rakaman 17 Dis (potongan Zaid 20 Dis, transkrip sepadan dengan skrip). Dirender Idris 21 Dis dengan engine/bairuha.py (tanpa manusia; objek, label dan laluan bertitik sahaja). MENUNGGU semakan akhir Zaid pada frame sebenar dan audio."
+  },
+  {
+   "slug": "el-zahra-sirah-penyapu-masjid-nabawi",
+   "tajuk": "Penyapu masjid yang ditanya Rasulullah",
+   "file": "videos/el-zahra-sirah-penyapu-masjid-nabawi.mp4",
+   "status": "menunggu-semakan",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "gaya": "3d-low-poly",
+   "caption": "Ada seorang insan yang selalu menyapu masjid di Madinah. Apabila beliau meninggal dunia, Rasulullah SAW tidak diberitahu, seolah-olah urusannya dianggap kecil. Baginda bertanya tentangnya, lalu bersabda: tunjukkan aku kuburnya. Baginda pergi ke kubur itu dan menyolatkannya. (HR Bukhari dan Muslim)\n\nPengajarannya: jangan pandang kecil khidmat sesiapa pun. Apabila anda melihat petugas membersihkan Masjid Nabawi, ingatlah kisah ini.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#sirah #masjidnabawi #madinah #hadis #elzahratravel",
+   "dibuat": "2026-12-21",
+   "jenis": "sirah",
+   "sumber": [
+    "https://www.sunnah.com/bukhari:458",
+    "https://en.tohed.com/hadith/bukhari/1337",
+    "https://en.tohed.com/hadith/muslim/956/",
+    "https://en.tohed.com/hadith/riyad-al-salihin/256/",
+    "https://sunnah.com/bukhari:460"
+   ],
+   "disemak_oleh": null,
+   "nota_semakan": "Skrip lulus Zaid sebelum rakaman; suara rakaman 17 Dis (potongan Zaid 20 Dis, transkrip sepadan dengan skrip). Dirender Idris 21 Dis dengan engine/penyapu.py (tanpa manusia; objek, label dan laluan bertitik sahaja). MENUNGGU semakan akhir Zaid pada frame sebenar dan audio."
+  },
+  {
+   "slug": "el-zahra-sirah-abu-hurairah-semangkuk-susu",
+   "tajuk": "Abu Hurairah: semangkuk susu untuk Ahli Suffah",
+   "file": "videos/el-zahra-sirah-abu-hurairah-semangkuk-susu.mp4",
+   "status": "menunggu-semakan",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "gaya": "3d-low-poly",
+   "caption": "Abu Hurairah RA pernah terlalu lapar sehingga mengikat batu di perutnya. Rasulullah SAW memahami keadaannya, lalu mengajaknya. Ada semangkuk susu, hadiah daripada seseorang. Baginda menyuruhnya memanggil Ahli Suffah, tetamu Islam yang tiada keluarga dan harta. Seorang demi seorang minum sehingga puas, kemudian Abu Hurairah, dan akhir sekali barulah Baginda. (HR Bukhari)\n\nPengajarannya: dahulukan orang lain, walaupun kita sendiri memerlukan.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#sirah #abuhurairah #madinah #hadis #elzahratravel",
+   "dibuat": "2026-12-21",
+   "jenis": "sirah",
+   "sumber": [
+    "https://sunnah.com/bukhari:6452",
+    "https://en.tohed.com/hadith/bukhari/6452",
+    "https://sunnah.com/riyadussalihin:501",
+    "https://www.detik.com/hikmah/kisah/d-6439692/mukjizat-rasulullah-saw-untuk-abu-hurairah-yang-kelaparan"
+   ],
+   "disemak_oleh": null,
+   "nota_semakan": "Skrip lulus Zaid sebelum rakaman; suara rakaman 17 Dis (potongan Zaid 20 Dis, transkrip sepadan dengan skrip). Dirender Idris 21 Dis dengan engine/susu.py (tanpa manusia; objek, label dan laluan bertitik sahaja). MENUNGGU semakan akhir Zaid pada frame sebenar dan audio."
+  },
+  {
+   "slug": "el-zahra-sirah-kunci-kaabah",
+   "tajuk": "Kunci Kaabah: amanah satu keluarga",
+   "file": "videos/el-zahra-sirah-kunci-kaabah.mp4",
+   "status": "menunggu-semakan",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "gaya": "3d-low-poly",
+   "caption": "Pada hari pembukaan Makkah, Rasulullah SAW meminta Uthman bin Talhah membawa kunci Kaabah. Pintu dibuka, dan Baginda masuk bersama Usamah, Bilal dan Uthman. (HR Bukhari)\n\nMenurut kitab sirah, kunci itu kemudian dikembalikan kepada Uthman bin Talhah. Hingga hari ini, keluarganya, Bani Syaibah, masih memegang kunci Kaabah.\n\nPengajarannya: amanah dikembalikan kepada yang berhak.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#sirah #kaabah #makkah #umrah #elzahratravel",
+   "dibuat": "2026-12-21",
+   "jenis": "sirah",
+   "sumber": [
+    "https://www.sunnah.com/bukhari:2988",
+    "https://sunnah.com/bukhari:4400",
+    "https://sunnah.com/bukhari:468",
+    "https://www.sunnah.com/muslim:1329a",
+    "https://saudigazette.com.sa/article/643824",
+    "https://gulfnews.com/world/gulf/saudi/watch-new-saudi-caretaker-receives-key-to-kaaba-in-historic-family-handover-1.103281740",
+    "https://www.nu.or.id/internasional/siapakah-pemegang-kunci-pintu-kabah-p4Dsj",
+    "https://en.wikipedia.org/wiki/Uthman_ibn_Talha",
+    "https://en.wikipedia.org/wiki/Bani_Shaiba",
+    "https://en.tohed.com/hadith/majma-al-zawaid/5738/",
+    "https://islamqa.org/hanafi/hadithanswers/120831/the-keys-of-the-kabah/",
+    "https://www.detik.com/hikmah/khazanah/d-7100381/tentang-bani-syaibah-kaum-yang-dipercaya-menjaga-kabah/amp"
+   ],
+   "disemak_oleh": null,
+   "nota_semakan": "Skrip lulus Zaid sebelum rakaman; suara rakaman 17 Dis (potongan Zaid 20 Dis, transkrip sepadan dengan skrip). Dirender Idris 21 Dis dengan engine/kunci.py (tanpa manusia; objek, label dan laluan bertitik sahaja). MENUNGGU semakan akhir Zaid pada frame sebenar dan audio."
   }
  ]
 }
