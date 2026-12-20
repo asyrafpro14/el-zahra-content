@@ -538,5 +538,89 @@
   "start": 0.0,
   "end": 24.999,
   "pad": 0.25
+ },
+ "sirah-thumamah": {
+  "src": "c",
+  "start": 0.0,
+  "end": 51.874,
+  "pad": 0.25
+ },
+ "tips-bawa-pulang-air-zamzam": {
+  "src": "c",
+  "start": 52.285,
+  "end": 75.698,
+  "pad": 0.25
+ },
+ "tips-ladang-unta": {
+  "src": "c",
+  "start": 76.082,
+  "end": 102.618,
+  "pad": 0.25
+ },
+ "sirah-abu-talhah": {
+  "src": "c",
+  "start": 103.213,
+  "end": 160.504,
+  "pad": 0.25
+ },
+ "tips-teksi-berlesen-makkah": {
+  "src": "c",
+  "start": 160.763,
+  "end": 186.133,
+  "pad": 0.25
+ },
+ "sirah-penyapu-masjid": {
+  "src": "c",
+  "start": 186.6,
+  "end": 243.92,
+  "pad": 0.25
+ },
+ "tips-bercukur-selamat": {
+  "src": "c",
+  "start": 244.315,
+  "end": 271.031,
+  "pad": 0.25
+ },
+ "haid-ketika-umrah": {
+  "src": "c",
+  "start": 271.472,
+  "end": 305.789,
+  "pad": 0.25
+ },
+ "sirah-abu-hurairah-susu": {
+  "src": "d",
+  "start": 0.0,
+  "end": 57.11,
+  "pad": 0.25
+ },
+ "tips-jemaah-kencing-manis": {
+  "src": "d",
+  "start": 57.406,
+  "end": 82.7,
+  "pad": 0.25
+ },
+ "ziarah-masjid-jumuah": {
+  "src": "d",
+  "start": 83.198,
+  "end": 107.538,
+  "pad": 0.25
+ },
+ "sirah-kunci-kaabah": {
+  "src": "d",
+  "start": 107.937,
+  "end": 152.547,
+  "pad": 0.25
+ },
+ "tips-terjemahan-khutbah-jumaat": {
+  "src": "d",
+  "start": 152.889,
+  "end": 176.533,
+  "pad": 0.25
+ },
+ "tips-bawa-anak-kecil-umrah": {
+  "src": "d",
+  "start": 176.922,
+  "end": 199.158,
+  "pad": 0.25
  }
 }

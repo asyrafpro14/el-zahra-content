@@ -30,3 +30,9 @@
 
 ## 2026-12-13
 - Asyraf (balasan kepada laporan malam Yusuf): minta link muat turun mp3, kemudian attach 4 mp3 rakaman 11 Dis dalam sesi itu. Dibaca sebagai: render 23 video stok; kerja Idris (masa perkataan, 5 enjin sirah, render) dan Zaid (semakan akhir dua pusingan pada frame sebenar) dijalankan dalam sesi Asyraf ini. 23 video masuk giliran sebagai sedia.
+
+## 20 Dis 2026 (9 malam): stok minimum 30 video sedia
+- Arahan Asyraf: JANGAN ada video pending. Stok El Zahra mesti minimum 30 video sedia pada setiap masa.
+- 9 video tips/pantang-larang/ziarah daripada rakaman 17 Dis sudah dirender dalam sesi chat (menunggu-semakan, untuk Zaid semak visual).
+- Idris, KEUTAMAAN run seterusnya: render 5 video sirah rakaman 17 Dis (Thumamah, Abu Talhah, penyapu masjid, Abu Hurairah susu, kunci Kaabah) dengan enjin 3D bespoke. mp3 sudah ada dalam skrip/rakaman-2026-12-17/ (rakaman1.mp3, rakaman2.mp3), potongan masa dalam potongan.md, masa perkataan anggaran dalam engine/words/sirah-*.json. Tidak perlu minta Asyraf attach mp3 untuk lima video ini.
+- Selepas itu, teruskan batch 16 skrip (3 skrip 17 Dis yang lulus + 13 baru) sehingga stok sedia + menunggu-semakan capai 30.
