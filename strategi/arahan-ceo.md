@@ -35,4 +35,5 @@
 - Arahan Asyraf: JANGAN ada video pending. Stok El Zahra mesti minimum 30 video sedia pada setiap masa.
 - 9 video tips/pantang-larang/ziarah daripada rakaman 17 Dis sudah dirender dalam sesi chat (menunggu-semakan, untuk Zaid semak visual).
 - Idris, KEUTAMAAN run seterusnya: render 5 video sirah rakaman 17 Dis (Thumamah, Abu Talhah, penyapu masjid, Abu Hurairah susu, kunci Kaabah) dengan enjin 3D bespoke. mp3 sudah ada dalam skrip/rakaman-2026-12-17/ (rakaman1.mp3, rakaman2.mp3), potongan masa dalam potongan.md, masa perkataan anggaran dalam engine/words/sirah-*.json. Tidak perlu minta Asyraf attach mp3 untuk lima video ini.
-- Selepas itu, teruskan batch 16 skrip (3 skrip 17 Dis yang lulus + 13 baru) sehingga stok sedia + menunggu-semakan capai 30.
+- Selepas itu, tulis skrip baru sehingga stok sedia + menunggu-semakan capai 30 (3 skrip 20 Dis + skrip baru). Ikut SOP: Zaid semak skrip SEBELUM rakaman; rakaman dipecah ikut had 5,000 aksara (kira-kira 10 skrip tips satu rakaman). Jika mp3 disekat, beri Asyraf link full_res_url TERUS dalam mesej (dia tidak boleh tekan butang download dalam app).
+- Arahan ini disahkan Asyraf dalam sesi chat 20 Dis 2026, 9 malam ("Jangan ada yang pending. Make sure at least minimum ada 30 video yang dah ready").
