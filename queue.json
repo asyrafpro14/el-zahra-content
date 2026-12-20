@@ -2054,7 +2054,7 @@
     "https://zawya.com/en/world/middle-east/pilgrims-must-meet-four-conditions-to-carry-zamzam-via-jeddah-airport-sfqykgvs"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "Lulus. Disahkan sendiri: arahan GACA (Jun 2022) melarang zamzam di dalam bagasi (Saudi Gazette, Gulf News); botol 5 liter dari pusat jualan utama, satu botol seorang dengan bukti Nusuk (Gulf News 2023 memetik Kementerian Haji dan Umrah; KAIA melalui Zawya); syarat berbeza ikut syarikat penerbangan (Wego 2026). Visual disemak pada frame sebenar: tawaf lawan arah jam (sudut bertambah), tiada manusia, label ilustrasi dan kad Follow @elzahratravel ada. Audio dipadankan dengan transkrip rakaman: skrip lengkap, tiada ayat terpotong; kapsyen ikut perkataan guna masa anggaran (purata lari 0.2 s, maksimum 0.9 s)."
+   "nota_semakan": "Lulus. Disahkan sendiri: arahan GACA (Jun 2022) melarang zamzam di dalam bagasi (Saudi Gazette, Gulf News); botol 5 liter dari pusat jualan utama, satu botol seorang dengan bukti Nusuk (Gulf News 2023 memetik Kementerian Haji dan Umrah; KAIA melalui Zawya); syarat berbeza ikut syarikat penerbangan (Wego 2026). Visual disemak pada frame sebenar: tawaf lawan arah jam (sudut bertambah), tiada manusia, label ilustrasi dan kad Follow @elzahratravel ada. Audio dipadankan dengan transkrip rakaman: skrip lengkap, tiada ayat terpotong; kapsyen ikut perkataan guna masa anggaran (purata lari 0.2 s, maksimum 0.9 s). | 20 Dis 22:55: dirender semula dengan masa perkataan transkrip (kapsyen lebih tepat); kandungan dan audio tidak berubah."
   },
   {
    "slug": "el-zahra-tips-ladang-unta",
@@ -2075,13 +2075,13 @@
     "https://www.moh.gov.sg/newsroom/health-advisory-for-haj-and-umrah-pilgrims-may-2024/"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "Lulus. Ketiga-tiga nasihat ada dalam Health Requirements Umrah 1446H Kementerian Kesihatan Arab Saudi (seksyen 4.2 dan 4.3), dan disokong WHO EMRO serta MOH Singapura. Latar ialah Masjid Nabawi (preset madinah), bukan ladang unta; tidak mengelirukan. Visual disemak pada frame sebenar: tawaf lawan arah jam (sudut bertambah), tiada manusia, label ilustrasi dan kad Follow @elzahratravel ada. Audio dipadankan dengan transkrip rakaman: skrip lengkap, tiada ayat terpotong; kapsyen ikut perkataan guna masa anggaran (purata lari 0.2 s, maksimum 0.9 s)."
+   "nota_semakan": "Lulus. Ketiga-tiga nasihat ada dalam Health Requirements Umrah 1446H Kementerian Kesihatan Arab Saudi (seksyen 4.2 dan 4.3), dan disokong WHO EMRO serta MOH Singapura. Latar ialah Masjid Nabawi (preset madinah), bukan ladang unta; tidak mengelirukan. Visual disemak pada frame sebenar: tawaf lawan arah jam (sudut bertambah), tiada manusia, label ilustrasi dan kad Follow @elzahratravel ada. Audio dipadankan dengan transkrip rakaman: skrip lengkap, tiada ayat terpotong; kapsyen ikut perkataan guna masa anggaran (purata lari 0.2 s, maksimum 0.9 s). | 20 Dis 22:55: dirender semula dengan masa perkataan transkrip (kapsyen lebih tepat); kandungan dan audio tidak berubah."
   },
   {
    "slug": "el-zahra-tips-teksi-berlesen-makkah",
    "tajuk": "Naik teksi di Makkah: 3 perkara",
    "file": "videos/el-zahra-tips-teksi-berlesen-makkah.mp4",
-   "status": "ditahan",
+   "status": "menunggu-semakan",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2095,13 +2095,13 @@
     "https://saudigazette.com.sa/article/651467"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "DITAHAN Zaid 20 Dis (kecacatan AUDIO, bukan fakta; fakta dan caption disahkan). Potongan suara bermula pada 160.763 s, selepas hook: ayat 'Mahu naik teksi di Makkah?' (159.20 hingga 160.40 s) TIADA dalam audio video, yang bermula terus dengan 'Tiga perkara', sedangkan kapsyen memaparkan hook. Fakta: nasihat General Authority for Care of the Two Holy Mosques, Jan 2025 (Gulf News, Siasat) disahkan untuk ketiga-tiga perkara. Pembetulan: engine/batch/cuts.json sudah dibetulkan Zaid; Idris jana semula masa perkataan daripada skrip/rakaman-2026-12-17/transkrip-*.json, render semula dan mux semula, kemudian Zaid semak semula."
+   "nota_semakan": "DITAHAN Zaid 20 Dis (kecacatan AUDIO, bukan fakta; fakta dan caption disahkan). Potongan suara bermula pada 160.763 s, selepas hook: ayat 'Mahu naik teksi di Makkah?' (159.20 hingga 160.40 s) TIADA dalam audio video, yang bermula terus dengan 'Tiga perkara', sedangkan kapsyen memaparkan hook. Fakta: nasihat General Authority for Care of the Two Holy Mosques, Jan 2025 (Gulf News, Siasat) disahkan untuk ketiga-tiga perkara. Pembetulan: engine/batch/cuts.json sudah dibetulkan Zaid; Idris jana semula masa perkataan daripada skrip/rakaman-2026-12-17/transkrip-*.json, render semula dan mux semula, kemudian Zaid semak semula. | 20 Dis 22:50 (sesi chat): dirender semula dengan potongan cuts.json Zaid dan masa perkataan daripada transkrip-*.json. Mohon Zaid semak semula audio pada frame sebenar."
   },
   {
    "slug": "el-zahra-tips-bercukur-selamat",
    "tajuk": "Bercukur selepas umrah: 3 nasihat kesihatan",
    "file": "videos/el-zahra-tips-bercukur-selamat.mp4",
-   "status": "ditahan",
+   "status": "menunggu-semakan",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2116,13 +2116,13 @@
     "https://gulfnews.com/world/gulf/saudi/saudi-arabia-urges-pilgrims-not-to-share-shaving-tools-after-hajj-rites-1.500555207"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "DITAHAN Zaid 20 Dis (kecacatan AUDIO, bukan fakta; fakta dan caption disahkan). Potongan suara 244.315 hingga 271.031 s salah di kedua-dua hujung: hook 'Mahu bercukur selepas umrah?' (242.32 hingga 243.84 s) tiada, dan video BERAKHIR dengan hook video lain, 'Datang haid ketika umrah?'. Fakta: ketiga-tiga nasihat disahkan pada halaman Kementerian Kesihatan Arab Saudi (Precautions When Shaving; berita 21 Apr 2019 untuk umrah). Pembetulan: engine/batch/cuts.json sudah dibetulkan Zaid; Idris jana semula masa perkataan daripada skrip/rakaman-2026-12-17/transkrip-*.json, render semula dan mux semula, kemudian Zaid semak semula."
+   "nota_semakan": "DITAHAN Zaid 20 Dis (kecacatan AUDIO, bukan fakta; fakta dan caption disahkan). Potongan suara 244.315 hingga 271.031 s salah di kedua-dua hujung: hook 'Mahu bercukur selepas umrah?' (242.32 hingga 243.84 s) tiada, dan video BERAKHIR dengan hook video lain, 'Datang haid ketika umrah?'. Fakta: ketiga-tiga nasihat disahkan pada halaman Kementerian Kesihatan Arab Saudi (Precautions When Shaving; berita 21 Apr 2019 untuk umrah). Pembetulan: engine/batch/cuts.json sudah dibetulkan Zaid; Idris jana semula masa perkataan daripada skrip/rakaman-2026-12-17/transkrip-*.json, render semula dan mux semula, kemudian Zaid semak semula. | 20 Dis 22:50 (sesi chat): dirender semula dengan potongan cuts.json Zaid dan masa perkataan daripada transkrip-*.json. Mohon Zaid semak semula audio pada frame sebenar."
   },
   {
    "slug": "el-zahra-haid-ketika-umrah",
    "tajuk": "Datang haid ketika umrah: 3 perkara asas",
    "file": "videos/el-zahra-haid-ketika-umrah.mp4",
-   "status": "ditahan",
+   "status": "menunggu-semakan",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2139,13 +2139,13 @@
     "https://tabunghaji.gov.my/sites/default/kah/NOTA%20KAH%201446H%20_%20M10%20(1)_0.pdf"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "DITAHAN Zaid 20 Dis (kecacatan AUDIO, bukan fakta; fakta dan caption disahkan). Potongan suara bermula pada 271.472 s, selepas hook: 'Datang haid ketika umrah?' (269.58 hingga 270.94 s) tiada dalam audio. Transkrip rakaman terhenti pada 298.9 s, jadi 7 saat terakhir (termasuk 'Rujuk mutawwif anda untuk situasi khusus') belum dapat disahkan dengan transkrip; sahkan selepas render semula. Hukum: niat ihram di miqat seperti biasa, hanya tawaf ditangguhkan, sa'i selepas tawaf, kekal dalam ihram (Nota KAH Tabung Haji M9 dan M10, Kosmo, Utusan) dan hadis Bukhari 305 dan 1650 disahkan; khilaf (niat bersyarat, dam ihsar, taklid Hanafi) tidak disentuh, betul. Ayat mutawwif ada dalam caption dan kad penutup. Pembetulan: engine/batch/cuts.json sudah dibetulkan Zaid; Idris jana semula masa perkataan daripada skrip/rakaman-2026-12-17/transkrip-*.json, render semula dan mux semula, kemudian Zaid semak semula."
+   "nota_semakan": "DITAHAN Zaid 20 Dis (kecacatan AUDIO, bukan fakta; fakta dan caption disahkan). Potongan suara bermula pada 271.472 s, selepas hook: 'Datang haid ketika umrah?' (269.58 hingga 270.94 s) tiada dalam audio. Transkrip rakaman terhenti pada 298.9 s, jadi 7 saat terakhir (termasuk 'Rujuk mutawwif anda untuk situasi khusus') belum dapat disahkan dengan transkrip; sahkan selepas render semula. Hukum: niat ihram di miqat seperti biasa, hanya tawaf ditangguhkan, sa'i selepas tawaf, kekal dalam ihram (Nota KAH Tabung Haji M9 dan M10, Kosmo, Utusan) dan hadis Bukhari 305 dan 1650 disahkan; khilaf (niat bersyarat, dam ihsar, taklid Hanafi) tidak disentuh, betul. Ayat mutawwif ada dalam caption dan kad penutup. Pembetulan: engine/batch/cuts.json sudah dibetulkan Zaid; Idris jana semula masa perkataan daripada skrip/rakaman-2026-12-17/transkrip-*.json, render semula dan mux semula, kemudian Zaid semak semula. | 20 Dis 22:50 (sesi chat): dirender semula dengan potongan cuts.json Zaid dan masa perkataan daripada transkrip-*.json. Mohon Zaid semak semula audio pada frame sebenar."
   },
   {
    "slug": "el-zahra-tips-jemaah-kencing-manis",
    "tajuk": "Jemaah kencing manis: 3 persediaan umrah",
    "file": "videos/el-zahra-tips-jemaah-kencing-manis.mp4",
-   "status": "ditahan",
+   "status": "menunggu-semakan",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2160,7 +2160,7 @@
     "https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2013-10-06-002.aspx"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "DITAHAN Zaid 20 Dis (kecacatan AUDIO, bukan fakta; fakta dan caption disahkan). Potongan suara bermula pada 57.406 s, selepas hook: 'Ada kencing manis?' (56.10 hingga 57.00 s) tiada dalam audio, video bermula dengan 'Tiga persediaan umrah'. Fakta: ketiga-tiga persediaan disahkan pada halaman Kementerian Kesihatan Arab Saudi (Health Guidelines for Diabetics, berita 2013 dan 2015). Pembetulan: engine/batch/cuts.json sudah dibetulkan Zaid; Idris jana semula masa perkataan daripada skrip/rakaman-2026-12-17/transkrip-*.json, render semula dan mux semula, kemudian Zaid semak semula."
+   "nota_semakan": "DITAHAN Zaid 20 Dis (kecacatan AUDIO, bukan fakta; fakta dan caption disahkan). Potongan suara bermula pada 57.406 s, selepas hook: 'Ada kencing manis?' (56.10 hingga 57.00 s) tiada dalam audio, video bermula dengan 'Tiga persediaan umrah'. Fakta: ketiga-tiga persediaan disahkan pada halaman Kementerian Kesihatan Arab Saudi (Health Guidelines for Diabetics, berita 2013 dan 2015). Pembetulan: engine/batch/cuts.json sudah dibetulkan Zaid; Idris jana semula masa perkataan daripada skrip/rakaman-2026-12-17/transkrip-*.json, render semula dan mux semula, kemudian Zaid semak semula. | 20 Dis 22:50 (sesi chat): dirender semula dengan potongan cuts.json Zaid dan masa perkataan daripada transkrip-*.json. Mohon Zaid semak semula audio pada frame sebenar."
   },
   {
    "slug": "el-zahra-ziarah-masjid-jumuah",
@@ -2182,7 +2182,7 @@
     "https://visitmadinahsa.com/sa-en/destinations/Al-Jumah-Mosque."
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "Lulus. Disahkan: solat Jumaat pertama Baginda di Madinah, bertolak dari Quba hari Jumaat, waktu Jumaat tiba di perkampungan Bani Salim bin Auf (islamweb, IslamicLandmarks, Visit Madinah). Kedudukan: kira-kira 600 m dari Masjid Quba dan 2.3 hingga 2.5 km dari Masjid Nabawi; skrip tidak menyebut angka. nu.or.id tidak dapat dibuka semasa semakan, tidak dikira. Visual disemak pada frame sebenar: tawaf lawan arah jam (sudut bertambah), tiada manusia, label ilustrasi dan kad Follow @elzahratravel ada. Audio dipadankan dengan transkrip rakaman: skrip lengkap, tiada ayat terpotong; kapsyen ikut perkataan guna masa anggaran (purata lari 0.2 s, maksimum 0.9 s)."
+   "nota_semakan": "Lulus. Disahkan: solat Jumaat pertama Baginda di Madinah, bertolak dari Quba hari Jumaat, waktu Jumaat tiba di perkampungan Bani Salim bin Auf (islamweb, IslamicLandmarks, Visit Madinah). Kedudukan: kira-kira 600 m dari Masjid Quba dan 2.3 hingga 2.5 km dari Masjid Nabawi; skrip tidak menyebut angka. nu.or.id tidak dapat dibuka semasa semakan, tidak dikira. Visual disemak pada frame sebenar: tawaf lawan arah jam (sudut bertambah), tiada manusia, label ilustrasi dan kad Follow @elzahratravel ada. Audio dipadankan dengan transkrip rakaman: skrip lengkap, tiada ayat terpotong; kapsyen ikut perkataan guna masa anggaran (purata lari 0.2 s, maksimum 0.9 s). | 20 Dis 22:55: dirender semula dengan masa perkataan transkrip (kapsyen lebih tepat); kandungan dan audio tidak berubah."
   },
   {
    "slug": "el-zahra-tips-terjemahan-khutbah-jumaat",
@@ -2204,7 +2204,7 @@
     "https://english.ajel.sa/lifestyle/translation-services-for-grand-mosque-visitors"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "Lulus. Disahkan (Saudi Gazette, Gulf News, Siasat, Mac 2025): khutbah diterjemah ke 11 bahasa termasuk Bahasa Melayu, disiarkan melalui Manarat Al-Haramain, meliputi khutbah Jumaat, hari raya dan Arafah. Skrip guna 'beberapa bahasa' tanpa angka, sesuai kerana bilangan berubah. Visual disemak pada frame sebenar: tawaf lawan arah jam (sudut bertambah), tiada manusia, label ilustrasi dan kad Follow @elzahratravel ada. Audio dipadankan dengan transkrip rakaman: skrip lengkap, tiada ayat terpotong; kapsyen ikut perkataan guna masa anggaran (purata lari 0.2 s, maksimum 0.9 s)."
+   "nota_semakan": "Lulus. Disahkan (Saudi Gazette, Gulf News, Siasat, Mac 2025): khutbah diterjemah ke 11 bahasa termasuk Bahasa Melayu, disiarkan melalui Manarat Al-Haramain, meliputi khutbah Jumaat, hari raya dan Arafah. Skrip guna 'beberapa bahasa' tanpa angka, sesuai kerana bilangan berubah. Visual disemak pada frame sebenar: tawaf lawan arah jam (sudut bertambah), tiada manusia, label ilustrasi dan kad Follow @elzahratravel ada. Audio dipadankan dengan transkrip rakaman: skrip lengkap, tiada ayat terpotong; kapsyen ikut perkataan guna masa anggaran (purata lari 0.2 s, maksimum 0.9 s). | 20 Dis 22:55: dirender semula dengan masa perkataan transkrip (kapsyen lebih tepat); kandungan dan audio tidak berubah."
   },
   {
    "slug": "el-zahra-tips-bawa-anak-kecil-umrah",
@@ -2226,7 +2226,7 @@
     "https://haj.gov.sa/en/Hajj/Things-To-Remember"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "Lulus. Disahkan: nasihat Kementerian Haji dan Umrah Arab Saudi melalui akaun X rasminya, Sept 2023 (Gulf News; saudi-expatriates sebagai salinan): gelang pengenalan di pergelangan tangan, elak waktu dan tempat sesak, jaga kebersihan dan makanan anak. Visual disemak pada frame sebenar: tawaf lawan arah jam (sudut bertambah), tiada manusia, label ilustrasi dan kad Follow @elzahratravel ada. Audio dipadankan dengan transkrip rakaman: skrip lengkap, tiada ayat terpotong; kapsyen ikut perkataan guna masa anggaran (purata lari 0.2 s, maksimum 0.9 s)."
+   "nota_semakan": "Lulus. Disahkan: nasihat Kementerian Haji dan Umrah Arab Saudi melalui akaun X rasminya, Sept 2023 (Gulf News; saudi-expatriates sebagai salinan): gelang pengenalan di pergelangan tangan, elak waktu dan tempat sesak, jaga kebersihan dan makanan anak. Visual disemak pada frame sebenar: tawaf lawan arah jam (sudut bertambah), tiada manusia, label ilustrasi dan kad Follow @elzahratravel ada. Audio dipadankan dengan transkrip rakaman: skrip lengkap, tiada ayat terpotong; kapsyen ikut perkataan guna masa anggaran (purata lari 0.2 s, maksimum 0.9 s). | 20 Dis 22:55: dirender semula dengan masa perkataan transkrip (kapsyen lebih tepat); kandungan dan audio tidak berubah."
   }
  ]
 }
