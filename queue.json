@@ -2081,7 +2081,7 @@
    "slug": "el-zahra-tips-teksi-berlesen-makkah",
    "tajuk": "Naik teksi di Makkah: 3 perkara",
    "file": "videos/el-zahra-tips-teksi-berlesen-makkah.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2095,13 +2095,13 @@
     "https://saudigazette.com.sa/article/651467"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "DITAHAN Zaid 20 Dis (kecacatan AUDIO, bukan fakta; fakta dan caption disahkan). Potongan suara bermula pada 160.763 s, selepas hook: ayat 'Mahu naik teksi di Makkah?' (159.20 hingga 160.40 s) TIADA dalam audio video, yang bermula terus dengan 'Tiga perkara', sedangkan kapsyen memaparkan hook. Fakta: nasihat General Authority for Care of the Two Holy Mosques, Jan 2025 (Gulf News, Siasat) disahkan untuk ketiga-tiga perkara. Pembetulan: engine/batch/cuts.json sudah dibetulkan Zaid; Idris jana semula masa perkataan daripada skrip/rakaman-2026-12-17/transkrip-*.json, render semula dan mux semula, kemudian Zaid semak semula. | 20 Dis 22:50 (sesi chat): dirender semula dengan potongan cuts.json Zaid dan masa perkataan daripada transkrip-*.json. Mohon Zaid semak semula audio pada frame sebenar."
+   "nota_semakan": "Lulus (Zaid, 21 Dis). Disahkan sendiri pada halaman sumber: General Authority for Care of the Two Holy Mosques, 26 Jan 2025, menasihatkan jemaah guna bas awam dan teksi yang diiktiraf serta elak pengangkutan tidak berlesen; teksi diiktiraf memaparkan nama pemandu dan syarikat; digalakkan aplikasi dan bayaran elektronik (Gulf News; Siasat). Ayat video 'nasihat', bukan 'wajib', selari dengan Gulf News. Semakan semula 21 Dis: audio video dipadankan dengan rakaman asal dan transkrip; hook pembuka kini ada, penutup lengkap, tiada ayat video lain. Visual pada frame sebenar: tawaf lawan arah jam (sudut bertambah), label 'Ilustrasi, bukan skala sebenar', kad 'Follow @elzahratravel', tiada manusia."
   },
   {
    "slug": "el-zahra-tips-bercukur-selamat",
    "tajuk": "Bercukur selepas umrah: 3 nasihat kesihatan",
    "file": "videos/el-zahra-tips-bercukur-selamat.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2116,13 +2116,13 @@
     "https://gulfnews.com/world/gulf/saudi/saudi-arabia-urges-pilgrims-not-to-share-shaving-tools-after-hajj-rites-1.500555207"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "DITAHAN Zaid 20 Dis (kecacatan AUDIO, bukan fakta; fakta dan caption disahkan). Potongan suara 244.315 hingga 271.031 s salah di kedua-dua hujung: hook 'Mahu bercukur selepas umrah?' (242.32 hingga 243.84 s) tiada, dan video BERAKHIR dengan hook video lain, 'Datang haid ketika umrah?'. Fakta: ketiga-tiga nasihat disahkan pada halaman Kementerian Kesihatan Arab Saudi (Precautions When Shaving; berita 21 Apr 2019 untuk umrah). Pembetulan: engine/batch/cuts.json sudah dibetulkan Zaid; Idris jana semula masa perkataan daripada skrip/rakaman-2026-12-17/transkrip-*.json, render semula dan mux semula, kemudian Zaid semak semula. | 20 Dis 22:50 (sesi chat): dirender semula dengan potongan cuts.json Zaid dan masa perkataan daripada transkrip-*.json. Mohon Zaid semak semula audio pada frame sebenar."
+   "nota_semakan": "Lulus (Zaid, 21 Dis). Disahkan sendiri pada halaman Kementerian Kesihatan Arab Saudi: pilih tukang gunting berlesen dan jauhi tukang gunting tepi jalan (Precautions When Shaving; berita 21 Apr 2019 khusus untuk jemaah umrah); pisau cukur baharu pakai buang (kedua-dua halaman); jangan kongsi alat (kedua-dua halaman, dan Gulf News 27 Mei 2026). Nasihat kesihatan sahaja, hukum tahallul tidak disentuh. Semakan semula 21 Dis: audio video dipadankan dengan rakaman asal dan transkrip; hook pembuka kini ada, penutup lengkap, tiada ayat video lain. Visual pada frame sebenar: tawaf lawan arah jam (sudut bertambah), label 'Ilustrasi, bukan skala sebenar', kad 'Follow @elzahratravel', tiada manusia."
   },
   {
    "slug": "el-zahra-haid-ketika-umrah",
    "tajuk": "Datang haid ketika umrah: 3 perkara asas",
    "file": "videos/el-zahra-haid-ketika-umrah.mp4",
-   "status": "menunggu-semakan",
+   "status": "ditahan",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2139,13 +2139,13 @@
     "https://tabunghaji.gov.my/sites/default/kah/NOTA%20KAH%201446H%20_%20M10%20(1)_0.pdf"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "DITAHAN Zaid 20 Dis (kecacatan AUDIO, bukan fakta; fakta dan caption disahkan). Potongan suara bermula pada 271.472 s, selepas hook: 'Datang haid ketika umrah?' (269.58 hingga 270.94 s) tiada dalam audio. Transkrip rakaman terhenti pada 298.9 s, jadi 7 saat terakhir (termasuk 'Rujuk mutawwif anda untuk situasi khusus') belum dapat disahkan dengan transkrip; sahkan selepas render semula. Hukum: niat ihram di miqat seperti biasa, hanya tawaf ditangguhkan, sa'i selepas tawaf, kekal dalam ihram (Nota KAH Tabung Haji M9 dan M10, Kosmo, Utusan) dan hadis Bukhari 305 dan 1650 disahkan; khilaf (niat bersyarat, dam ihsar, taklid Hanafi) tidak disentuh, betul. Ayat mutawwif ada dalam caption dan kad penutup. Pembetulan: engine/batch/cuts.json sudah dibetulkan Zaid; Idris jana semula masa perkataan daripada skrip/rakaman-2026-12-17/transkrip-*.json, render semula dan mux semula, kemudian Zaid semak semula. | 20 Dis 22:50 (sesi chat): dirender semula dengan potongan cuts.json Zaid dan masa perkataan daripada transkrip-*.json. Mohon Zaid semak semula audio pada frame sebenar."
+   "nota_semakan": "DITAHAN (Zaid, 21 Dis): kecacatan AUDIO, bukan fakta. Hook 'Datang haid ketika umrah?' kini ada, tetapi suara TERPUTUS di tengah perkataan pada saat ke-30: '...Tiga, sementara menunggu, anda me-'. Ayat 'anda masih dalam ihram, jadi jagalah larangannya' dan 'Rujuk mutawwif anda untuk situasi khusus' TIADA dalam audio, dan 12 perkataan terakhir kapsyen berkelip dalam 0.5 saat (engine/words/haid-ketika-umrah.json, 29.9 hingga 30.4 s). Punca: skrip/rakaman-2026-12-17/rakaman1.mp3 hanya mengandungi 298.9 s audio (pengepala menyatakan 305.8 s; saiz fail 4.8 MB sepadan dengan 299 s), jadi 7 saat terakhir rakaman tiada dalam fail. Pembetulan: Asyraf muat turun semula rakaman1 penuh dari ElevenLabs dan attach, atau Idris rakam semula skrip haid sahaja (kira-kira 520 aksara); kemudian jana masa perkataan daripada transkrip, render semula, dan Zaid semak semula. Fakta disahkan semula 21 Dis dan tidak perlu diubah: niat ihram di miqat seperti biasa dan hanya tawaf ditangguhkan (Kosmo 16 Mei 2025 memetik Pengarah Operasi Bimbingan TH; Utusan 8 Ogos 2018; Nota KAH TH), sa'i dan bergunting selepas tawaf serta kekal dalam ihram (Utusan; Nota KAH), hadis Bukhari 305. Khilaf tidak disentuh, betul."
   },
   {
    "slug": "el-zahra-tips-jemaah-kencing-manis",
    "tajuk": "Jemaah kencing manis: 3 persediaan umrah",
    "file": "videos/el-zahra-tips-jemaah-kencing-manis.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2160,7 +2160,7 @@
     "https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2013-10-06-002.aspx"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "DITAHAN Zaid 20 Dis (kecacatan AUDIO, bukan fakta; fakta dan caption disahkan). Potongan suara bermula pada 57.406 s, selepas hook: 'Ada kencing manis?' (56.10 hingga 57.00 s) tiada dalam audio, video bermula dengan 'Tiga persediaan umrah'. Fakta: ketiga-tiga persediaan disahkan pada halaman Kementerian Kesihatan Arab Saudi (Health Guidelines for Diabetics, berita 2013 dan 2015). Pembetulan: engine/batch/cuts.json sudah dibetulkan Zaid; Idris jana semula masa perkataan daripada skrip/rakaman-2026-12-17/transkrip-*.json, render semula dan mux semula, kemudian Zaid semak semula. | 20 Dis 22:50 (sesi chat): dirender semula dengan potongan cuts.json Zaid dan masa perkataan daripada transkrip-*.json. Mohon Zaid semak semula audio pada frame sebenar."
+   "nota_semakan": "Lulus (Zaid, 21 Dis). Disahkan sendiri pada tiga halaman Kementerian Kesihatan Arab Saudi: doktor menentukan kesesuaian dan ubat dibawa secukupnya (berita 2013, 2015; Health Guidelines for Diabetics); bawa jus atau gula-gula untuk gula darah rendah dan berhenti seketika apabila ada simptom (2013; Guidelines); kasut selesa dan periksa kaki setiap hari (Guidelines). Satu badan sahaja (tiga halaman berasingan), disokong Kemenkes Indonesia untuk alas kaki. Caption ada 'Ini panduan umum sahaja. Ikut nasihat doktor anda.' Semakan semula 21 Dis: audio video dipadankan dengan rakaman asal dan transkrip; hook pembuka kini ada, penutup lengkap, tiada ayat video lain. Visual pada frame sebenar: tawaf lawan arah jam (sudut bertambah), label 'Ilustrasi, bukan skala sebenar', kad 'Follow @elzahratravel', tiada manusia."
   },
   {
    "slug": "el-zahra-ziarah-masjid-jumuah",
