@@ -2232,7 +2232,7 @@
    "slug": "el-zahra-sirah-thumamah-bin-uthal",
    "tajuk": "Thumamah bin Uthal: tawanan di tiang masjid",
    "file": "videos/el-zahra-sirah-thumamah-bin-uthal.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly",
@@ -2240,21 +2240,24 @@
    "dibuat": "2026-12-21",
    "jenis": "sirah",
    "sumber": [
+    "https://en.tohed.com/hadith/bukhari/4372/",
+    "https://en.tohed.com/hadith/muslim/1764",
+    "https://hadeethenc.com/en/browse/hadith/10888",
+    "https://sunnah.com/bukhari:462",
     "https://sunnah.com/bukhari/64/398",
     "https://sunnah.com/urn/40640",
     "https://sunnah.com/bukhari:2423",
-    "https://en.tohed.com/hadith/muslim/1764",
     "https://hadithanswers.com/the-islam-of-thumamah-ibn-uthal-radiyallahu-anhu/",
     "https://islamweb.net/en/print.php?id=134500"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip lulus Zaid sebelum rakaman; suara rakaman 17 Dis (potongan Zaid 20 Dis, transkrip sepadan dengan skrip). Dirender Idris 21 Dis dengan engine/thumamah.py (tanpa manusia; objek, label dan laluan bertitik sahaja). MENUNGGU semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir Zaid 21 Dis. Fakta disahkan sendiri pada teks hadis: Bukhari 4372 dan Muslim 1764 (diikat di tiang masjid, soalan diulang tiga hari, 'lepaskan Thumamah', mandi di kebun kurma berhampiran masjid, syahadah, ditawan ketika mahu umrah dan disuruh menunaikannya). Audio dipadankan dengan rakaman 17 Dis (korelasi sampul 0.93 hingga 0.95, tiada segmen terputus, hujung senyap) dan transkrip sepadan dengan skrip. Visual pada frame sebenar: tanpa manusia, tiada perwakilan Nabi atau sahabat, label 'Ilustrasi, bukan skala sebenar', kad penutup dan 'Follow @elzahratravel' ada. Caption ikut had (tiada pakej, harga, ajakan menempah, em dash)."
   },
   {
    "slug": "el-zahra-sirah-abu-talhah-kebun-bairuha",
    "tajuk": "Abu Talhah: kebun kesayangan yang disedekahkan",
    "file": "videos/el-zahra-sirah-abu-talhah-kebun-bairuha.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly",
@@ -2262,6 +2265,10 @@
    "dibuat": "2026-12-21",
    "jenis": "sirah",
    "sumber": [
+    "https://hadeethenc.com/en/browse/hadith/4290",
+    "https://sunnah.com/riyadussalihin:297",
+    "https://sunnah.com/bukhari:5611",
+    "https://www.alim.org/hadith/sahih-bukhari/2/24/1462",
     "https://hadithunlocked.com/bukhari:1461",
     "https://sunnah.com/urn/178830",
     "https://hadithunlocked.com/bukhari:2769",
@@ -2270,14 +2277,14 @@
     "https://tafsiralquran.id/abu-thalhah-al-anshari-sahabat-dermawan-yang-diapresiasi-alquran/",
     "https://www.detik.com/hikmah/kisah/d-8157507/kisah-sedekahnya-abu-thalhah-dan-kebun-kurma-bairuha"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip lulus Zaid sebelum rakaman; suara rakaman 17 Dis (potongan Zaid 20 Dis, transkrip sepadan dengan skrip). Dirender Idris 21 Dis dengan engine/bairuha.py (tanpa manusia; objek, label dan laluan bertitik sahaja). MENUNGGU semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir Zaid 21 Dis. Fakta disahkan sendiri pada teks hadis Anas (Bukhari 1461/5611; muttafaq alaih menurut Riyadus Salihin 297 dan HadeethEnc): paling banyak harta kurma dalam kalangan Ansar, Bairuha menghadap masjid, Baginda minum airnya, Ali Imran 92, 'mal rabih', dibahagi kepada kerabat dan sepupu. Catatan kecil: transkrip mendengar 'Bait Ruha' bagi Bairuha (sebutan suara); teks skrin betul. 6 petak kebun ialah ilustrasi. Audio dipadankan dengan rakaman 17 Dis (korelasi sampul 0.93 hingga 0.95, tiada segmen terputus, hujung senyap) dan transkrip sepadan dengan skrip. Visual pada frame sebenar: tanpa manusia, tiada perwakilan Nabi atau sahabat, label 'Ilustrasi, bukan skala sebenar', kad penutup dan 'Follow @elzahratravel' ada. Caption ikut had (tiada pakej, harga, ajakan menempah, em dash)."
   },
   {
    "slug": "el-zahra-sirah-penyapu-masjid-nabawi",
    "tajuk": "Penyapu masjid yang ditanya Rasulullah",
    "file": "videos/el-zahra-sirah-penyapu-masjid-nabawi.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly",
@@ -2286,19 +2293,21 @@
    "jenis": "sirah",
    "sumber": [
     "https://www.sunnah.com/bukhari:458",
+    "https://sunnah.com/riyadussalihin:256",
+    "https://sunnah.com/mishkat:1659",
     "https://en.tohed.com/hadith/bukhari/1337",
     "https://en.tohed.com/hadith/muslim/956/",
     "https://en.tohed.com/hadith/riyad-al-salihin/256/",
     "https://sunnah.com/bukhari:460"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip lulus Zaid sebelum rakaman; suara rakaman 17 Dis (potongan Zaid 20 Dis, transkrip sepadan dengan skrip). Dirender Idris 21 Dis dengan engine/penyapu.py (tanpa manusia; objek, label dan laluan bertitik sahaja). MENUNGGU semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir Zaid 21 Dis. Fakta disahkan sendiri: Bukhari 458 (perawi ragu lelaki atau wanita, 'mengapa kamu tidak memberitahu aku', 'tunjukkan aku kuburnya', Baginda menyolatkannya); ayat 'seolah-olah mereka menganggap urusannya kecil' ada dalam lafaz Muslim (Riyadus Salihin 256 dan Mishkat 1659, muttafaq alaih). Catatan: teks hadis menyebut 'masjid' sahaja; 'di Madinah' ialah konteks yang difahami (masjid Baginda). Video hanya menceritakan hadis, tiada hukum dikeluarkan. Audio dipadankan dengan rakaman 17 Dis (korelasi sampul 0.93 hingga 0.95, tiada segmen terputus, hujung senyap) dan transkrip sepadan dengan skrip. Visual pada frame sebenar: tanpa manusia, tiada perwakilan Nabi atau sahabat, label 'Ilustrasi, bukan skala sebenar', kad penutup dan 'Follow @elzahratravel' ada. Caption ikut had (tiada pakej, harga, ajakan menempah, em dash)."
   },
   {
    "slug": "el-zahra-sirah-abu-hurairah-semangkuk-susu",
    "tajuk": "Abu Hurairah: semangkuk susu untuk Ahli Suffah",
    "file": "videos/el-zahra-sirah-abu-hurairah-semangkuk-susu.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly",
@@ -2311,14 +2320,14 @@
     "https://sunnah.com/riyadussalihin:501",
     "https://www.detik.com/hikmah/kisah/d-6439692/mukjizat-rasulullah-saw-untuk-abu-hurairah-yang-kelaparan"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip lulus Zaid sebelum rakaman; suara rakaman 17 Dis (potongan Zaid 20 Dis, transkrip sepadan dengan skrip). Dirender Idris 21 Dis dengan engine/susu.py (tanpa manusia; objek, label dan laluan bertitik sahaja). MENUNGGU semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir Zaid 21 Dis. Fakta disahkan sendiri pada Bukhari 6452 di dua laman dan Riyadus Salihin 501: batu diikat di perut, duduk di tepi jalan, Baginda tersenyum dan memahami, 'ikut aku', semangkuk susu hadiah, Ahli Suffah 'tetamu Islam' tanpa keluarga dan harta, semua minum hingga puas, Abu Hurairah hingga tiada ruang, Baginda terakhir. Mangkuk kekal di tikar berasingan pada 'barulah Baginda minum': tiada perwakilan Baginda, selamat. Catatan kecil: transkrip menulis 'cukuplah' bagi 'cukupkah' (AI tidak dapat mendengar; teks skrin ikut skrip). Audio dipadankan dengan rakaman 17 Dis (korelasi sampul 0.93 hingga 0.95, tiada segmen terputus, hujung senyap) dan transkrip sepadan dengan skrip. Visual pada frame sebenar: tanpa manusia, tiada perwakilan Nabi atau sahabat, label 'Ilustrasi, bukan skala sebenar', kad penutup dan 'Follow @elzahratravel' ada. Caption ikut had (tiada pakej, harga, ajakan menempah, em dash)."
   },
   {
    "slug": "el-zahra-sirah-kunci-kaabah",
    "tajuk": "Kunci Kaabah: amanah satu keluarga",
    "file": "videos/el-zahra-sirah-kunci-kaabah.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly",
@@ -2326,6 +2335,15 @@
    "dibuat": "2026-12-21",
    "jenis": "sirah",
    "sumber": [
+    "https://en.tohed.com/hadith/bukhari/2988",
+    "https://sunnah.com/bukhari:4289",
+    "https://www.alim.org/hadith/sahih-bukhari/1/8/468",
+    "https://sunnah.com/bukhari:505",
+    "https://hadithunlocked.com/ibnhisham:1389",
+    "https://tafsiralquran.id/kisah-utsman-bin-thalhah-dan-sabab-nuzul-surah-alnisa-ayat-58/",
+    "https://saudipedia.com/en/al-kaaba-caretaking",
+    "https://saudigazette.com.sa/article/516736",
+    "https://en.wikipedia.org/wiki/Bani_Shaiba",
     "https://www.sunnah.com/bukhari:2988",
     "https://sunnah.com/bukhari:4400",
     "https://sunnah.com/bukhari:468",
@@ -2334,13 +2352,12 @@
     "https://gulfnews.com/world/gulf/saudi/watch-new-saudi-caretaker-receives-key-to-kaaba-in-historic-family-handover-1.103281740",
     "https://www.nu.or.id/internasional/siapakah-pemegang-kunci-pintu-kabah-p4Dsj",
     "https://en.wikipedia.org/wiki/Uthman_ibn_Talha",
-    "https://en.wikipedia.org/wiki/Bani_Shaiba",
     "https://en.tohed.com/hadith/majma-al-zawaid/5738/",
     "https://islamqa.org/hanafi/hadithanswers/120831/the-keys-of-the-kabah/",
     "https://www.detik.com/hikmah/khazanah/d-7100381/tentang-bani-syaibah-kaum-yang-dipercaya-menjaga-kabah/amp"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip lulus Zaid sebelum rakaman; suara rakaman 17 Dis (potongan Zaid 20 Dis, transkrip sepadan dengan skrip). Dirender Idris 21 Dis dengan engine/kunci.py (tanpa manusia; objek, label dan laluan bertitik sahaja). MENUNGGU semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir Zaid 21 Dis. Fakta disahkan sendiri: Bukhari 2988 dan 4289 (hari pembukaan Makkah, Uthman bin Talhah disuruh membawa kunci, pintu dibuka, masuk bersama Usamah, Bilal dan Uthman); 'pintu ditutup' dalam Bukhari 468 dan 505; kunci dikembalikan kepada Uthman menurut Sirah Ibn Hisham ('inilah kuncimu wahai Uthman') dan Ibn Kathir; Bani Syaibah (Al Shaibi) memegang kunci hingga kini menurut Saudipedia dan Saudi Gazette. Catatan: Bani Syaibah ialah keturunan Syaibah bin Uthman, SEPUPU Uthman bin Talhah (Uthman tiada anak lelaki), jadi 'keluarganya' betul dalam erti keluarga besar Bani Abi Talhah, bukan zuriat langsung; jangan tulis 'keturunan Uthman' dalam bahan lain. Visual: pintu di kanan sudut Hajarul Aswad (betul), bahagian dalam Kaabah tidak ditunjuk, tawaf LAWAN ARAH JAM disahkan pada frame sebenar (aliran optik: blok sisi dekat bergerak ke kanan, sisi jauh ke kiri; kod ang = ph + t * 0.42 * sp). Audio dipadankan dengan rakaman 17 Dis (korelasi sampul 0.93 hingga 0.95, tiada segmen terputus, hujung senyap) dan transkrip sepadan dengan skrip. Visual pada frame sebenar: tanpa manusia, tiada perwakilan Nabi atau sahabat, label 'Ilustrasi, bukan skala sebenar', kad penutup dan 'Follow @elzahratravel' ada. Caption ikut had (tiada pakej, harga, ajakan menempah, em dash)."
   }
  ]
 }
