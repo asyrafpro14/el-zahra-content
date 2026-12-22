@@ -676,5 +676,53 @@
   "start": 312.691,
   "end": 348.186,
   "pad": 0.25
+ },
+ "sirah-bilal-tapak-kaki-di-syurga": {
+  "src": "o",
+  "start": 0.0,
+  "end": 47.115,
+  "pad": 0.25
+ },
+ "tips-jemaah-sakit-jantung": {
+  "src": "o",
+  "start": 47.115,
+  "end": 74.955,
+  "pad": 0.25
+ },
+ "sirah-unta-jabir": {
+  "src": "o",
+  "start": 74.955,
+  "end": 120.795,
+  "pad": 0.25
+ },
+ "tips-jemaah-darah-tinggi": {
+  "src": "o",
+  "start": 120.795,
+  "end": 144.635,
+  "pad": 0.25
+ },
+ "ziarah-jabal-thur": {
+  "src": "o",
+  "start": 144.635,
+  "end": 170.555,
+  "pad": 0.25
+ },
+ "sirah-tetamu-ansar-lampu": {
+  "src": "o",
+  "start": 170.555,
+  "end": 229.275,
+  "pad": 0.25
+ },
+ "tips-pulang-dari-umrah": {
+  "src": "o",
+  "start": 229.275,
+  "end": 254.635,
+  "pad": 0.25
+ },
+ "tips-otot-sakit-umrah": {
+  "src": "o",
+  "start": 254.635,
+  "end": 280.529,
+  "pad": 0.25
  }
 }
