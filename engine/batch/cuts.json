@@ -581,12 +581,6 @@
   "end": 269.206,
   "pad": 0.25
  },
- "haid-ketika-umrah": {
-  "src": "c",
-  "start": 269.206,
-  "end": 305.789,
-  "pad": 0.25
- },
  "sirah-abu-hurairah-susu": {
   "src": "d",
   "start": 0.0,
@@ -621,6 +615,66 @@
   "src": "d",
   "start": 176.922,
   "end": 199.158,
+  "pad": 0.25
+ },
+ "sirah-kaab-bin-malik": {
+  "src": "n",
+  "start": 0.0,
+  "end": 52.156,
+  "pad": 0.25
+ },
+ "tips-batuk-selesema-umrah": {
+  "src": "n",
+  "start": 52.156,
+  "end": 78.156,
+  "pad": 0.25
+ },
+ "kucup-hajarul-aswad": {
+  "src": "n",
+  "start": 78.156,
+  "end": 102.396,
+  "pad": 0.25
+ },
+ "sirah-anas-bin-malik": {
+  "src": "n",
+  "start": 102.396,
+  "end": 157.196,
+  "pad": 0.25
+ },
+ "tips-peha-melecet-umrah": {
+  "src": "n",
+  "start": 157.196,
+  "end": 184.956,
+  "pad": 0.25
+ },
+ "ziarah-pintu-kaabah": {
+  "src": "n",
+  "start": 184.956,
+  "end": 207.876,
+  "pad": 0.25
+ },
+ "sirah-abu-dzar-dan-zamzam": {
+  "src": "n",
+  "start": 207.876,
+  "end": 260.636,
+  "pad": 0.25
+ },
+ "tips-jemaah-asma-umrah": {
+  "src": "n",
+  "start": 260.636,
+  "end": 288.236,
+  "pad": 0.25
+ },
+ "tips-tanda-hijau-merah-pintu-haram": {
+  "src": "n",
+  "start": 288.236,
+  "end": 312.691,
+  "pad": 0.25
+ },
+ "haid-ketika-umrah": {
+  "src": "n",
+  "start": 312.691,
+  "end": 348.186,
   "pad": 0.25
  }
 }

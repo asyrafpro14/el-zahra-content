@@ -2122,12 +2122,12 @@
    "slug": "el-zahra-haid-ketika-umrah",
    "tajuk": "Datang haid ketika umrah: 3 perkara asas",
    "file": "videos/el-zahra-haid-ketika-umrah.mp4",
-   "status": "ditahan",
+   "status": "menunggu-semakan",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
    "caption": "Datang haid ketika umrah? Tiga perkara asas: anda tetap berniat ihram di miqat seperti biasa; hanya tawaf yang ditangguhkan sehingga anda suci; dan sementara menunggu, anda masih dalam ihram, jadi jagalah larangannya.\n\nRasulullah SAW bersabda kepada Aisyah RA: lakukan apa yang dilakukan orang berhaji, kecuali tawaf di Baitullah, sehingga engkau suci. (HR Bukhari)\n\nRujuk mutawwif anda untuk situasi khusus.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#umrah #ihram #tawaf #panduanumrah #elzahratravel",
-   "dibuat": "2026-12-20",
+   "dibuat": "2026-12-22",
    "jenis": "pantang-larang",
    "sumber": [
     "https://www.kosmo.com.my/2025/05/16/soalan-popular-di-tanah-suci-pasal-pakai-minyak-wangi-haid/",
@@ -2139,7 +2139,7 @@
     "https://tabunghaji.gov.my/sites/default/kah/NOTA%20KAH%201446H%20_%20M10%20(1)_0.pdf"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "DITAHAN (Zaid, 21 Dis): kecacatan AUDIO, bukan fakta. Hook 'Datang haid ketika umrah?' kini ada, tetapi suara TERPUTUS di tengah perkataan pada saat ke-30: '...Tiga, sementara menunggu, anda me-'. Ayat 'anda masih dalam ihram, jadi jagalah larangannya' dan 'Rujuk mutawwif anda untuk situasi khusus' TIADA dalam audio, dan 12 perkataan terakhir kapsyen berkelip dalam 0.5 saat (engine/words/haid-ketika-umrah.json, 29.9 hingga 30.4 s). Punca: skrip/rakaman-2026-12-17/rakaman1.mp3 hanya mengandungi 298.9 s audio (pengepala menyatakan 305.8 s; saiz fail 4.8 MB sepadan dengan 299 s), jadi 7 saat terakhir rakaman tiada dalam fail. Pembetulan: Asyraf muat turun semula rakaman1 penuh dari ElevenLabs dan attach, atau Idris rakam semula skrip haid sahaja (kira-kira 520 aksara); kemudian jana masa perkataan daripada transkrip, render semula, dan Zaid semak semula. Fakta disahkan semula 21 Dis dan tidak perlu diubah: niat ihram di miqat seperti biasa dan hanya tawaf ditangguhkan (Kosmo 16 Mei 2025 memetik Pengarah Operasi Bimbingan TH; Utusan 8 Ogos 2018; Nota KAH TH), sa'i dan bergunting selepas tawaf serta kekal dalam ihram (Utusan; Nota KAH), hadis Bukhari 305. Khilaf tidak disentuh, betul."
+   "nota_semakan": "Dirender SEMULA 22 Dis (Idris) dengan rakaman baru 22 Dis (skrip sama, penuh; fail 348.19 s). Kecacatan audio 21 Dis (suara terputus pada saat ke-30) sepatutnya selesai: Zaid sila sahkan ayat 'anda masih dalam ihram, jadi jagalah larangannya' dan 'Rujuk mutawwif anda untuk situasi khusus' ada dalam audio. CATATAN: masa perkataan video ini ialah ANGGARAN daripada jeda senyap (alat transkrip memulangkan 600 daripada 697 perkataan), bukan transkrip. Nota lama: DITAHAN (Zaid, 21 Dis): kecacatan AUDIO, bukan fakta. Hook 'Datang haid ketika umrah?' kini ada, tetapi suara TERPUTUS di tengah perkataan pada saat ke-30: '...Tiga, sementara menunggu, anda me-'. Ayat 'anda masih dalam ihram, jadi jagalah larangannya' dan 'Rujuk mutawwif anda untuk situasi khusus' TIADA dalam audio, dan 12 perkataan terakhir kapsyen berkelip dalam 0.5 saat (engine/words/haid-ketika-umrah.json, 29.9 hingga 30.4 s). Punca: skrip/rakaman-2026-12-17/rakaman1.mp3 hanya mengandungi 298.9 s audio (pengepala menyatakan 305.8 s; saiz fail 4.8 MB sepadan dengan 299 s), jadi 7 saat tera"
   },
   {
    "slug": "el-zahra-tips-jemaah-kencing-manis",
@@ -2358,6 +2358,202 @@
    ],
    "disemak_oleh": "Zaid",
    "nota_semakan": "LULUS semakan akhir Zaid 21 Dis. Fakta disahkan sendiri: Bukhari 2988 dan 4289 (hari pembukaan Makkah, Uthman bin Talhah disuruh membawa kunci, pintu dibuka, masuk bersama Usamah, Bilal dan Uthman); 'pintu ditutup' dalam Bukhari 468 dan 505; kunci dikembalikan kepada Uthman menurut Sirah Ibn Hisham ('inilah kuncimu wahai Uthman') dan Ibn Kathir; Bani Syaibah (Al Shaibi) memegang kunci hingga kini menurut Saudipedia dan Saudi Gazette. Catatan: Bani Syaibah ialah keturunan Syaibah bin Uthman, SEPUPU Uthman bin Talhah (Uthman tiada anak lelaki), jadi 'keluarganya' betul dalam erti keluarga besar Bani Abi Talhah, bukan zuriat langsung; jangan tulis 'keturunan Uthman' dalam bahan lain. Visual: pintu di kanan sudut Hajarul Aswad (betul), bahagian dalam Kaabah tidak ditunjuk, tawaf LAWAN ARAH JAM disahkan pada frame sebenar (aliran optik: blok sisi dekat bergerak ke kanan, sisi jauh ke kiri; kod ang = ph + t * 0.42 * sp). Audio dipadankan dengan rakaman 17 Dis (korelasi sampul 0.93 hingga 0.95, tiada segmen terputus, hujung senyap) dan transkrip sepadan dengan skrip. Visual pada frame sebenar: tanpa manusia, tiada perwakilan Nabi atau sahabat, label 'Ilustrasi, bukan skala sebenar', kad penutup dan 'Follow @elzahratravel' ada. Caption ikut had (tiada pakej, harga, ajakan menempah, em dash)."
+  },
+  {
+   "slug": "el-zahra-sirah-kaab-bin-malik",
+   "tajuk": "Ka'ab bin Malik: lima puluh malam",
+   "file": "videos/el-zahra-sirah-kaab-bin-malik.mp4",
+   "status": "menunggu-semakan",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "gaya": "3d-low-poly",
+   "caption": "Ka'ab bin Malik tidak menyertai Perang Tabuk, tanpa sebarang uzur. Apabila Rasulullah SAW pulang ke Madinah, ramai yang datang memberi alasan. Ka'ab memilih untuk berterus terang.\n\nLalu kaum Muslimin dilarang bercakap dengannya dan dua sahabat lain, selama lima puluh malam. Selepas subuh pagi yang kelima puluh, terdengar laungan dari atas Bukit Sala': bergembiralah, wahai Ka'ab bin Malik! Taubat mereka diterima. (HR Bukhari dan Muslim)\n\nKata Ka'ab, Allah menyelamatkannya kerana berkata benar.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#sirah #madinah #sahabatnabi #umrah #elzahratravel",
+   "dibuat": "2026-12-22",
+   "jenis": "sirah",
+   "sumber": [
+    "https://sunnah.com/bukhari:4418",
+    "https://sunnah.com/muslim:2769a",
+    "https://en.wikipedia.org/wiki/Sela_(Saudi_Arabia",
+    "https://www.arabnews.pk/saudi-arabia/madinahs-mountains-blend-natural-beauty-with-rich-islamic-heritage-3008094",
+    "https://sabq.org/article/5YPyn7R"
+   ],
+   "disemak_oleh": null,
+   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-17.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+  },
+  {
+   "slug": "el-zahra-tips-batuk-selesema-umrah",
+   "tajuk": "Batuk atau selesema ketika umrah: 3 nasihat",
+   "file": "videos/el-zahra-tips-batuk-selesema-umrah.mp4",
+   "status": "menunggu-semakan",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "gaya": "3d-low-poly-tips",
+   "caption": "Batuk atau selesema ketika umrah? Tiga nasihat Kementerian Kesihatan Arab Saudi: guna tisu pakai buang ketika batuk atau bersin dan buang ke dalam tong sampah; basuh tangan dengan kerap, terutama selepas batuk atau bersin; elakkan berkongsi barang peribadi dengan orang yang kelihatan sakit.\n\nSimpan video ini dan kongsikan kepada rombongan anda.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#tipsumrah #umrah #kesihatanjemaah #madinah #elzahratravel",
+   "dibuat": "2026-12-22",
+   "jenis": "tips",
+   "sumber": [
+    "https://www.moh.gov.sa/en/HealthAwareness/Pilgrims-Health/Documents/Health-Regulations-Umrah-EN.pdf",
+    "https://travelhealthpro.org.uk/factsheet/19/hajj-and-umrah",
+    "https://tribune.com.pk/story/2531886/saudi-health-ministry-issues-guidelines-for-umrah-pilgrims?amp=1",
+    "https://www.emro.who.int/cpi/programmes/umrah-hajj-safety.html",
+    "https://umrah.nusuk.sa/nusuk/health/guidelines"
+   ],
+   "disemak_oleh": null,
+   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-17.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+  },
+  {
+   "slug": "el-zahra-kucup-hajarul-aswad",
+   "tajuk": "Tidak dapat mengucup Hajarul Aswad: 3 perkara",
+   "file": "videos/el-zahra-kucup-hajarul-aswad.mp4",
+   "status": "menunggu-semakan",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "gaya": "3d-low-poly-tips",
+   "caption": "Tidak dapat mengucup Hajarul Aswad? Menurut Mufti Pulau Pinang, mengucupnya sunat, bukan rukun umrah dan bukan syarat sah tawaf. Jika sesak, memadai memberi isyarat dengan tangan ke arahnya. Jangan berasak-asak hingga menyakiti jemaah lain.\n\nRujuk mutawwif anda untuk situasi khusus.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#umrah #tawaf #hajarulaswad #panduanumrah #elzahratravel",
+   "dibuat": "2026-12-22",
+   "jenis": "pantang-larang",
+   "sumber": [
+    "https://www.sinarharian.com.my/article/652777/berita/nasional/cium-usap-hajarulaswad-bukan-rukun-haji-umrah",
+    "https://api.nst.com.my/news/nation/2024/03/1021289/kissing-stroking-hajar-aswad-not-pillar-haj-umrah",
+    "https://gulfnews.com/world/gulf/saudi/saudi-arabia-advises-pilgrims-against-stopping-at-black-stone-in-meccas-grand-mosque-1.500238446",
+    "https://mufti.perak.gov.my/images/Artikel%20ilmiah/2025/2.pdf",
+    "https://nu.or.id/syariah/solusi-saat-tidak-mampu-mencium-hajar-aswad-X4S3H",
+    "https://www.kosmo.com.my/2024/03/05/usah-sakiti-manusia-wajib-pelihara-kehormatan-baitullah-mufti/",
+    "https://tabunghaji.gov.my/sites/default/kah/TH-NOTA%20KAH%201446H%20_%20M3.pdf",
+    "https://tabunghaji.gov.my/sites/default/kah/NOTA%20KAH%201446H%20_%20M10%20(1"
+   ],
+   "disemak_oleh": null,
+   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-17.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+  },
+  {
+   "slug": "el-zahra-sirah-anas-bin-malik",
+   "tajuk": "Anas bin Malik: lebih kurang sepuluh tahun berkhidmat",
+   "file": "videos/el-zahra-sirah-anas-bin-malik.mp4",
+   "status": "menunggu-semakan",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "gaya": "3d-low-poly",
+   "caption": "Ketika Rasulullah SAW tiba di Madinah, Anas bin Malik berusia sepuluh tahun. Abu Talhah membawanya kepada Baginda untuk berkhidmat.\n\nSuatu hari Anas disuruh ke satu urusan, lalu melalui kanak-kanak yang sedang bermain di pasar. Tiba-tiba tengkuknya dipegang dari belakang. Baginda sedang ketawa: \"Wahai Unais, sudahkah engkau pergi?\" (HR Muslim)\n\nKata Anas, Baginda tidak pernah berkata \"ah\" kepadanya, dan tidak pernah bertanya, kenapa engkau buat begini. (HR Bukhari dan Muslim)\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#sirah #madinah #sahabatnabi #akhlaknabi #elzahratravel",
+   "dibuat": "2026-12-22",
+   "jenis": "sirah",
+   "sumber": [
+    "https://sunnah.com/bukhari:6038",
+    "https://sunnah.com/muslim:2309a",
+    "https://sunnah.com/muslim/43/74",
+    "https://sunnah.com/bukhari:2768",
+    "https://en.tohed.com/hadith/bukhari/5166/",
+    "https://sunnah.com/muslim:2309",
+    "https://www.sunnah.com/abudawud:4774",
+    "https://en.tohed.com/hadith/muslim/2309/",
+    "https://hadithunlocked.com/abudawud:4773",
+    "https://en.tohed.com/hadith/muslim/2029/",
+    "https://quranx.com/Hadith/Muslim/Reference/Hadith-2029b"
+   ],
+   "disemak_oleh": null,
+   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-18.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+  },
+  {
+   "slug": "el-zahra-tips-peha-melecet-umrah",
+   "tajuk": "Peha melecet ketika umrah: 3 nasihat",
+   "file": "videos/el-zahra-tips-peha-melecet-umrah.mp4",
+   "status": "menunggu-semakan",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "gaya": "3d-low-poly-tips",
+   "caption": "Peha melecet ketika umrah? Tiga nasihat Kementerian Kesihatan Arab Saudi: mandi setiap hari untuk membuang peluh dan keringkan celah peha serta ketiak; sapu salap yang sesuai sebelum berjalan; biarkan bahagian lipatan kulit mendapat udara.\n\nJika anda dalam ihram, tanya mutawwif anda tentang salap yang sesuai.\n\nSimpan video ini dan kongsikan kepada rombongan anda.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#tipsumrah #umrah #kesihatanjemaah #ihram #elzahratravel",
+   "dibuat": "2026-12-22",
+   "jenis": "tips",
+   "sumber": [
+    "https://www.moh.gov.sa/en/HealthAwareness/Pilgrims-Health/Pages/Skin-Exfoliation.aspx",
+    "https://www.arabnews.pk/node/2603455/saudi-arabia",
+    "https://www.iau.edu.sa/sites/default/files/resources/healthy_hajj__0.pdf",
+    "https://www.moh.gov.sa/HealthAwareness/Pilgrims_Health/Documents/English.pdf"
+   ],
+   "disemak_oleh": null,
+   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-18.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+  },
+  {
+   "slug": "el-zahra-ziarah-pintu-kaabah",
+   "tajuk": "Pintu Kaabah: 3 fakta",
+   "file": "videos/el-zahra-ziarah-pintu-kaabah.mp4",
+   "status": "menunggu-semakan",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "gaya": "3d-low-poly-tips",
+   "caption": "Pintu Kaabah yang anda lihat ketika tawaf: tiga fakta. Ia terletak di sisi timur Kaabah, lebih dua meter dari lantai tawaf. Pintu yang ada sekarang dibuat pada zaman Raja Khalid, lebih empat puluh tahun lalu. Ia diperbuat daripada emas tulen.\n\nSimpan video ini untuk tawaf anda.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#kaabah #umrah #masjidilharam #tawaf #elzahratravel",
+   "dibuat": "2026-12-22",
+   "jenis": "ziarah",
+   "sumber": [
+    "https://ummid.com/news/2026/3/10/holy-kaaba-door-historical-legacy-and-artistic-masterpiece.html",
+    "https://www.saudigazette.com.sa/article/623860",
+    "https://saudipedia.com/en/what-is-the-weight-of-the-gold-in-the-door-of-al-kaaba-al-musharrafa-and-bab-al-tawbah",
+    "https://gulfnews.com/world/gulf/saudi/designer-of-holy-kaabas-door-dies-in-germany-1.76064422",
+    "https://www.arabnews.com/news/457960",
+    "https://www.islamiclandmarks.com/makkah-haram-sharief/door-of-kabah",
+    "https://www.aljazeera.com/features/2026/5/25/whats-inside-the-kaaba-and-what-covers-it-the-story-of-the-kiswah",
+    "https://www.al-madina.com/article/630856/محليات/باب-الكعبة-أسرار-وحكايات-ومنظورات-تاريخية"
+   ],
+   "disemak_oleh": null,
+   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-18.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+  },
+  {
+   "slug": "el-zahra-sirah-abu-dzar-dan-zamzam",
+   "tajuk": "Abu Dzar: tiga puluh hari dengan air zamzam",
+   "file": "videos/el-zahra-sirah-abu-dzar-dan-zamzam.mp4",
+   "status": "menunggu-semakan",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "gaya": "3d-low-poly",
+   "caption": "Tiga puluh hari dan malam di Makkah, tanpa makanan, hanya air zamzam. Itulah kisah Abu Dzar al-Ghifari ketika datang mencari Rasulullah SAW. Sabda Baginda tentang air zamzam: ia air yang berkat, ia makanan yang mengenyangkan (HR Muslim).\n\nKetika umrah, minumlah air zamzam dan ingatlah kisah ini.\n\nSimpan video ini dan kongsikan kepada keluarga anda.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#sirah #zamzam #umrah #masjidilharam #elzahratravel",
+   "dibuat": "2026-12-22",
+   "jenis": "sirah",
+   "sumber": [
+    "https://sunnah.com/muslim:2473a",
+    "https://sunnah.com/bukhari:3522",
+    "https://hadithanswers.com/abu-dharr-radiyallahu-anhu-and-the-miracle-of-zamzam/"
+   ],
+   "disemak_oleh": null,
+   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-19.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+  },
+  {
+   "slug": "el-zahra-tips-jemaah-asma-umrah",
+   "tajuk": "Jemaah asma: 3 nasihat sebelum umrah",
+   "file": "videos/el-zahra-tips-jemaah-asma-umrah.mp4",
+   "status": "menunggu-semakan",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "gaya": "3d-low-poly-tips",
+   "caption": "Ada asma dan mahu menunaikan umrah? Tiga nasihat Kementerian Kesihatan Arab Saudi: jumpa doktor anda sebelum berangkat; bawa inhaler anda sentiasa dengan bekalan yang cukup; elakkan kesesakan dan pilih waktu yang kurang sesak.\n\nJika serangan tidak reda dengan inhaler, terus ke pusat kesihatan terdekat.\n\nSimpan video ini dan kongsikan kepada keluarga anda.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#tipsumrah #umrah #kesihatanjemaah #asma #elzahratravel",
+   "dibuat": "2026-12-22",
+   "jenis": "tips",
+   "sumber": [
+    "https://www.moh.gov.sa/en/HealthAwareness/Pilgrims-Health/Pages/Asthma-Patients.aspx",
+    "https://www.moh.gov.sa/en/healthawareness/pilgrims-health/pages/health-tips-for-some-patients-during-hajj.aspx",
+    "https://www.moh.gov.sa/en/Ministry/MediaCenter/News/Pages/news-2019-04-14-005.aspx",
+    "https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2018-08-03-0011.aspx"
+   ],
+   "disemak_oleh": null,
+   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-19.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+  },
+  {
+   "slug": "el-zahra-tips-tanda-hijau-merah-pintu-haram",
+   "tajuk": "Tanda hijau dan merah di pintu Masjidil Haram",
+   "file": "videos/el-zahra-tips-tanda-hijau-merah-pintu-haram.mp4",
+   "status": "menunggu-semakan",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "gaya": "3d-low-poly-tips",
+   "caption": "Tanda hijau atau merah di pintu Masjidil Haram? Hijau bermaksud anda boleh masuk. Merah bermaksud ruang solat sudah penuh, jadi ikut arahan petugas ke ruang lain. Jangan berkumpul di pintu masuk dan laluan, dan ingat nombor pintu anda.\n\nSusunan boleh berubah mengikut musim, jadi ikut arahan petugas dan mutawwif anda.\n\nSimpan video ini dan kongsikan kepada rombongan anda.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#tipsumrah #umrah #masjidilharam #jemaahumrah #elzahratravel",
+   "dibuat": "2026-12-22",
+   "jenis": "tips",
+   "sumber": [
+    "https://www.arabnews.com/saudi-arabia/grand-mosque-authority-designates-doors-for-umrah-pilgrims-2475486",
+    "https://gulfnews.com/world/gulf/saudi/ramadan-2026-new-guidelines-announced-for-umrah-pilgrims-in-saudi-arabia-1.500451116",
+    "https://www.arabnews.pk/node/2475486/saudi-arabia",
+    "https://www.khaleejtimes.com/world/gulf/saudi-arabia-managing-umrah-crowd-ramadan-rush"
+   ],
+   "disemak_oleh": null,
+   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-19.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
   }
  ]
 }
