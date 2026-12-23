@@ -2122,7 +2122,7 @@
    "slug": "el-zahra-haid-ketika-umrah",
    "tajuk": "Datang haid ketika umrah: 3 perkara asas",
    "file": "videos/el-zahra-haid-ketika-umrah.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2139,7 +2139,7 @@
     "https://tabunghaji.gov.my/sites/default/kah/NOTA%20KAH%201446H%20_%20M10%20(1)_0.pdf"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "Dirender SEMULA 22 Dis (Idris) dengan rakaman baru 22 Dis (skrip sama, penuh; fail 348.19 s). Kecacatan audio 21 Dis (suara terputus pada saat ke-30) sepatutnya selesai: Zaid sila sahkan ayat 'anda masih dalam ihram, jadi jagalah larangannya' dan 'Rujuk mutawwif anda untuk situasi khusus' ada dalam audio. CATATAN: masa perkataan video ini ialah ANGGARAN daripada jeda senyap (alat transkrip memulangkan 600 daripada 697 perkataan), bukan transkrip. Nota lama: DITAHAN (Zaid, 21 Dis): kecacatan AUDIO, bukan fakta. Hook 'Datang haid ketika umrah?' kini ada, tetapi suara TERPUTUS di tengah perkataan pada saat ke-30: '...Tiga, sementara menunggu, anda me-'. Ayat 'anda masih dalam ihram, jadi jagalah larangannya' dan 'Rujuk mutawwif anda untuk situasi khusus' TIADA dalam audio, dan 12 perkataan terakhir kapsyen berkelip dalam 0.5 saat (engine/words/haid-ketika-umrah.json, 29.9 hingga 30.4 s). Punca: skrip/rakaman-2026-12-17/rakaman1.mp3 hanya mengandungi 298.9 s audio (pengepala menyatakan 305.8 s; saiz fail 4.8 MB sepadan dengan 299 s), jadi 7 saat tera"
+   "nota_semakan": "LULUS semakan akhir (Zaid, 23 Dis, atas arahan Asyraf 'proceed'). Frame sebenar: 8 hingga 12 frame sepanjang video dan frame penutup dilihat; tiada manusia atau muka, label 'Ilustrasi, bukan skala sebenar' ada, kad penutup 'Follow @elzahratravel' ada, baris 'Rujuk mutawwif anda untuk situasi khusus' ada pada kad penutup dan caption; babak tawaf guna sudut bertambah dengan masa (lawan arah jam). Audio: transkrip BEBAS audio akhir video (ElevenLabs Scribe, skrip/rakaman-2026-12-22/semakan-transkrip-akhir.json) sepadan dengan skrip yang diluluskan perkataan demi perkataan, kecuali ejaan alat transkrip; awal dan akhir tidak terpotong. Audio kini PENUH: ayat 'anda masih dalam ihram, jadi jagalah larangannya' dan 'Rujuk mutawwif anda untuk situasi khusus' ada dalam audio; kapsyen selari dengan suara (beza median 0.06 s, maksimum 0.32 s). Caption: tiada pakej, harga jualan, tarikh, ajakan menempah atau em dash; baris follow ada. Fakta: skrip diluluskan Zaid sebelum rakaman dengan sumber dalam medan sumber. | Nota lama: Dirender SEMULA 22 Dis (Idris) dengan rakaman baru 22 Dis (skrip sama, penuh; fail 348.19 s). Kecacatan audio 21 Dis (suara terputus pada saat ke-30) sepatutnya selesai: Zaid sila sahkan ayat 'anda masih dalam ihram, jadi jagalah larangannya' dan 'Rujuk mutawwif anda untuk situasi khusus' ada dalam audio. CATATAN: masa perkataan video ini ialah ANGGARAN daripada jeda senyap (alat transkrip memulangkan 600 daripada 697 perkataan), bukan transkrip. Nota lama: DITAHAN (Zaid, 21 Dis): kecacatan AUDIO, bukan fakta. Hook 'Datang haid ketika umrah?' kini ada, tetapi suara TERPUTUS di tengah perkataan pada saat ke-30: '...Tiga, sementara menunggu, anda me-'. Ayat 'anda masih dalam ihram, jadi jagalah larangannya' dan 'Rujuk mutawwif anda untuk situasi khusus' TIADA dalam audio, dan 12 perkataan terakhir kapsyen berkelip dalam 0.5 saat (engine/words/haid-ketika-umrah.json, 29.9 hingga 30.4 s). Punca: skrip/rakaman-2026-12-17/rakaman1.mp3 hanya mengandungi 298.9 s audio (pengepala menyatakan 305.8 s; saiz fail 4.8 MB sepadan dengan 299 s), jadi 7 saat tera"
   },
   {
    "slug": "el-zahra-tips-jemaah-kencing-manis",
@@ -2363,7 +2363,7 @@
    "slug": "el-zahra-sirah-kaab-bin-malik",
    "tajuk": "Ka'ab bin Malik: lima puluh malam",
    "file": "videos/el-zahra-sirah-kaab-bin-malik.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly",
@@ -2377,14 +2377,14 @@
     "https://www.arabnews.pk/saudi-arabia/madinahs-mountains-blend-natural-beauty-with-rich-islamic-heritage-3008094",
     "https://sabq.org/article/5YPyn7R"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-17.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir (Zaid, 23 Dis, atas arahan Asyraf 'proceed'). Frame sebenar: 8 hingga 12 frame sepanjang video dan frame penutup dilihat; tiada manusia atau muka, label 'Ilustrasi, bukan skala sebenar' ada, kad penutup 'Follow @elzahratravel' ada; babak tawaf guna sudut bertambah dengan masa (lawan arah jam). Audio: transkrip BEBAS audio akhir video (ElevenLabs Scribe, skrip/rakaman-2026-12-22/semakan-transkrip-akhir.json) sepadan dengan skrip yang diluluskan perkataan demi perkataan, kecuali ejaan alat transkrip; awal dan akhir tidak terpotong. Caption: tiada pakej, harga jualan, tarikh, ajakan menempah atau em dash; baris follow ada. Fakta: skrip diluluskan Zaid sebelum rakaman dengan sumber dalam medan sumber. | Nota lama: Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-17.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
   },
   {
    "slug": "el-zahra-tips-batuk-selesema-umrah",
    "tajuk": "Batuk atau selesema ketika umrah: 3 nasihat",
    "file": "videos/el-zahra-tips-batuk-selesema-umrah.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2398,14 +2398,14 @@
     "https://www.emro.who.int/cpi/programmes/umrah-hajj-safety.html",
     "https://umrah.nusuk.sa/nusuk/health/guidelines"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-17.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir (Zaid, 23 Dis, atas arahan Asyraf 'proceed'). Frame sebenar: 8 hingga 12 frame sepanjang video dan frame penutup dilihat; tiada manusia atau muka, label 'Ilustrasi, bukan skala sebenar' ada, kad penutup 'Follow @elzahratravel' ada; babak tawaf guna sudut bertambah dengan masa (lawan arah jam). Audio: transkrip BEBAS audio akhir video (ElevenLabs Scribe, skrip/rakaman-2026-12-22/semakan-transkrip-akhir.json) sepadan dengan skrip yang diluluskan perkataan demi perkataan, kecuali ejaan alat transkrip; awal dan akhir tidak terpotong. Caption: tiada pakej, harga jualan, tarikh, ajakan menempah atau em dash; baris follow ada. Fakta: skrip diluluskan Zaid sebelum rakaman dengan sumber dalam medan sumber. | Nota lama: Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-17.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
   },
   {
    "slug": "el-zahra-kucup-hajarul-aswad",
    "tajuk": "Tidak dapat mengucup Hajarul Aswad: 3 perkara",
    "file": "videos/el-zahra-kucup-hajarul-aswad.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2422,14 +2422,14 @@
     "https://tabunghaji.gov.my/sites/default/kah/TH-NOTA%20KAH%201446H%20_%20M3.pdf",
     "https://tabunghaji.gov.my/sites/default/kah/NOTA%20KAH%201446H%20_%20M10%20(1"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-17.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir (Zaid, 23 Dis, atas arahan Asyraf 'proceed'). Frame sebenar: 8 hingga 12 frame sepanjang video dan frame penutup dilihat; tiada manusia atau muka, label 'Ilustrasi, bukan skala sebenar' ada, kad penutup 'Follow @elzahratravel' ada, baris 'Rujuk mutawwif anda untuk situasi khusus' ada pada kad penutup dan caption; babak tawaf guna sudut bertambah dengan masa (lawan arah jam). Audio: transkrip BEBAS audio akhir video (ElevenLabs Scribe, skrip/rakaman-2026-12-22/semakan-transkrip-akhir.json) sepadan dengan skrip yang diluluskan perkataan demi perkataan, kecuali ejaan alat transkrip; awal dan akhir tidak terpotong. Caption: tiada pakej, harga jualan, tarikh, ajakan menempah atau em dash; baris follow ada. Fakta: skrip diluluskan Zaid sebelum rakaman dengan sumber dalam medan sumber. | Nota lama: Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-17.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
   },
   {
    "slug": "el-zahra-sirah-anas-bin-malik",
    "tajuk": "Anas bin Malik: lebih kurang sepuluh tahun berkhidmat",
    "file": "videos/el-zahra-sirah-anas-bin-malik.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly",
@@ -2449,14 +2449,14 @@
     "https://en.tohed.com/hadith/muslim/2029/",
     "https://quranx.com/Hadith/Muslim/Reference/Hadith-2029b"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-18.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir (Zaid, 23 Dis, atas arahan Asyraf 'proceed'). Frame sebenar: 8 hingga 12 frame sepanjang video dan frame penutup dilihat; tiada manusia atau muka, label 'Ilustrasi, bukan skala sebenar' ada, kad penutup 'Follow @elzahratravel' ada; babak tawaf guna sudut bertambah dengan masa (lawan arah jam). Audio: transkrip BEBAS audio akhir video (ElevenLabs Scribe, skrip/rakaman-2026-12-22/semakan-transkrip-akhir.json) sepadan dengan skrip yang diluluskan perkataan demi perkataan, kecuali ejaan alat transkrip; awal dan akhir tidak terpotong. Kiub berwarna di pasar ialah mainan, bukan kanak-kanak (ikut komen dalam anas.py); tiada manusia digambarkan. Caption: tiada pakej, harga jualan, tarikh, ajakan menempah atau em dash; baris follow ada. Fakta: skrip diluluskan Zaid sebelum rakaman dengan sumber dalam medan sumber. | Nota lama: Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-18.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
   },
   {
    "slug": "el-zahra-tips-peha-melecet-umrah",
    "tajuk": "Peha melecet ketika umrah: 3 nasihat",
    "file": "videos/el-zahra-tips-peha-melecet-umrah.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2469,14 +2469,14 @@
     "https://www.iau.edu.sa/sites/default/files/resources/healthy_hajj__0.pdf",
     "https://www.moh.gov.sa/HealthAwareness/Pilgrims_Health/Documents/English.pdf"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-18.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir (Zaid, 23 Dis, atas arahan Asyraf 'proceed'). Frame sebenar: 8 hingga 12 frame sepanjang video dan frame penutup dilihat; tiada manusia atau muka, label 'Ilustrasi, bukan skala sebenar' ada, kad penutup 'Follow @elzahratravel' ada; babak tawaf guna sudut bertambah dengan masa (lawan arah jam). Audio: transkrip BEBAS audio akhir video (ElevenLabs Scribe, skrip/rakaman-2026-12-22/semakan-transkrip-akhir.json) sepadan dengan skrip yang diluluskan perkataan demi perkataan, kecuali ejaan alat transkrip; awal dan akhir tidak terpotong. Caption: tiada pakej, harga jualan, tarikh, ajakan menempah atau em dash; baris follow ada. Fakta: skrip diluluskan Zaid sebelum rakaman dengan sumber dalam medan sumber. | Nota lama: Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-18.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
   },
   {
    "slug": "el-zahra-ziarah-pintu-kaabah",
    "tajuk": "Pintu Kaabah: 3 fakta",
    "file": "videos/el-zahra-ziarah-pintu-kaabah.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2493,14 +2493,14 @@
     "https://www.aljazeera.com/features/2026/5/25/whats-inside-the-kaaba-and-what-covers-it-the-story-of-the-kiswah",
     "https://www.al-madina.com/article/630856/محليات/باب-الكعبة-أسرار-وحكايات-ومنظورات-تاريخية"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-18.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir (Zaid, 23 Dis, atas arahan Asyraf 'proceed'). Frame sebenar: 8 hingga 12 frame sepanjang video dan frame penutup dilihat; tiada manusia atau muka, label 'Ilustrasi, bukan skala sebenar' ada, kad penutup 'Follow @elzahratravel' ada; babak tawaf guna sudut bertambah dengan masa (lawan arah jam). Audio: transkrip BEBAS audio akhir video (ElevenLabs Scribe, skrip/rakaman-2026-12-22/semakan-transkrip-akhir.json) sepadan dengan skrip yang diluluskan perkataan demi perkataan, kecuali ejaan alat transkrip; awal dan akhir tidak terpotong. Caption: tiada pakej, harga jualan, tarikh, ajakan menempah atau em dash; baris follow ada. Fakta: skrip diluluskan Zaid sebelum rakaman dengan sumber dalam medan sumber. | Nota lama: Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-18.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
   },
   {
    "slug": "el-zahra-sirah-abu-dzar-dan-zamzam",
    "tajuk": "Abu Dzar: tiga puluh hari dengan air zamzam",
    "file": "videos/el-zahra-sirah-abu-dzar-dan-zamzam.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly",
@@ -2512,14 +2512,14 @@
     "https://sunnah.com/bukhari:3522",
     "https://hadithanswers.com/abu-dharr-radiyallahu-anhu-and-the-miracle-of-zamzam/"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-19.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir (Zaid, 23 Dis, atas arahan Asyraf 'proceed'). Frame sebenar: 8 hingga 12 frame sepanjang video dan frame penutup dilihat; tiada manusia atau muka, label 'Ilustrasi, bukan skala sebenar' ada, kad penutup 'Follow @elzahratravel' ada; babak tawaf guna sudut bertambah dengan masa (lawan arah jam). Audio: transkrip BEBAS audio akhir video (ElevenLabs Scribe, skrip/rakaman-2026-12-22/semakan-transkrip-akhir.json) sepadan dengan skrip yang diluluskan perkataan demi perkataan, kecuali ejaan alat transkrip; awal dan akhir tidak terpotong. Caption: tiada pakej, harga jualan, tarikh, ajakan menempah atau em dash; baris follow ada. Fakta: skrip diluluskan Zaid sebelum rakaman dengan sumber dalam medan sumber. | Nota lama: Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-19.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
   },
   {
    "slug": "el-zahra-tips-jemaah-asma-umrah",
    "tajuk": "Jemaah asma: 3 nasihat sebelum umrah",
    "file": "videos/el-zahra-tips-jemaah-asma-umrah.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2532,14 +2532,14 @@
     "https://www.moh.gov.sa/en/Ministry/MediaCenter/News/Pages/news-2019-04-14-005.aspx",
     "https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2018-08-03-0011.aspx"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-19.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir (Zaid, 23 Dis, atas arahan Asyraf 'proceed'). Frame sebenar: 8 hingga 12 frame sepanjang video dan frame penutup dilihat; tiada manusia atau muka, label 'Ilustrasi, bukan skala sebenar' ada, kad penutup 'Follow @elzahratravel' ada; babak tawaf guna sudut bertambah dengan masa (lawan arah jam). Audio: transkrip BEBAS audio akhir video (ElevenLabs Scribe, skrip/rakaman-2026-12-22/semakan-transkrip-akhir.json) sepadan dengan skrip yang diluluskan perkataan demi perkataan, kecuali ejaan alat transkrip; awal dan akhir tidak terpotong. Caption: tiada pakej, harga jualan, tarikh, ajakan menempah atau em dash; baris follow ada. Fakta: skrip diluluskan Zaid sebelum rakaman dengan sumber dalam medan sumber. | Nota lama: Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-19.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
   },
   {
    "slug": "el-zahra-tips-tanda-hijau-merah-pintu-haram",
    "tajuk": "Tanda hijau dan merah di pintu Masjidil Haram",
    "file": "videos/el-zahra-tips-tanda-hijau-merah-pintu-haram.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2552,14 +2552,14 @@
     "https://www.arabnews.pk/node/2475486/saudi-arabia",
     "https://www.khaleejtimes.com/world/gulf/saudi-arabia-managing-umrah-crowd-ramadan-rush"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-19.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir (Zaid, 23 Dis, atas arahan Asyraf 'proceed'). Frame sebenar: 8 hingga 12 frame sepanjang video dan frame penutup dilihat; tiada manusia atau muka, label 'Ilustrasi, bukan skala sebenar' ada, kad penutup 'Follow @elzahratravel' ada; babak tawaf guna sudut bertambah dengan masa (lawan arah jam). Audio: transkrip BEBAS audio akhir video (ElevenLabs Scribe, skrip/rakaman-2026-12-22/semakan-transkrip-akhir.json) sepadan dengan skrip yang diluluskan perkataan demi perkataan, kecuali ejaan alat transkrip; awal dan akhir tidak terpotong. Caption: tiada pakej, harga jualan, tarikh, ajakan menempah atau em dash; baris follow ada. Fakta: skrip diluluskan Zaid sebelum rakaman dengan sumber dalam medan sumber. | Nota lama: Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-19.md). Dirender 22 Dis daripada rakaman 22 Dis (skrip/rakaman-2026-12-22/). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
   },
   {
    "slug": "el-zahra-sirah-bilal-tapak-kaki-di-syurga",
    "tajuk": "Bilal: amalan selepas berwuduk",
    "file": "videos/el-zahra-sirah-bilal-tapak-kaki-di-syurga.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly",
@@ -2571,14 +2571,14 @@
     "https://sunnah.com/muslim:2458",
     "https://muftiwp.gov.my/artikel/irsyad-al-hadith/4286-irsyad-al-hadith-siri-ke-482-kisah-tapak-kaki-bilal-di-dalam-syurga"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-20.md). Dirender 22 Dis daripada rakaman kedua 22 Dis (skrip/rakaman-2026-12-22/rakaman2.mp3). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir (Zaid, 23 Dis, atas arahan Asyraf 'proceed'). Frame sebenar: 8 hingga 12 frame sepanjang video dan frame penutup dilihat; tiada manusia atau muka, label 'Ilustrasi, bukan skala sebenar' ada, kad penutup 'Follow @elzahratravel' ada; babak tawaf guna sudut bertambah dengan masa (lawan arah jam). Audio: transkrip BEBAS audio akhir video (ElevenLabs Scribe, skrip/rakaman-2026-12-22/semakan-transkrip-akhir.json) sepadan dengan skrip yang diluluskan perkataan demi perkataan, kecuali ejaan alat transkrip; awal dan akhir tidak terpotong. Caption: tiada pakej, harga jualan, tarikh, ajakan menempah atau em dash; baris follow ada. Fakta: skrip diluluskan Zaid sebelum rakaman dengan sumber dalam medan sumber. | Nota lama: Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-20.md). Dirender 22 Dis daripada rakaman kedua 22 Dis (skrip/rakaman-2026-12-22/rakaman2.mp3). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
   },
   {
    "slug": "el-zahra-tips-jemaah-sakit-jantung",
    "tajuk": "Jemaah sakit jantung: 3 nasihat umrah",
    "file": "videos/el-zahra-tips-jemaah-sakit-jantung.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2590,14 +2590,14 @@
     "https://www.moh.gov.sa/en/healthawareness/pilgrims-health/pages/health-tips-for-some-patients-during-hajj.aspx",
     "https://www.moh.gov.sa/en/Ministry/MediaCenter/News/Pages/News-2018-08-03-006.aspx"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-20.md). Dirender 22 Dis daripada rakaman kedua 22 Dis (skrip/rakaman-2026-12-22/rakaman2.mp3). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir (Zaid, 23 Dis, atas arahan Asyraf 'proceed'). Frame sebenar: 8 hingga 12 frame sepanjang video dan frame penutup dilihat; tiada manusia atau muka, label 'Ilustrasi, bukan skala sebenar' ada, kad penutup 'Follow @elzahratravel' ada; babak tawaf guna sudut bertambah dengan masa (lawan arah jam). Audio: transkrip BEBAS audio akhir video (ElevenLabs Scribe, skrip/rakaman-2026-12-22/semakan-transkrip-akhir.json) sepadan dengan skrip yang diluluskan perkataan demi perkataan, kecuali ejaan alat transkrip; awal dan akhir tidak terpotong. Caption: tiada pakej, harga jualan, tarikh, ajakan menempah atau em dash; baris follow ada. Fakta: skrip diluluskan Zaid sebelum rakaman dengan sumber dalam medan sumber. | Nota lama: Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-20.md). Dirender 22 Dis daripada rakaman kedua 22 Dis (skrip/rakaman-2026-12-22/rakaman2.mp3). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
   },
   {
    "slug": "el-zahra-sirah-unta-jabir",
    "tajuk": "Unta Jabir: dibeli, dibayar, dipulangkan",
    "file": "videos/el-zahra-sirah-unta-jabir.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly",
@@ -2611,14 +2611,14 @@
     "https://sunnah.com/bukhari:2097",
     "https://hadithunlocked.com/muslim:715i"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-21.md). Dirender 22 Dis daripada rakaman kedua 22 Dis (skrip/rakaman-2026-12-22/rakaman2.mp3). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir (Zaid, 23 Dis, atas arahan Asyraf 'proceed'). Frame sebenar: 8 hingga 12 frame sepanjang video dan frame penutup dilihat; tiada manusia atau muka, label 'Ilustrasi, bukan skala sebenar' ada, kad penutup 'Follow @elzahratravel' ada; babak tawaf guna sudut bertambah dengan masa (lawan arah jam). Audio: transkrip BEBAS audio akhir video (ElevenLabs Scribe, skrip/rakaman-2026-12-22/semakan-transkrip-akhir.json) sepadan dengan skrip yang diluluskan perkataan demi perkataan, kecuali ejaan alat transkrip; awal dan akhir tidak terpotong. Caption: tiada pakej, harga jualan, tarikh, ajakan menempah atau em dash; baris follow ada. Fakta: skrip diluluskan Zaid sebelum rakaman dengan sumber dalam medan sumber. | Nota lama: Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-21.md). Dirender 22 Dis daripada rakaman kedua 22 Dis (skrip/rakaman-2026-12-22/rakaman2.mp3). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
   },
   {
    "slug": "el-zahra-tips-jemaah-darah-tinggi",
    "tajuk": "Jemaah darah tinggi: 3 persediaan umrah",
    "file": "videos/el-zahra-tips-jemaah-darah-tinggi.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2630,14 +2630,14 @@
     "https://www.moh.gov.sa/en/Hajj1432/DataCenter/Articles/Pages/Health-tips-for-Patients-during-Hajj.aspx",
     "https://www.moh.gov.sa/en/HealthAwareness/Pilgrims-Health/Pages/Health-tips-for-some-patients-during-Hajj.aspx"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-21.md). Dirender 22 Dis daripada rakaman kedua 22 Dis (skrip/rakaman-2026-12-22/rakaman2.mp3). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir (Zaid, 23 Dis, atas arahan Asyraf 'proceed'). Frame sebenar: 8 hingga 12 frame sepanjang video dan frame penutup dilihat; tiada manusia atau muka, label 'Ilustrasi, bukan skala sebenar' ada, kad penutup 'Follow @elzahratravel' ada; babak tawaf guna sudut bertambah dengan masa (lawan arah jam). Audio: transkrip BEBAS audio akhir video (ElevenLabs Scribe, skrip/rakaman-2026-12-22/semakan-transkrip-akhir.json) sepadan dengan skrip yang diluluskan perkataan demi perkataan, kecuali ejaan alat transkrip; awal dan akhir tidak terpotong. Caption: tiada pakej, harga jualan, tarikh, ajakan menempah atau em dash; baris follow ada. Fakta: skrip diluluskan Zaid sebelum rakaman dengan sumber dalam medan sumber. | Nota lama: Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-21.md). Dirender 22 Dis daripada rakaman kedua 22 Dis (skrip/rakaman-2026-12-22/rakaman2.mp3). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
   },
   {
    "slug": "el-zahra-ziarah-jabal-thur",
    "tajuk": "Jabal Thur: gua perlindungan ketika hijrah",
    "file": "videos/el-zahra-ziarah-jabal-thur.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2652,14 +2652,14 @@
     "https://saudipedia.com/en/ghar-thawr",
     "https://discovermakkah.sa/en/places-worth-visiting/landmarks/mount-and-cave-of-thawr"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-21.md). Dirender 22 Dis daripada rakaman kedua 22 Dis (skrip/rakaman-2026-12-22/rakaman2.mp3). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir (Zaid, 23 Dis, atas arahan Asyraf 'proceed'). Frame sebenar: 8 hingga 12 frame sepanjang video dan frame penutup dilihat; tiada manusia atau muka, label 'Ilustrasi, bukan skala sebenar' ada, kad penutup 'Follow @elzahratravel' ada; babak tawaf guna sudut bertambah dengan masa (lawan arah jam). Audio: transkrip BEBAS audio akhir video (ElevenLabs Scribe, skrip/rakaman-2026-12-22/semakan-transkrip-akhir.json) sepadan dengan skrip yang diluluskan perkataan demi perkataan, kecuali ejaan alat transkrip; awal dan akhir tidak terpotong. Caption: tiada pakej, harga jualan, tarikh, ajakan menempah atau em dash; baris follow ada. Fakta: skrip diluluskan Zaid sebelum rakaman dengan sumber dalam medan sumber. | Nota lama: Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-21.md). Dirender 22 Dis daripada rakaman kedua 22 Dis (skrip/rakaman-2026-12-22/rakaman2.mp3). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
   },
   {
    "slug": "el-zahra-sirah-tetamu-ansar-lampu",
    "tajuk": "Tetamu Ansar: lampu yang dipadamkan",
    "file": "videos/el-zahra-sirah-tetamu-ansar-lampu.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly",
@@ -2672,14 +2672,14 @@
     "https://portainer.sunnah.com/muslim:2054b",
     "https://tafsirweb.com/10807-surat-al-hasyr-ayat-9.html"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-22.md). Dirender 22 Dis daripada rakaman kedua 22 Dis (skrip/rakaman-2026-12-22/rakaman2.mp3). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir (Zaid, 23 Dis, atas arahan Asyraf 'proceed'). Frame sebenar: 8 hingga 12 frame sepanjang video dan frame penutup dilihat; tiada manusia atau muka, label 'Ilustrasi, bukan skala sebenar' ada, kad penutup 'Follow @elzahratravel' ada; babak tawaf guna sudut bertambah dengan masa (lawan arah jam). Audio: transkrip BEBAS audio akhir video (ElevenLabs Scribe, skrip/rakaman-2026-12-22/semakan-transkrip-akhir.json) sepadan dengan skrip yang diluluskan perkataan demi perkataan, kecuali ejaan alat transkrip; awal dan akhir tidak terpotong. Catatan kecil: alat transkrip mendengar 'lapar' di tempat skrip 'berlapar'; makna sama, pil kapsyen memaparkan 'Bermalam dalam lapar'. Caption: tiada pakej, harga jualan, tarikh, ajakan menempah atau em dash; baris follow ada. Fakta: skrip diluluskan Zaid sebelum rakaman dengan sumber dalam medan sumber. | Nota lama: Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-22.md). Dirender 22 Dis daripada rakaman kedua 22 Dis (skrip/rakaman-2026-12-22/rakaman2.mp3). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
   },
   {
    "slug": "el-zahra-tips-pulang-dari-umrah",
    "tajuk": "Baru pulang dari umrah: 3 nasihat kesihatan",
    "file": "videos/el-zahra-tips-pulang-dari-umrah.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2690,14 +2690,14 @@
     "https://www.moh.gov.my/images/perkhidmatan-utama/info-kesihatan/penyakit/mers/keratan-akhbar-mers/19_APRIL_2014_Kenyataan_Akhbar_KPK_MERS-CoV_Alert.pdf",
     "https://www.moh.gov.my/moh/resources/MERS-CoV/Nasihat_Kesihatan_Untuk_Jemaah_Umrah.pdf"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-22.md). Dirender 22 Dis daripada rakaman kedua 22 Dis (skrip/rakaman-2026-12-22/rakaman2.mp3). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir (Zaid, 23 Dis, atas arahan Asyraf 'proceed'). Frame sebenar: 8 hingga 12 frame sepanjang video dan frame penutup dilihat; tiada manusia atau muka, label 'Ilustrasi, bukan skala sebenar' ada, kad penutup 'Follow @elzahratravel' ada; babak tawaf guna sudut bertambah dengan masa (lawan arah jam). Audio: transkrip BEBAS audio akhir video (ElevenLabs Scribe, skrip/rakaman-2026-12-22/semakan-transkrip-akhir.json) sepadan dengan skrip yang diluluskan perkataan demi perkataan, kecuali ejaan alat transkrip; awal dan akhir tidak terpotong. Caption: tiada pakej, harga jualan, tarikh, ajakan menempah atau em dash; baris follow ada. Fakta: skrip diluluskan Zaid sebelum rakaman dengan sumber dalam medan sumber. | Nota lama: Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-22.md). Dirender 22 Dis daripada rakaman kedua 22 Dis (skrip/rakaman-2026-12-22/rakaman2.mp3). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
   },
   {
    "slug": "el-zahra-tips-otot-sakit-umrah",
    "tajuk": "Otot sakit ketika umrah: 3 nasihat",
    "file": "videos/el-zahra-tips-otot-sakit-umrah.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2709,8 +2709,8 @@
     "https://www.moh.gov.sa/en/Ministry/MediaCenter/News/Pages/News-2025-06-3-003.aspx",
     "https://ehs.gov.ae/en/awareness/seasonal-health/pilgrims"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-22.md). Dirender 22 Dis daripada rakaman kedua 22 Dis (skrip/rakaman-2026-12-22/rakaman2.mp3). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS semakan akhir (Zaid, 23 Dis, atas arahan Asyraf 'proceed'). Frame sebenar: 8 hingga 12 frame sepanjang video dan frame penutup dilihat; tiada manusia atau muka, label 'Ilustrasi, bukan skala sebenar' ada, kad penutup 'Follow @elzahratravel' ada; babak tawaf guna sudut bertambah dengan masa (lawan arah jam). Audio: transkrip BEBAS audio akhir video (ElevenLabs Scribe, skrip/rakaman-2026-12-22/semakan-transkrip-akhir.json) sepadan dengan skrip yang diluluskan perkataan demi perkataan, kecuali ejaan alat transkrip; awal dan akhir tidak terpotong. Caption: tiada pakej, harga jualan, tarikh, ajakan menempah atau em dash; baris follow ada. Fakta: skrip diluluskan Zaid sebelum rakaman dengan sumber dalam medan sumber. | Nota lama: Skrip LULUS Zaid sebelum rakaman (lihat skrip/2026-12-22.md). Dirender 22 Dis daripada rakaman kedua 22 Dis (skrip/rakaman-2026-12-22/rakaman2.mp3). Menunggu semakan akhir Zaid pada frame sebenar dan audio."
   }
  ]
 }
