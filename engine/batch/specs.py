@@ -338,10 +338,10 @@ add("ziarah-mizab-kaabah", "ziarah", "haram", "Mizab Kaabah: 3 fakta pancur berw
     ["Menyalurkan air hujan dari bumbung", "Airnya jatuh ke dalam Hijr Ismail", "Panjang lebih kurang 2.5 meter"],
     [["Nampak pancur berwarna emas", "di bumbung Kaabah?", "Itulah Mizab: tiga fakta."], ["Satu: ia menyalurkan air hujan", "dari bumbung Kaabah."], ["Dua: airnya jatuh ke dalam", "Hijr Ismail."], ["Tiga: menurut Saudipedia,", "panjangnya lebih kurang", "dua setengah meter."], ["#Simpan video ini", "untuk tawaf anda."]])
 
-# Batch 2026-12-25 (skrip/2026-12-25.md). MENUNGGU semakan Zaid, BELUM dirakam: tiada words/<slug>.json lagi, guna FAKE=1 untuk semak susun atur.
+# Batch 2026-12-25 (skrip/2026-12-25.md). LULUS Zaid 25 Dis dengan pembetulan, BELUM dirakam: tiada words/<slug>.json lagi, guna FAKE=1 untuk semak susun atur.
 add("tips-hujan-di-masjidil-haram", "tips", "haram", "Hujan di Masjidil Haram: 3 nasihat", "HUJAN DI MASJIDIL HARAM", ["Hujan lebat ", "di Masjidil Haram?"], "Kongsikan kepada rombongan anda",
-    ["Guna payung, berteduh di tempat selamat", "Berhati-hati di eskalator dan laluan", "Ikut arahan petugas keselamatan"],
-    [["Hujan lebat ketika anda", "di Masjidil Haram?", "Tiga nasihat pihak berkuasa", "Arab Saudi."], ["Satu: guna payung,", "dan berteduh di tempat", "yang selamat."], ["Dua: berhati-hati di eskalator", "dan laluan."], ["Tiga: ikut arahan", "petugas keselamatan."], ["#Simpan video ini, dan kongsikan", "kepada rombongan anda."]])
-add("tips-waktu-sesak-masjidil-haram", "tips", "haram", "Waktu sesak di Masjidil Haram: 3 peraturan", "WAKTU SESAK: 3 PERATURAN", ["Masjidil Haram ", "sangat sesak?"], "Kongsikan kepada rombongan anda",
+    ["Bawa dan guna payung", "Berteduh di tempat yang selamat", "Ikut arahan petugas keselamatan"],
+    [["Hujan lebat ketika anda", "di Masjidil Haram?", "Tiga nasihat pihak berkuasa", "Arab Saudi."], ["Satu: bawa payung,", "dan gunakannya."], ["Dua: berteduh di tempat", "yang selamat."], ["Tiga: ikut arahan", "petugas keselamatan."], ["#Simpan video ini, dan kongsikan", "kepada rombongan anda."]])
+add("tips-waktu-sesak-masjidil-haram", "tips", "haram", "Waktu sesak di Masjidil Haram: 3 panduan", "WAKTU SESAK: 3 PANDUAN", ["Masjidil Haram ", "sangat sesak?"], "Kongsikan kepada rombongan anda",
     ["Jangan berkumpul di pintu dan laluan", "Ikut papan tanda arah dan petugas", "Elak bawa anak kecil ke kawasan sesak"],
-    [["Masjidil Haram sangat sesak?", "Tiga peraturan pihak berkuasa", "Arab Saudi pada musim sesak."], ["Satu: jangan berkumpul", "di pintu masuk, laluan", "dan dataran."], ["Dua: ikut papan tanda arah", "dan arahan petugas."], ["Tiga: elakkan membawa anak kecil", "ke kawasan yang sesak."], ["#Simpan video ini, dan kongsikan", "kepada rombongan anda."]])
+    [["Masjidil Haram sangat sesak?", "Tiga panduan pihak berkuasa", "Arab Saudi untuk musim", "sesak Ramadan."], ["Satu: jangan berkumpul", "di pintu masuk, laluan", "dan dataran."], ["Dua: ikut papan tanda arah", "dan arahan petugas."], ["Tiga: elakkan membawa anak kecil", "ke kawasan yang sesak."], ["#Simpan video ini, dan kongsikan", "kepada rombongan anda."]])
