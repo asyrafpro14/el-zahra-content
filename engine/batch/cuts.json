@@ -724,5 +724,23 @@
   "start": 254.635,
   "end": 280.529,
   "pad": 0.25
+ },
+ "sirah-abdullah-bin-salam": {
+  "src": "p",
+  "start": 0.0,
+  "end": 46.49,
+  "pad": 0.25
+ },
+ "sirah-arab-badwi-di-masjid": {
+  "src": "p",
+  "start": 46.49,
+  "end": 87.37,
+  "pad": 0.25
+ },
+ "ziarah-mizab-kaabah": {
+  "src": "p",
+  "start": 87.37,
+  "end": 109.244,
+  "pad": 0.25
  }
 }
