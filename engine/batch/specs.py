@@ -345,3 +345,11 @@ add("tips-hujan-di-masjidil-haram", "tips", "haram", "Hujan di Masjidil Haram: 3
 add("tips-waktu-sesak-masjidil-haram", "tips", "haram", "Waktu sesak di Masjidil Haram: 3 panduan", "WAKTU SESAK: 3 PANDUAN", ["Masjidil Haram ", "sangat sesak?"], "Kongsikan kepada rombongan anda",
     ["Jangan berkumpul di pintu dan laluan", "Ikut papan tanda arah dan petugas", "Elak bawa anak kecil ke kawasan sesak"],
     [["Masjidil Haram sangat sesak?", "Tiga panduan pihak berkuasa", "Arab Saudi untuk musim", "sesak Ramadan."], ["Satu: jangan berkumpul", "di pintu masuk, laluan", "dan dataran."], ["Dua: ikut papan tanda arah", "dan arahan petugas."], ["Tiga: elakkan membawa anak kecil", "ke kawasan yang sesak."], ["#Simpan video ini, dan kongsikan", "kepada rombongan anda."]])
+
+# Batch 2026-12-26 (skrip/2026-12-26.md). MENUNGGU semakan Zaid, BELUM dirakam: tiada words/<slug>.json lagi, guna FAKE=1 untuk semak susun atur.
+add("tips-cirit-birit-umrah", "tips", "madinah", "Cirit-birit ketika umrah: 3 nasihat", "CIRIT-BIRIT: 3 NASIHAT", ["Cirit-birit ", "ketika umrah?"], "Kongsikan kepada rombongan anda",
+    ["Minum banyak air atau cecair rehidrasi", "Basuh tangan dengan sabun", "Teruk atau berdarah: ke hospital"],
+    [["Cirit-birit ketika umrah?", "Tiga nasihat kesihatan."], ["Satu: minum banyak air,", "atau cecair rehidrasi,", "supaya badan tidak", "kekurangan air."], ["Dua: basuh tangan dengan sabun", "selepas ke tandas", "dan sebelum makan."], ["Tiga: jika teruk atau berdarah,", "terus ke pusat kesihatan", "atau hospital terdekat."], ["#Simpan video ini, dan kongsikan", "kepada rombongan anda."]])
+add("tawaf-sunat", "pantang-larang", "haram", "Tawaf sunat: 3 perkara asas", "TAWAF SUNAT: 3 PERKARA", ["Tawaf sunat ", "di Makkah"], M,
+    ["Jaga syarat sah tawaf", "Tawaf sunat perlu diniatkan", "Tiada ibadat sa'i sunat"],
+    [["Sudah selesai umrah,", "dan masih di Makkah?", "Anda boleh mengerjakan", "tawaf sunat. Tiga perkara asas."], ["Satu: jaga syarat sah tawaf:", "suci daripada hadas,", "menutup aurat, dan cukup", "tujuh pusingan."], ["Dua: tawaf sunat", "perlu diniatkan."], ["Tiga: tiada ibadat", "sa'i sunat selepasnya."], ["#Simpan video ini. Rujuk mutawwif anda untuk situasi khusus."]])
