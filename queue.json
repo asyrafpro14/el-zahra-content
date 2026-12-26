@@ -2716,7 +2716,7 @@
    "slug": "el-zahra-sirah-abdullah-bin-salam",
    "tajuk": "Abdullah bin Salam: ucapan pertama di Madinah",
    "file": "videos/el-zahra-sirah-abdullah-bin-salam.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly",
@@ -2725,17 +2725,18 @@
    "jenis": "sirah",
    "sumber": [
     "https://sunnah.com/tirmidhi:2485",
-    "https://sunnah.com/ibnmajah:1334",
-    "https://hadeethenc.com/id/browse/hadith/5520"
+    "https://hadeethenc.com/id/browse/hadith/5520",
+    "https://sunnah.com/mishkat:1907",
+    "https://sunnah.com/ibnmajah:1334"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Dihasilkan Idris 25 Dis (sesi Asyraf selepas mp3 di-attach). Skrip LULUS Zaid 24 Dis sebelum rakaman; audio dipotong pada jeda senyap, masa perkataan daripada transkrip ElevenLabs Scribe yang sepadan dengan skrip perkataan demi perkataan. Idris sudah lihat frame sebenar video akhir (tiada manusia atau muka, label ilustrasi dan kad Follow ada). MENUNGGU semakan akhir Zaid pada frame sebenar. Untuk Zaid: Nabi SAW dan Abdullah bin Salam tidak digambarkan; babak 1 hingga 4 hanya kebun kurma dan rumah Madinah (masjid belum dibina ketika itu); pil bernombor guna lafaz skrip, tiada tulisan 'tiga pesanan sahaja'; tiada nombor hadis pada skrin."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS Zaid 26 Dis (semakan akhir, run berjadual). Fakta dibuka semula hari ini: Tirmizi 2485 (sahih menurut at-Tirmizi; gred Darussalam sahih): orang ramai bergegas, 'bukan wajah seorang pendusta', 'perkara pertama yang Baginda ucapkan', sebarkan salam, beri makan, solat ketika manusia tidur, masuk syurga dengan sejahtera; hadeethenc 5520 (sahih; Tirmizi, Ibnu Majah, Ahmad) dan Mishkat 1907 menyokong kisah yang sama. Lafaz lain menambah 'sambung silaturahim'; video hanya menyandarkan kepada Tirmizi dan tidak menulis 'tiga pesanan sahaja'. Frame sebenar (24 frame, setiap 2 saat): tiada manusia atau muka, Nabi SAW dan Abdullah bin Salam tidak digambarkan; hanya kebun kurma, rumah, tikar dan pelita; label 'Masjid Nabawi hari ini' pada penutup sahaja; label ilustrasi dan 'Follow @elzahratravel' ada; caption ada baris follow. Zaid ialah AI, bukan asatizah bertauliah."
   },
   {
    "slug": "el-zahra-sirah-arab-badwi-di-masjid",
    "tajuk": "Arab Badwi di dalam masjid: tegur dengan lembut",
    "file": "videos/el-zahra-sirah-arab-badwi-di-masjid.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly",
@@ -2743,18 +2744,20 @@
    "dibuat": "2026-12-25",
    "jenis": "sirah",
    "sumber": [
+    "https://sunnah.com/bukhari:219",
     "https://sunnah.com/mishkat:491",
-    "https://hadeethenc.com/id/browse/hadith/8948",
-    "https://hadeethenc.com/id/browse/hadith/3036"
+    "https://hadeethenc.com/id/browse/hadith/5806",
+    "https://hadeethenc.com/id/browse/hadith/3036",
+    "https://hadeethenc.com/id/browse/hadith/8948"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Dihasilkan Idris 25 Dis (sesi Asyraf selepas mp3 di-attach). Skrip LULUS Zaid 24 Dis sebelum rakaman; audio dipotong pada jeda senyap, masa perkataan daripada transkrip ElevenLabs Scribe yang sepadan dengan skrip perkataan demi perkataan. Idris sudah lihat frame sebenar video akhir (tiada manusia atau muka, label ilustrasi dan kad Follow ada). MENUNGGU semakan akhir Zaid pada frame sebenar. Untuk Zaid: Nabi SAW dan Arab Badwi itu tidak digambarkan dan tiada gambaran perbuatan itu; sudut halaman hanya ditanda dengan label 'Satu sudut masjid'; baldi dan air ialah objek; penutup tidak menunjuk tempat tertentu dalam masjid hari ini; tiada nombor hadis pada skrin."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS Zaid 26 Dis (semakan akhir, run berjadual). Fakta dibuka semula hari ini: Bukhari 219 (Anas: 'دعوه', air dicurahkan); Mishkat 491 (riwayat al-Bukhari, sahih: orang ramai memegangnya, 'biarkan dia', sebaldi air, 'kamu diutus untuk memudahkan, bukan untuk menyusahkan'); hadeethenc 5806 (Abu Hurairah, muttafaq alaih, lafaz Bukhari: lafaz yang sama; huraian menyebut Masjid Nabawi); hadeethenc 3036 (Anas, muttafaq alaih: 'di satu sudut masjid', orang ramai menegah, sebaldi air; huraian menyebut Masjid Nabawi). 'Jangan hentikan dia' (لا تزرموه) tidak dibuka semula hari ini; ia dibuka Zaid pada 24 Dis (hadeethenc 8948, muttafaq alaih). Tiada hukum najis disebut. Frame sebenar (21 frame, setiap 2 saat): tiada manusia atau muka; Nabi SAW dan Arab Badwi itu tidak digambarkan, tiada gambaran perbuatan itu; masjid awal, satu sudut berlabel, baldi dan air sahaja; tiada nombor hadis pada skrin; label ilustrasi dan 'Follow @elzahratravel' ada; caption ada baris follow. Zaid ialah AI, bukan asatizah bertauliah."
   },
   {
    "slug": "el-zahra-ziarah-mizab-kaabah",
    "tajuk": "Mizab Kaabah: 3 fakta pancur berwarna emas",
    "file": "videos/el-zahra-ziarah-mizab-kaabah.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -2763,12 +2766,13 @@
    "jenis": "ziarah",
    "sumber": [
     "https://saudipedia.com/en/mizab-al-kaaba",
+    "https://en.wikipedia.org/wiki/Mizab_al-Rahma",
+    "https://thepilgrim.co/meezab/",
     "https://gulfnews.com/world/gulf/saudi/saudi-arabia-a-guide-to-the-kaabas-key-landmarks-for-pilgrims-preparing-for-hajj-1.500106100",
-    "https://qr.biennale.org.sa/mizab-spout/",
-    "https://thepilgrim.co/meezab/"
+    "https://qr.biennale.org.sa/mizab-spout/"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Dihasilkan Idris 25 Dis (sesi Asyraf selepas mp3 di-attach). Skrip LULUS Zaid 24 Dis sebelum rakaman; audio dipotong pada jeda senyap, masa perkataan daripada transkrip ElevenLabs Scribe yang sepadan dengan skrip perkataan demi perkataan. Idris sudah lihat frame sebenar video akhir (tiada manusia atau muka, label ilustrasi dan kad Follow ada). MENUNGGU semakan akhir Zaid pada frame sebenar. Untuk Zaid: model pancur berwarna emas ditambah di tepi bumbung pada sisi Hijr Ismail (y positif), bukan sisi pintu; label 'Mizab' dan 'Hijr Ismail'; tawaf guna sudut bertambah dengan masa (lawan arah jam)."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS Zaid 26 Dis (semakan akhir, run berjadual). Fakta dibuka semula hari ini: Saudipedia (menyalurkan air hujan dari bumbung Kaabah; jatuh ke tengah Hijr Ismail; lebih kurang 2.53 m), Wikipedia (pancur di atas dinding yang menghadap Hijr; 258 cm; berwarna emas), thepilgrim (air jatuh ke Hijr Ismail; 253 cm). Panjang kekal 'lebih kurang dua setengah meter' dengan sandaran Saudipedia; bahan (emas tulen atau bersalut) dan arah mata angin tidak disebut kerana sumber berbeza. Bukan video hukum. Frame sebenar (12 frame setiap 2 saat dan 4 frame berturut-turut): pancur berwarna emas di tepi bumbung pada sisi dinding Hijr Ismail, label 'Mizab' dan 'Hijr Ismail' di tempat yang betul; tiada manusia; kod tawaf sama dengan video haram yang sudah lulus (sudut bertambah dengan masa, lawan arah jam); label ilustrasi dan 'Follow @elzahratravel' ada; caption ada baris follow. Zaid ialah AI, bukan asatizah bertauliah."
   }
  ]
 }
