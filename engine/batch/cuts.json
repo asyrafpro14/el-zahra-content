@@ -742,5 +742,143 @@
   "start": 87.37,
   "end": 109.244,
   "pad": 0.25
+ },
+ "sirah-usaid-bin-hudair": {
+  "src": "q",
+  "start": 0.0,
+  "end": 51.61,
+  "pad": 0.25
+ },
+ "sirah-rabiah-bin-kaab": {
+  "src": "q",
+  "start": 51.61,
+  "end": 98.67,
+  "pad": 0.25
+ },
+ "sirah-ukkasyah-bin-mihsan": {
+  "src": "q",
+  "start": 98.67,
+  "end": 145.79,
+  "pad": 0.25
+ },
+ "sirah-abu-hurairah-ayat-kursi": {
+  "src": "q",
+  "start": 145.79,
+  "end": 196.87,
+  "pad": 0.25
+ },
+ "tips-kulit-terbakar-matahari": {
+  "src": "q",
+  "start": 196.87,
+  "end": 218.05,
+  "pad": 0.25
+ },
+ "tips-sembelit-umrah": {
+  "src": "q",
+  "start": 218.05,
+  "end": 238.31,
+  "pad": 0.25
+ },
+ "tips-demam-umrah": {
+  "src": "q",
+  "start": 238.31,
+  "end": 258.49,
+  "pad": 0.25
+ },
+ "tips-elak-terjatuh-umrah": {
+  "src": "q",
+  "start": 258.49,
+  "end": 283.01,
+  "pad": 0.25
+ },
+ "tips-cirit-birit-umrah": {
+  "src": "q",
+  "start": 283.01,
+  "end": 306.364,
+  "pad": 0.25
+ },
+ "tips-bas-awam-madinah": {
+  "src": "r",
+  "start": 0.0,
+  "end": 25.065,
+  "pad": 0.25
+ },
+ "tips-kemudahan-oku-masjidil-haram": {
+  "src": "r",
+  "start": 25.065,
+  "end": 51.265,
+  "pad": 0.25
+ },
+ "wangian-sebelum-niat-ihram": {
+  "src": "r",
+  "start": 51.265,
+  "end": 79.425,
+  "pad": 0.25
+ },
+ "idtiba-dan-ramal-tawaf": {
+  "src": "r",
+  "start": 79.425,
+  "end": 106.525,
+  "pad": 0.25
+ },
+ "batal-wuduk-ketika-sai": {
+  "src": "r",
+  "start": 106.525,
+  "end": 132.785,
+  "pad": 0.25
+ },
+ "miqat-ke-madinah-dahulu": {
+  "src": "r",
+  "start": 132.785,
+  "end": 158.785,
+  "pad": 0.25
+ },
+ "ziarah-telaga-zamzam": {
+  "src": "r",
+  "start": 158.785,
+  "end": 180.345,
+  "pad": 0.25
+ },
+ "ziarah-safa-marwah": {
+  "src": "r",
+  "start": 180.345,
+  "end": 205.665,
+  "pad": 0.25
+ },
+ "ziarah-bukit-pemanah-uhud": {
+  "src": "r",
+  "start": 205.665,
+  "end": 231.185,
+  "pad": 0.25
+ },
+ "ziarah-kubah-hijau": {
+  "src": "r",
+  "start": 231.185,
+  "end": 256.705,
+  "pad": 0.25
+ },
+ "ziarah-jabal-rahmah": {
+  "src": "r",
+  "start": 256.705,
+  "end": 284.604,
+  "pad": 0.25
+ },
+ "sirah-abu-bakar-dan-umar-sedekah": {
+  "src": "s",
+  "start": 0.0,
+  "end": 53.585,
+  "pad": 0.25
+ },
+ "tips-hujan-di-masjidil-haram": {
+  "src": "s",
+  "start": 53.585,
+  "end": 71.905,
+  "pad": 0.25
+ },
+ "tips-waktu-sesak-masjidil-haram": {
+  "src": "s",
+  "start": 71.905,
+  "end": 93.962,
+  "pad": 0.25
  }
 }

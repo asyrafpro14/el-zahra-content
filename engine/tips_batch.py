@@ -5,6 +5,9 @@ from ezlib import *
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "batch")); from specs import V
 SP = V[os.environ["SLUG"]]; PRESET = SP["preset"]; TANIM = PRESET == "tanim"; PRESET = "birali" if TANIM else PRESET   # tanim: masjid putih yang sama, label Masjid Aisyah
 MIZAB = SP["slug"] == "ziarah-mizab-kaabah"   # pancur kecil berwarna emas di tepi bumbung pada sisi UTARA Kaabah (y positif, sisi Hijr Ismail; BUKAN sisi pintu di timur)
+RAHMAH = SP["slug"] == "ziarah-jabal-rahmah"   # PRESET hira tanpa gua: bukit rendah di Arafah dengan sebatang tiang putih di puncak; tiada cahaya, tiada manusia
+PEMANAH = SP["slug"] == "ziarah-bukit-pemanah-uhud"   # PRESET uhud: label kedua pada bukit kecil di selatan makam syuhada (Jabal Rumat); label Jabal Uhud kekal
+KUBAH = SP["slug"] == "ziarah-kubah-hijau"   # kubah hijau lebih besar dan berlabel; makam TIDAK digambarkan atau dilabel
 MAQAM = SP["slug"] == "ziarah-maqam-ibrahim"   # bekas kecil emas di sisi TIMUR Kaabah (x positif, sisi pintu), di dalam jejari tawaf minimum 2.0; tiada tapak kaki atau susuk
 TAJUK, SC, ROWS, LESSON = SP["kad"], SP["sc"], SP["rows"], SP["lesson"]
 HOOK = [(SP["hook"][0], GOLDT), (SP["hook"][1], INK)]
@@ -18,7 +21,7 @@ def hgt_m(x, y):
     r = math.hypot(x, y); return 0.2 * math.sin(x * 0.21 + 1.3) * math.cos(y * 0.17) * (0.2 if r < 16 else 1.0) + 9 * math.exp(-(((x + 6) / 16.0) ** 2 + ((y - 40) / 7.0) ** 2)) + max(0.0, (r - 66) / 10.0) ** 1.6 * 6
 def hgt_g(x, y):
     r = math.hypot(x, y); a = math.atan2(y, x)
-    return 0.25 * math.sin(x * 0.21 + 1.3) * math.cos(y * 0.17) + 15 * math.exp(-(r / 9.5) ** 2) * (1 + 0.10 * math.sin(a * 5) + 0.06 * math.sin(a * 9 + 1)) + 4 * math.exp(-(((x - 26) / 9.0) ** 2 + ((y + 18) / 12.0) ** 2)) + max(0.0, (r - 66) / 10.0) ** 1.6 * 6
+    return 0.25 * math.sin(x * 0.21 + 1.3) * math.cos(y * 0.17) + (6.5 if RAHMAH else 15) * math.exp(-(r / (7.5 if RAHMAH else 9.5)) ** 2) * (1 + 0.10 * math.sin(a * 5) + 0.06 * math.sin(a * 9 + 1)) + 4 * math.exp(-(((x - 26) / 9.0) ** 2 + ((y + 18) / 12.0) ** 2)) + max(0.0, (r - 66) / 10.0) ** 1.6 * 6
 def hgt_s(x, y):
     r = math.hypot(x, y); a = math.atan2(y, x); n = 0.2 * math.sin(x * 0.21 + 1.3) * math.cos(y * 0.17)
     return n * (0.0 if r < 17 else 1.0) + math.exp(-((r - 36) / 7.0) ** 2) * (8 + 2.5 * math.sin(a * 5 + 1) + 1.5 * math.sin(a * 11)) + max(0.0, (r - 66) / 10.0) ** 1.6 * 6
@@ -26,7 +29,7 @@ def hgt_s(x, y):
 SY, KX, KY, G0, G1 = 7.6, -5.4, -2.0, -5.0, -2.8   # G0..G1 = kawasan lampu hijau (lebih dekat dengan Safa)
 def hgt_u(x, y):   # PRESET uhud: rabung panjang Jabal Uhud (timur-barat), dataran makam syuhada di kakinya (selatan, y negatif)
     r = math.hypot(x, y); a = math.atan2(y, x)
-    return 0.25 * math.sin(x * 0.21 + 1.3) * math.cos(y * 0.17) * (0.2 if abs(x) < 6 and -19 < y < -9 else 1.0) + 11 * math.exp(-((x / 26.0) ** 2 + ((y - 6) / 9.0) ** 2)) * (1 + 0.12 * math.sin(x * 0.45) + 0.08 * math.sin(x * 1.1 + 1)) + 3 * math.exp(-(((x + 10) / 4.0) ** 2 + ((y + 24) / 3.0) ** 2)) + max(0.0, (r - 66) / 10.0) ** 1.6 * 6
+    return 0.25 * math.sin(x * 0.21 + 1.3) * math.cos(y * 0.17) * (0.2 if abs(x) < 6 and -19 < y < -9 else 1.0) + 11 * math.exp(-((x / 26.0) ** 2 + ((y - 6) / 9.0) ** 2)) * (1 + 0.12 * math.sin(x * 0.45) + 0.08 * math.sin(x * 1.1 + 1)) + (1.2 * math.exp(-(((x + 7.0) / 4.6) ** 2 + ((y + 25) / 3.4) ** 2)) if PEMANAH else 3 * math.exp(-(((x + 10) / 4.0) ** 2 + ((y + 24) / 3.0) ** 2))) + max(0.0, (r - 66) / 10.0) ** 1.6 * 6
 UH = (0.0, -14.0)   # kawasan makam syuhada Uhud (pagar dan batu nisan rendah sahaja, tiada manusia)
 hgt = hgt_s if PRESET == "masa" else hgt_h if PRESET == "haram" else hgt_g if PRESET == "hira" else hgt_u if PRESET == "uhud" else hgt_m
 GUA = (2.2, -2.6, hgt_g(2.2, -2.6) + 0.5)
@@ -35,7 +38,9 @@ def col(x, y, z):
 def mosque(sc, wx, wy, nmin, dome):
     sc.quad((-wx - 1.6, -wy - 1.8, 0.04), (wx + 1.6, -wy - 1.8, 0.04), (wx + 1.6, wy + 1.8, 0.04), (-wx - 1.6, wy + 1.8, 0.04), (236, 226, 204), layer=1, ds=True)
     sc.box(0, 0, 0, 2 * wx, 2 * wy, 1.3, (244, 240, 230), top=(250, 248, 242))
-    for dx, dy, rr, hh in dome: sc.pyramid(dx, dy, 1.3, rr, hh, (40, 128, 86) if PRESET == "madinah" else (236, 232, 222), n=8)
+    for dx, dy, rr, hh in dome:
+        if PRESET == "madinah": sc.pyramid(dx, dy, 1.3, rr * (1.25 if KUBAH else 1.0), hh * (1.35 if KUBAH else 1.0), (40, 132, 84), n=10, layer=3)   # lapisan atas: tanpa ini kubah hijau tertutup oleh bumbung (susunan kedalaman)
+        else: sc.pyramid(dx, dy, 1.3, rr, hh, (236, 232, 222), n=8)
     P = [(-wx - 0.2, -wy - 0.2), (wx + 0.2, -wy - 0.2), (-wx - 0.2, wy + 0.2), (wx + 0.2, wy + 0.2)][:nmin]
     for mx, my_ in P: sc.box(mx, my_, 0, 0.4, 0.4, 3.4, (244, 240, 230)); sc.pyramid(mx, my_, 3.4, 0.34, 0.6, (212, 170, 70), n=6)
 def build():
@@ -66,10 +71,16 @@ def build():
             sc.box((x0 + x1) / 2, (y0 + y1) / 2, 0, max(0.16, abs(x1 - x0)), max(0.16, abs(y1 - y0)), 0.7, (232, 222, 200))
         for i in range(7):
             for j in range(4): sc.box(ux - 3 + i, uy - 1.8 + j * 1.2, 0, 0.35, 0.7, 0.12, (186, 160, 128))
+        if PEMANAH:   # bukit batu kecil (Jabal Rumat) di selatan makam syuhada; ilustrasi, bukan skala
+            sc.pyramid(-7.0, -25, 0.6, 3.6, 3.2, (150, 112, 90), n=7); sc.pyramid(-5.1, -24.2, 0.6, 2.4, 2.3, (166, 126, 100), n=5, rot=0.6); sc.pyramid(-9.1, -25.6, 0.5, 2.2, 1.8, (158, 118, 94), n=6, rot=0.3)
         for _ in range(26):
-            a = random.uniform(0, 6.283); r = random.uniform(8, 16); palm(sc, hgt, r * math.cos(a) - 4, r * math.sin(a) * 0.5 - 24)
+            a = random.uniform(0, 6.283); r = random.uniform(8, 16); px_, py_ = r * math.cos(a) - 4, r * math.sin(a) * 0.5 - 24
+            if PEMANAH and abs(px_ + 7.0) < 5.5 and abs(py_ + 25) < 3.5: continue
+            palm(sc, hgt, px_, py_)
     elif PRESET == "hira":
-        gx, gy, gz = GUA; sc.box(gx, gy, gz - 0.9, 1.1, 0.9, 0.9, (58, 42, 40), top=(96, 72, 62))
+        gx, gy, gz = GUA
+        if RAHMAH: sc.box(0, 0, hgt_g(0, 0) - 0.1, 0.55, 0.55, 2.2, (250, 248, 242), top=(255, 253, 248), emit=True)   # tiang putih penanda di puncak
+        else: sc.box(gx, gy, gz - 0.9, 1.1, 0.9, 0.9, (58, 42, 40), top=(96, 72, 62))
     else:
         if PRESET == "madinah": city(sc, hgt, 0, 0, 12, 170, hole=4.6); mosque(sc, 2.5, 1.8, 4, [(-1.2, 0.4, 0.95, 0.9)])
         elif PRESET == "quba": city(sc, hgt, 0, 0, 11, 90, hole=5.4); mosque(sc, 2.6, 1.9, 4, [(-1.2, -0.7, 0.7, 0.6), (0, -0.7, 0.7, 0.6), (1.2, -0.7, 0.7, 0.6), (-1.2, 0.7, 0.7, 0.6), (0, 0.7, 0.7, 0.6), (1.2, 0.7, 0.7, 0.6)])
@@ -98,7 +109,7 @@ def dynamic(t):
             z = 0.06 + (0.09 * abs(math.sin(t * 11 + ph * 9)) if run_ and ing else 0)
             if wc: d.box(x, y, z, 0.3, 0.3, 0.14, (52, 84, 120)); d.box(x, y, z + 0.14, 0.18, 0.18, 0.22, (248, 246, 240))
             else: d.box(x, y, z, 0.2, 0.2, 0.3, (248, 246, 240))
-    elif PRESET == "hira": glows.append((GUA[0], GUA[1], GUA[2], 3.0 + 0.5 * math.sin(t * 2.4)))
+    elif PRESET == "hira" and not RAHMAH: glows.append((GUA[0], GUA[1], GUA[2], 3.0 + 0.5 * math.sin(t * 2.4)))
     return d, glows
 RR = [[30, 13, 18, 11, 22, 26], [26, 15, 11, 19, 13, 24], [32, 12, 20, 14, 24, 16], [24, 16, 12, 21, 11, 27]][VAR]; HH = [[14, 7, 13, 6, 18, 20], [16, 6, 9, 14, 7, 19], [12, 8, 15, 6, 20, 9], [18, 9, 6, 15, 7, 21]][VAR]
 def cam(t):
@@ -114,6 +125,7 @@ def cam(t):
         zs = [0.0, 0.1, 0.4, 0.2, 0.05, 0.0]; z = lerp(zs[(k - 2) % 6], zs[(k - 1) % 6], u) if k > 1 else 0.0; sw = 2.0 * math.sin(t * 0.16 + VAR)
         return (lerp(4.5, 4.0, z) + sw, lerp(-30.0, -20.0, z), lerp(19.0, 11.5, z)), (lerp(-1.8, -0.6, z), lerp(3.0, 0.5, z), 0.0)
     if PRESET == "uhud": sw = 0.32 * math.sin(a * 0.6); return (60 * math.sin(sw), -10 - 58 * math.cos(sw), 15 + 0.5 * Hh), (0, -2, 4.5)
+    if RAHMAH: return ((R * 0.8 + 24) * math.cos(a), (R * 0.8 + 24) * math.sin(a), Hh * 0.5 + 9), (0, 0, 9.5)
     if PRESET == "hira": return ((R * 1.9 + 14) * math.cos(a), (R * 1.9 + 14) * math.sin(a), Hh * 1.2 + 12), (0, 0, 9.0)
     return (R * math.cos(a), R * math.sin(a), Hh), (0, 0, 0.8)
 PA, PB, PC = [("dawn", "day", "dusk"), ("day", "dusk", "night"), ("dusk", "day", "dawn"), ("night", "dawn", "day")][VAR]
@@ -141,8 +153,9 @@ def overlay(base, d, t, proj):
             if txt not in ("Safa", "Marwah") and not SAI_LBL: continue
             if pp and pp[1] > y0 + 20: label(base, d, proj, txt, None, anc, t, t0, t1, (30, 120, 70) if "hijau" in txt else GOLDT, ymin=y0, dy=120)
 LBL = {"haram": ("Kaabah", (0, 0, 2.4)), "madinah": ("Masjid Nabawi", (0, 0, 2.4)), "quba": ("Masjid Quba", (0, 0, 2.4)), "qiblatain": ("Masjid Qiblatain", (0, 0, 2.4)), "birali": ("Masjid Aisyah (Tan'im)" if TANIM else "Bir Ali (Zulhulaifah)", (0, 0, 2.4)), "masa": ("Laluan sa'i (Mas'a)", (0, 0, 0.6)), "hira": ("Gua Hira", (GUA[0], GUA[1], GUA[2] + 0.8)), "uhud": ("Jabal Uhud", (0, 4, 15.5))}[PRESET]
-if SP.get("label"): LBL = (SP["label"], LBL[1])   # label tempat khusus (contoh Masjid Jumu'ah guna PRESET quba)
+if SP.get("label"): LBL = (SP["label"], LBL[1])
+if RAHMAH: LBL = ("Jabal Rahmah", (0, 0, hgt_g(0, 0) + 2.3))   # label tempat khusus (contoh Masjid Jumu'ah guna PRESET quba)
 run(dict(S=S, tag="tb", out=os.environ.get("OUT", "tips.mp4"), build=build, dynamic=dynamic, cam=cam, env=env, overlay=overlay, fogd=0.006,
-    hook=[(0.1, HOOK, 330)], labels=[(LBL[0], None, LBL[1], 0.8, T2 - 0.2, GOLDT)] + ([("Hijr Ismail", None, (0, 1.9, 0.5), 0.8, T2 - 0.2, GOLDT)] if SP["slug"] == "ziarah-hijr-ismail" else []) + ([("Maqam Ibrahim", None, (1.42, 0.25, 0.7), TS[2] + 1.3, TS[3] - 0.2, GOLDT)] if MAQAM else []) + ([("Mizab", None, (0, 1.05, 1.8), TS[1] + 1.3, TS[2] + 1.2, GOLDT), ("Hijr Ismail", None, (0, 1.75, 0.4), TS[2] + 1.6, TS[3] - 0.2, GOLDT)] if MIZAB else []), caps=[],
+    hook=[(0.1, HOOK, 330)], labels=[(LBL[0], None, LBL[1], 0.8, T2 - 0.2, GOLDT)] + ([("Bukit Pemanah (Jabal Rumat)", None, (-7.0, -25, 4.3), 0.8, TS[3] + 0.1, GOLDT), ("Makam syuhada Uhud", None, (UH[0] + 3.6, UH[1], 1.0), TS[3] + 0.3, t_simpan - 0.5, GOLDT)] if PEMANAH else []) + ([("Hijr Ismail", None, (0, 1.9, 0.5), 0.8, T2 - 0.2, GOLDT)] if SP["slug"] == "ziarah-hijr-ismail" else []) + ([("Maqam Ibrahim", None, (1.42, 0.25, 0.7), TS[2] + 1.3, TS[3] - 0.2, GOLDT)] if MAQAM else []) + ([("Mizab", None, (0, 1.05, 1.8), TS[1] + 1.3, TS[2] + 1.2, GOLDT), ("Hijr Ismail", None, (0, 1.75, 0.4), TS[2] + 1.6, TS[3] - 0.2, GOLDT)] if MIZAB else []), caps=[],
     cta=(t_simpan, t_simpan + 0.8, t_simpan + 1.6), lesson=LESSON,
     events={"whoosh": list(TS[1:]), "boom": [[0.05, 0.6]], "ticks": [x + 0.2 for x in TS[1:-1]], "riser_end": T2, "shimmer": TL, "pop": [t_simpan, t_simpan + 0.8]}))
