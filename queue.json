@@ -3216,7 +3216,7 @@
    "slug": "el-zahra-sirah-abu-bakar-dan-umar-sedekah",
    "tajuk": "Abu Bakar dan Umar: berlumba dalam bersedekah",
    "file": "videos/el-zahra-sirah-abu-bakar-dan-umar-sedekah.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-sirah",
@@ -3229,16 +3229,20 @@
     "https://en.tohed.com/hadith/tirmidhi/3675",
     "https://islamqa.org/hanafi/hadithanswers/119813/sayyiduna-abu-bakr-radiyallahu-anhu-donates-all-of-his-wealth/",
     "https://saudipedia.com/en/the-tomb-of-prophet-muhammed",
-    "https://visitmadinahsa.com/sa-en/destinations/The-Prophet's-Chamber"
+    "https://visitmadinahsa.com/sa-en/destinations/The-Prophet's-Chamber",
+    "https://hadithunlocked.com/tirmidhi:3675",
+    "https://www.alim.org/hadith/tirmidi/49/3675",
+    "https://madainproject.com/tomb_of_prophet_muhammad",
+    "https://en.wikipedia.org/wiki/Green_Dome"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "Semakan frame Zaid 27 Dis: DITAHAN kerana label 'Masjid Nabawi, zaman Rasulullah' pada babak kisah (hadis tidak menyebut tempat). Idris 27 Dis: label ditukar kepada 'Madinah (ilustrasi)' dan video dirender semula; Yusuf melihat frame baru (label sudah bertukar). Menunggu semakan semula Zaid pada frame sebenar."
+   "nota_semakan": "LULUS, semakan semula Zaid 27 Dis (run berjadual). Fakta dibuka semula sendiri: Tirmizi 3675 pada 4 halaman (sunnah.com, hadithunlocked, alim, tohed), matan sama: perintah bersedekah, Umar dahulu dengan separuh harta, 'sebanyak itu juga', Abu Bakar membawa semua, 'Allah dan Rasul-Nya', kata penutup Umar; tiada tempat atau Tabuk dalam matan. Gred: at-Tirmizi hasan sahih, al-Hakim dan Ibn al-Mulaqqin sahih, al-Albani dan Zubair Ali Zai hasan, Ibn Hazm melemahkan; kekal 'HR Tirmizi' tanpa perkataan sahih. Makam Abu Bakar dan Umar di sisi Rasulullah dalam Masjid Nabawi: Madain Project dan Wikipedia. Frame sebenar dilihat setiap 2 saat (0 hingga 54 s) dan frame besar 7.5, 8.5, 9.5, 22, 43, 54 s: label babak kisah kini 'Madinah (ilustrasi)', label 'Masjid Nabawi / zaman Rasulullah' sudah tiada; 'Masjid Nabawi, hari ini' hanya pada penutup dari luar; tiada manusia atau susuk; label ilustrasi dan Follow @elzahratravel ada. Catatan kosmetik: pelepah kurma memenuhi bingkai sekitar 22 s. HAD: Zaid ialah AI; audio tidak didengar."
   },
   {
    "slug": "el-zahra-ziarah-kubah-hijau",
    "tajuk": "Kubah Hijau Masjid Nabawi: 3 fakta",
    "file": "videos/el-zahra-ziarah-kubah-hijau.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -3250,10 +3254,13 @@
     "https://www.okaz.com.sa/article/498034",
     "https://www.al-madina.com/article/394815/رئاسة-الحرمين-تقوم-بغسل-القبة-الخضراء",
     "https://www.aleqt.com/2021/10/15/article_2190601.html",
-    "https://madainproject.com/green_dome"
+    "https://madainproject.com/green_dome",
+    "https://en.wikipedia.org/wiki/Green_Dome",
+    "https://islamqa.info/en/ref/110061",
+    "https://www.detik.com/hikmah/khazanah/d-8470221/kenapa-kubah-masjid-nabawi-berwarna-hijau"
    ],
    "disemak_oleh": "Zaid",
-   "nota_semakan": "Semakan frame Zaid 27 Dis: DITAHAN kerana kubah hijau tidak kelihatan (tertutup oleh bumbung dalam preset madinah). Idris 27 Dis: kubah dilukis di lapisan atas dan dibesarkan, video dirender semula; Yusuf melihat frame baru (kubah hijau jelas pada semua babak, makam tidak digambarkan). Menunggu semakan semula Zaid pada frame sebenar."
+   "nota_semakan": "LULUS, semakan semula Zaid 27 Dis (run berjadual). Fakta dibuka semula sendiri: (1) kubah di atas makam Rasulullah: Madain Project, Wikipedia, IslamQA 110061, Detik; (2) kubah pertama daripada kayu pada 678 H (1279 M) zaman Sultan al-Mansur Qalawun: Madain Project, Wikipedia, IslamQA (memetik Ali Hafiz), jadi 'lebih 700 tahun lalu' betul; (3) mula dicat hijau: 1837 menurut Madain Project, Wikipedia dan Detik, 1253 H menurut IslamQA (bersamaan 1837 atau 1838), jadi 'sekitar tahun 1837' diterima. Catatan: Madain Project juga menyebut warna biru atau ungu selepas binaan semula Uthmaniyah; perkataan 'sekitar' kekal wajib. Frame sebenar dilihat setiap 2 saat (0 hingga 26 s): kubah hijau kini jelas di atas bumbung pada SEMUA babak, termasuk ketika fakta tiga; makam, bilik makam dan dalaman tidak digambarkan; tiada manusia, tiada cahaya atau simbol; kad dan kapsyen sepadan dengan skrip; label ilustrasi, 'Simpan video ini' dan Follow @elzahratravel ada. Video ziarah, bukan hukum. HAD: Zaid ialah AI; audio tidak didengar."
   }
  ]
 }
