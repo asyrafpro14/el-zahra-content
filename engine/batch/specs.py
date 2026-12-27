@@ -405,3 +405,7 @@ V["ziarah-jabal-rahmah"]["label"] = "Jabal Rahmah"   # WAJIB: sembunyikan gua pr
 add("tips-jemaah-buah-pinggang", "tips", "madinah", "Jemaah sakit buah pinggang: 3 nasihat umrah", "BUAH PINGGANG: 3 NASIHAT", ["Sakit buah ", "pinggang?"], "Kongsikan kepada keluarga anda",
     ["Jumpa doktor anda dahulu", "Ubat: bawa, simpan mudah dicapai", "Elak matahari terik terlalu lama"],
     [["Ada sakit buah pinggang,", "dan mahu menunaikan umrah?", "Tiga nasihat Kementerian", "Kesihatan Arab Saudi."], ["Satu: jumpa doktor anda dahulu,", "untuk pastikan anda boleh", "menunaikan umrah."], ["Dua: bawa ubat yang ditetapkan,", "dan simpan di tempat", "yang mudah dicapai."], ["Tiga: elakkan terdedah lama", "kepada matahari terik."], ["#Simpan video ini, dan kongsikan", "kepada keluarga anda."]])
+
+add("tips-jemaah-alahan", "tips", "haram", "Jemaah ada alahan: 3 nasihat umrah", "ALAHAN: 3 NASIHAT", ["Ada ", "alahan?"], "Kongsikan kepada keluarga anda",
+    ["Bawa ubat alahan anda", "Elak pencetus: terik, sesak", "Gelang atau kad alahan"],
+    [["Ada alahan,", "dan mahu menunaikan umrah?", "Tiga nasihat pihak", "berkuasa kesihatan."], ["Satu: bawa ubat alahan anda,", "ikut arahan doktor."], ["Dua: elakkan perkara yang", "mencetuskan alahan, seperti", "matahari terik dan tempat sesak."], ["Tiga: pakai gelang atau kad", "yang menyatakan alahan anda."], ["#Simpan video ini, dan kongsikan", "kepada keluarga anda."]])
