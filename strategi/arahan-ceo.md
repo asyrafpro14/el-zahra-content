@@ -43,3 +43,6 @@
 - Hasil setakat malam ini: 20 skrip ditulis; Zaid luluskan 19 (11 dengan pembetulan), 1 ditahan (memegang Kaabah ketika tawaf: khilaf); 1 lulus tetapi ditangguh ke Ramadan (pusat jagaan kanak-kanak). 20 skrip dirakam dalam 2 fail (4,040 kredit; minggu 20 hingga 26 Dis jadi lebih kurang 16,394, melebihi had 15,000 sebanyak lebih kurang 1,394 atas arahan terus ini). Render menunggu Asyraf attach mp3 (3 fail: rakaman kedua 25 Dis, dan rakaman1 serta rakaman2 26 Dis). Butiran: skrip/2026-12-26-stok.md.
 - Baki untuk cukup 25: 2 skrip lagi (ganti yang ditahan dan yang ditangguh).
 - 27 Dis (sesi yang sama): Asyraf attach 3 mp3. 23 video dirender; 21 lulus semakan frame Zaid dan masuk giliran sebagai sedia, 2 (Abu Bakar dan Umar, Kubah Hijau) dibetulkan dan menunggu semakan semula Zaid. Stok: 25 sedia. Baki untuk cukup 25 video baru: 2 skrip.
+
+## 2026-12-29 (awal pagi, balasan kepada laporan malam Yusuf)
+- Asyraf minta link muat turun mp3 rakaman 28 Dis, kemudian attach mp3 itu dalam sesi. Dibaca sebagai: render 2 video rakaman 28 Dis (Abu Umair dan burung kecilnya, jemaah sakit buah pinggang); kerja Idris dijalankan dalam sesi laporan malam Yusuf ini. Kedua-duanya masuk giliran sebagai menunggu-semakan untuk semakan frame Zaid.

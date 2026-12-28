@@ -880,5 +880,17 @@
   "start": 71.905,
   "end": 93.962,
   "pad": 0.25
+ },
+ "sirah-abu-umair-burung-kecil": {
+  "src": "t",
+  "start": 0.0,
+  "end": 52.405,
+  "pad": 0.25
+ },
+ "tips-jemaah-buah-pinggang": {
+  "src": "t",
+  "start": 52.405,
+  "end": 75.785,
+  "pad": 0.25
  }
 }

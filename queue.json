@@ -3261,6 +3261,47 @@
    ],
    "disemak_oleh": "Zaid",
    "nota_semakan": "LULUS, semakan semula Zaid 27 Dis (run berjadual). Fakta dibuka semula sendiri: (1) kubah di atas makam Rasulullah: Madain Project, Wikipedia, IslamQA 110061, Detik; (2) kubah pertama daripada kayu pada 678 H (1279 M) zaman Sultan al-Mansur Qalawun: Madain Project, Wikipedia, IslamQA (memetik Ali Hafiz), jadi 'lebih 700 tahun lalu' betul; (3) mula dicat hijau: 1837 menurut Madain Project, Wikipedia dan Detik, 1253 H menurut IslamQA (bersamaan 1837 atau 1838), jadi 'sekitar tahun 1837' diterima. Catatan: Madain Project juga menyebut warna biru atau ungu selepas binaan semula Uthmaniyah; perkataan 'sekitar' kekal wajib. Frame sebenar dilihat setiap 2 saat (0 hingga 26 s): kubah hijau kini jelas di atas bumbung pada SEMUA babak, termasuk ketika fakta tiga; makam, bilik makam dan dalaman tidak digambarkan; tiada manusia, tiada cahaya atau simbol; kad dan kapsyen sepadan dengan skrip; label ilustrasi, 'Simpan video ini' dan Follow @elzahratravel ada. Video ziarah, bukan hukum. HAD: Zaid ialah AI; audio tidak didengar."
+  },
+  {
+   "slug": "el-zahra-sirah-abu-umair-burung-kecil",
+   "tajuk": "Abu Umair dan burung kecilnya",
+   "file": "videos/el-zahra-sirah-abu-umair-burung-kecil.mp4",
+   "status": "menunggu-semakan",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "gaya": "3d-low-poly-sirah",
+   "caption": "Abu Umair, adik kecil Anas bin Malik, ada seekor burung kecil yang menjadi teman bermainnya. Apabila burung itu mati dan dia bersedih, Rasulullah SAW menyapanya: wahai Abu Umair, apa yang terjadi kepada burung kecil itu? (HR Abu Dawud; sapaan itu juga diriwayatkan oleh Bukhari dan Muslim)\n\nPengajarannya: ambil berat perasaan anak kecil.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#sirah #akhlakrasulullah #sahabatnabi #madinah #elzahratravel",
+   "dibuat": "2026-12-29",
+   "jenis": "sirah",
+   "sumber": [
+    "https://sunnah.com/abudawud:4969",
+    "https://www.alim.org/hadith/sunan-of-abu-dawood/43/4969",
+    "https://sunnah.com/bukhari:6203",
+    "https://hadithunlocked.com/muslim:2150",
+    "https://hadeethenc.com/ar/browse/hadith/66241"
+   ],
+   "disemak_oleh": "Zaid (skrip sahaja)",
+   "nota_semakan": "MENUNGGU semakan akhir Zaid pada frame sebenar. Skrip LULUS Zaid 27 Dis sebelum rakaman (skrip/2026-12-27.md). Rakaman 28 Dis; mp3 di-attach Asyraf 29 Dis; render 29 Dis dalam sesi Asyraf (engine/abuumair.py). Dibuat ikut syarat Zaid: tiada manusia atau laluan bagi sesiapa; burung kecil low-poly di atas tembok halaman, selepas 'mati' tembok kosong sahaja (burung mati TIDAK dilukis); label tempat 'Madinah, ilustrasi' sahaja, rumah tidak dinamakan; 'Masjid Nabawi hari ini' hanya pada penutup; kad 'HR Abu Dawud' dan 'Sapaan itu juga: Bukhari dan Muslim' tanpa nombor. Pembuat sudah lihat 19 frame daripada fail akhir, tetapi itu BUKAN semakan bebas. Panjang 54.6 s (melebihi sasaran 35 hingga 45 s; skrip 102 patah diterima Zaid). HAD: audio tidak didengar oleh staff AI; masa perkataan daripada penjajaran ElevenLabs, potongan pada jeda senyap."
+  },
+  {
+   "slug": "el-zahra-tips-jemaah-buah-pinggang",
+   "tajuk": "Jemaah sakit buah pinggang: 3 nasihat umrah",
+   "file": "videos/el-zahra-tips-jemaah-buah-pinggang.mp4",
+   "status": "menunggu-semakan",
+   "ig_media_id": null,
+   "ig_posted_at": null,
+   "gaya": "3d-low-poly-tips",
+   "caption": "Ada sakit buah pinggang dan mahu menunaikan umrah? Tiga nasihat Kementerian Kesihatan Arab Saudi: jumpa doktor anda dahulu untuk pastikan anda boleh menunaikan umrah, bawa ubat yang ditetapkan dan simpan di tempat yang mudah dicapai, dan elakkan terdedah lama kepada matahari terik.\n\nSimpan video ini dan kongsikan kepada keluarga anda.\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#tipsumrah #umrah #kesihatanumrah #jemaahumrah #elzahratravel",
+   "dibuat": "2026-12-29",
+   "jenis": "tips",
+   "sumber": [
+    "https://www.moh.gov.sa/en/HealthAwareness/Pilgrims-Health/Pages/Health-tips-for-some-patients-during-Hajj.aspx",
+    "https://www.moh.gov.sa/en/HealthAwareness/Pilgrims-Health/Pages/Kidney-Patients.aspx",
+    "https://www.moh.gov.sa/HealthAwareness/Pilgrims_Health/Documents/Malay.pdf",
+    "https://www.dha.gov.ae/uploads/062022/AlHajj Awareness Guide_EN202268929.pdf"
+   ],
+   "disemak_oleh": "Zaid (skrip sahaja)",
+   "nota_semakan": "MENUNGGU semakan akhir Zaid pada frame sebenar. Skrip LULUS Zaid 27 Dis sebelum rakaman (skrip/2026-12-27.md). Rakaman 28 Dis; mp3 di-attach Asyraf 29 Dis; render 29 Dis dalam sesi Asyraf (tips_batch, preset madinah). Pembuat sudah lihat 10 frame daripada fail akhir (kad 3 nasihat, label ilustrasi, Follow ada; tiada manusia), tetapi itu BUKAN semakan bebas. HAD: audio tidak didengar oleh staff AI; masa perkataan daripada penjajaran ElevenLabs, potongan pada jeda senyap."
   }
  ]
 }
