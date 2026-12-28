@@ -409,3 +409,11 @@ add("tips-jemaah-buah-pinggang", "tips", "madinah", "Jemaah sakit buah pinggang:
 add("tips-jemaah-alahan", "tips", "haram", "Jemaah ada alahan: 3 nasihat umrah", "ALAHAN: 3 NASIHAT", ["Ada ", "alahan?"], "Kongsikan kepada keluarga anda",
     ["Bawa ubat alahan anda", "Elak pencetus: terik, sesak", "Gelang atau kad alahan"],
     [["Ada alahan,", "dan mahu menunaikan umrah?", "Tiga nasihat pihak", "berkuasa kesihatan."], ["Satu: bawa ubat alahan anda,", "ikut arahan doktor."], ["Dua: elakkan perkara yang", "mencetuskan alahan, seperti", "matahari terik dan tempat sesak."], ["Tiga: pakai gelang atau kad", "yang menyatakan alahan anda."], ["#Simpan video ini, dan kongsikan", "kepada keluarga anda."]])
+
+# 29 Dis 2026 (skrip/2026-12-29.md; menunggu semakan Zaid, belum dirakam)
+add("tips-beg-ubat-kecil", "tips", "madinah", "Beg ubat kecil untuk umrah: 3 isi", "BEG UBAT KECIL: 3 ISI", ["Beg ubat ", "kecil anda"], "Simpan sebelum anda berkemas",
+    ["Ubat demam dan ubat tahan sakit", "Pembersih luka, seperti antiseptik", "Pensanitasi tangan, pelitup muka"],
+    [["Sudah sediakan beg ubat kecil", "untuk umrah?", "Tiga isi yang dinasihatkan", "Kementerian Kesihatan", "Arab Saudi."], ["Satu: ubat demam", "dan ubat tahan sakit."], ["Dua: alat pembersih luka,", "seperti antiseptik."], ["Tiga: pensanitasi tangan", "dan pelitup muka."], ["Ubat harian anda,", "bawa seperti biasa."], ["#Simpan video ini sebelum", "anda berkemas."]])
+add("ziarah-lantai-marmar-masjidil-haram", "ziarah", "haram", "Lantai dataran tawaf: kenapa tetap sejuk", "LANTAI TAWAF: 3 FAKTA", ["Lantai tawaf ", "tetap sejuk?"], "Simpan untuk umrah anda",
+    ["Marmar Thassos, dari Greece", "Memantulkan cahaya dan haba", "Tebal lebih kurang 5 sentimeter"],
+    [["Kenapa lantai dataran tawaf", "tetap sejuk, walaupun", "panas terik? Tiga fakta."], ["Satu: lantainya marmar Thassos,", "dari sebuah pulau di Greece."], ["Dua: marmar ini memantulkan", "cahaya dan haba matahari."], ["Tiga: tebal setiap kepingnya", "lebih kurang lima sentimeter."], ["Jadi, bukan kerana penyaman", "udara di bawah lantai."], ["#Simpan video ini", "untuk umrah anda."]])
