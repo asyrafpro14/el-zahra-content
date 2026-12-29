@@ -3266,7 +3266,7 @@
    "slug": "el-zahra-sirah-abu-umair-burung-kecil",
    "tajuk": "Abu Umair dan burung kecilnya",
    "file": "videos/el-zahra-sirah-abu-umair-burung-kecil.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-sirah",
@@ -3278,16 +3278,18 @@
     "https://www.alim.org/hadith/sunan-of-abu-dawood/43/4969",
     "https://sunnah.com/bukhari:6203",
     "https://hadithunlocked.com/muslim:2150",
-    "https://hadeethenc.com/ar/browse/hadith/66241"
+    "https://hadeethenc.com/ar/browse/hadith/66241",
+    "https://dorar.net/h/Bjv57Tc6",
+    "https://quranx.com/Hadith/Bukhari/DarusSalam/Hadith-6203"
    ],
-   "disemak_oleh": "Zaid (skrip sahaja)",
-   "nota_semakan": "MENUNGGU semakan akhir Zaid pada frame sebenar. Skrip LULUS Zaid 27 Dis sebelum rakaman (skrip/2026-12-27.md). Rakaman 28 Dis; mp3 di-attach Asyraf 29 Dis; render 29 Dis dalam sesi Asyraf (engine/abuumair.py). Dibuat ikut syarat Zaid: tiada manusia atau laluan bagi sesiapa; burung kecil low-poly di atas tembok halaman, selepas 'mati' tembok kosong sahaja (burung mati TIDAK dilukis); label tempat 'Madinah, ilustrasi' sahaja, rumah tidak dinamakan; 'Masjid Nabawi hari ini' hanya pada penutup; kad 'HR Abu Dawud' dan 'Sapaan itu juga: Bukhari dan Muslim' tanpa nombor. Pembuat sudah lihat 19 frame daripada fail akhir, tetapi itu BUKAN semakan bebas. Panjang 54.6 s (melebihi sasaran 35 hingga 45 s; skrip 102 patah diterima Zaid). HAD: audio tidak didengar oleh staff AI; masa perkataan daripada penjajaran ElevenLabs, potongan pada jeda senyap."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS Zaid 29 Dis (semakan akhir bebas). Fakta dibuka semula hari ini: Abu Dawud 4969 (dorar.net, sahih al-Albani: adik kecil berkunyah Abu Umair, nughar teman bermain, mati, dilihat bersedih, 'ma sha'nuhu', 'mata nugharuhu', sapaan); Bukhari 6203 (sunnah.com, quranx) dan Muslim 2150 (hadithunlocked): sapaan dan kata Anas 'ahsan al-nas khuluqan' sahaja, tanpa kematian burung, sepadan dengan susunan skrip dan kad. HAD: sunnah.com/abudawud:4969 tidak dapat dibuka hari ini (kebenaran alat tidak dijawab); matan Abu Dawud disahkan melalui dorar.net. Frame: 36 frame fail akhir (setiap 1.5 s) dilihat: tiada manusia atau susuk; burung hanya sebelum 'mati', selepas itu tembok kosong; label 'Madinah, ilustrasi' pada babak kisah, 'Masjid Nabawi hari ini' hanya pada penutup; kad 'HR Abu Dawud' dan 'Sapaan itu juga: Bukhari dan Muslim'; label ilustrasi dan Follow @elzahratravel ada. Caption: sandaran tepat, baris Follow ada, tiada em dash. Bukan video hukum. Panjang 54.6 s diterima. HAD: audio tidak didengar oleh staff AI."
   },
   {
    "slug": "el-zahra-tips-jemaah-buah-pinggang",
    "tajuk": "Jemaah sakit buah pinggang: 3 nasihat umrah",
    "file": "videos/el-zahra-tips-jemaah-buah-pinggang.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -3298,10 +3300,11 @@
     "https://www.moh.gov.sa/en/HealthAwareness/Pilgrims-Health/Pages/Health-tips-for-some-patients-during-Hajj.aspx",
     "https://www.moh.gov.sa/en/HealthAwareness/Pilgrims-Health/Pages/Kidney-Patients.aspx",
     "https://www.moh.gov.sa/HealthAwareness/Pilgrims_Health/Documents/Malay.pdf",
-    "https://www.dha.gov.ae/uploads/062022/AlHajj Awareness Guide_EN202268929.pdf"
+    "https://www.dha.gov.ae/uploads/062022/AlHajj Awareness Guide_EN202268929.pdf",
+    "https://www.moh.gov.sa/HealthAwareness/Pilgrims_Health/Documents/English.pdf"
    ],
-   "disemak_oleh": "Zaid (skrip sahaja)",
-   "nota_semakan": "MENUNGGU semakan akhir Zaid pada frame sebenar. Skrip LULUS Zaid 27 Dis sebelum rakaman (skrip/2026-12-27.md). Rakaman 28 Dis; mp3 di-attach Asyraf 29 Dis; render 29 Dis dalam sesi Asyraf (tips_batch, preset madinah). Pembuat sudah lihat 10 frame daripada fail akhir (kad 3 nasihat, label ilustrasi, Follow ada; tiada manusia), tetapi itu BUKAN semakan bebas. HAD: audio tidak didengar oleh staff AI; masa perkataan daripada penjajaran ElevenLabs, potongan pada jeda senyap."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS Zaid 29 Dis (semakan akhir bebas). Fakta dibuka semula hari ini: Kementerian Kesihatan Arab Saudi, halaman 'Health Guidelines for Some Patients During Hajj or Umrah' (rujuk doktor untuk pastikan boleh menunaikan haji atau umrah; ubat di tempat mudah dicapai; elak matahari lama), halaman 'Kidney Patients' dan PDF 'Health Guidelines for Pilgrims' (bawa ubat yang ditetapkan, simpan mudah dicapai; elak matahari terik lama); badan kedua: panduan di laman Dubai Health Authority (jumpa doktor, bawa ubat, elak matahari lama). Ayat 'Tiga nasihat Kementerian Kesihatan Arab Saudi' tepat. Jumlah air, dialisis dan protein sengaja tidak disebut: kekal. Frame: 17 frame fail akhir (setiap 1.5 s) dilihat: kad 3 nasihat sepadan dengan skrip, tiada manusia, ubat atau organ; label ilustrasi dan Follow @elzahratravel ada. Caption: baris Follow ada, tiada em dash, tiada pakej atau harga. Bukan video hukum, ayat mutawwif tidak diperlukan. HAD: audio tidak didengar oleh staff AI."
   }
  ]
 }
