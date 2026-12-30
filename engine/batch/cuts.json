@@ -910,5 +910,23 @@
   "start": 77.13,
   "end": 129.45,
   "pad": 0.25
+ },
+ "sirah-ibu-dan-tiga-biji-kurma": {
+  "src": "v",
+  "start": 0.0,
+  "end": 51.625,
+  "pad": 0.25
+ },
+ "tips-beg-ubat-kecil": {
+  "src": "v",
+  "start": 51.625,
+  "end": 74.025,
+  "pad": 0.25
+ },
+ "ziarah-lantai-marmar-dataran-tawaf": {
+  "src": "v",
+  "start": 74.025,
+  "end": 94.705,
+  "pad": 0.25
  }
 }
