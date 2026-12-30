@@ -9,3 +9,5 @@ Masa dari awal fail; sempadan ialah titik tengah antara perkataan terakhir dan p
 
 engine/words/<slug>.json: masa relatif kepada sempadan di atas, dengan pad 0.25 s (anggaran; semak semula selepas potongan sebenar).
 Teks yang dirakam: rakaman1.txt (Hanzalah dan Salman dengan pembetulan wajib Zaid 29 Dis; alahan tanpa perubahan).
+
+31 Dis (sesi Asyraf): rakaman1.mp3 di-attach Asyraf (129.41 s) dan disimpan di sini. Jeda senyap sebenar di sempadan: 53.36 hingga 53.85 s dan 76.77 hingga 77.33 s. Potongan dalam `engine/batch/cuts.json` (src "u"). Render: `engine/hanzalah.py`, `engine/salman.py` (objek bersama `engine/halaman.py`) dan `batch/render.sh`; mux: `SRC_U=../skrip/rakaman-2026-12-30/rakaman1.mp3 python3 batch/finalize.py <dir> - - sirah-hanzalah-sesaat-dan-sesaat tips-jemaah-alahan sirah-salman-dan-abu-darda`.

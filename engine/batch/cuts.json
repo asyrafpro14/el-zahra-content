@@ -892,5 +892,23 @@
   "start": 52.405,
   "end": 75.785,
   "pad": 0.25
+ },
+ "sirah-hanzalah-sesaat-dan-sesaat": {
+  "src": "u",
+  "start": 0.0,
+  "end": 53.65,
+  "pad": 0.25
+ },
+ "tips-jemaah-alahan": {
+  "src": "u",
+  "start": 53.65,
+  "end": 77.13,
+  "pad": 0.25
+ },
+ "sirah-salman-dan-abu-darda": {
+  "src": "u",
+  "start": 77.13,
+  "end": 129.45,
+  "pad": 0.25
  }
 }
