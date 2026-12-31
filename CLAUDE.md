@@ -55,8 +55,9 @@ El Zahra: maksimum 15,000 kredit seminggu. Semak `account_get_usage` sebelum set
 
 ## Menerbitkan
 - Instagram melalui Windsor.ai (connector `instagram`, akaun `17841415061910298` @elzahratravel), aksi `create_video_post` dengan `video_url` URL Pages dan `caption` dari queue. JANGAN guna akaun `17841407130745013` (itu @asyraf_maza, jenama lain).
-- AUTO-POST (arahan Asyraf 22 Nov 2026): 5 video sehari di Instagram @elzahratravel (35 seminggu). Maryam post video `sedia` yang paling lama dalam giliran pada setiap slot, tanpa menunggu OK. Jangan post video `menunggu-semakan` atau `ditahan`. Jika tiada video `sedia`, jangan post apa-apa dan catat dalam log. Asyraf boleh tahan mana-mana video dengan berkata "tahan <slug>" kepada mana-mana staff.
-- Campuran harian (5 video): 1 sirah (3D bespoke, 35 hingga 45 saat), 2 tips umrah, 1 pantang larang atau hukum asas, 1 ziarah / adab / fakta tempat. Jangan dua video jenis sama berturut-turut dalam satu hari.
+- KADAR POST (1 Jan 2027, Asyraf serahkan keputusan kepada Maryam; menggantikan 5 sehari): SATU video sehari di Instagram @elzahratravel, 5:13 petang. Sebab dan angka: `strategi/analisis-prestasi-2027-01-01.md`. Video baru ikut peraturan pembukaan dan senarai pilot dalam `strategi/kajian-kompetitor-2027-01-01.md`. Tips penyakit tidak dihasilkan buat masa ini. Setiap run Maryam catat angka 5 post terakhir sebelum post.
+- AUTO-POST (arahan Asyraf 22 Nov 2026): Maryam post video `sedia` yang paling lama dalam giliran pada setiap slot, tanpa menunggu OK. Jangan post video `menunggu-semakan` atau `ditahan`. Jika tiada video `sedia`, jangan post apa-apa dan catat dalam log. Asyraf boleh tahan mana-mana video dengan berkata "tahan <slug>" kepada mana-mana staff.
+- Campuran (sejak 1 Jan 2027): bergilir antara sirah berketegangan, tempat yang ramai tak tahu, jangan kena, dan tunjuk bukan cerita. Jangan dua video jenis sama berturut-turut.
 - Threads: melalui Typefully selepas akaun @elzahratravel ditambah (belum, setakat 22 Nov 2026).
 - TikTok: tiada API post. Hantar fail video + caption kepada Asyraf (SendUserFile) untuk dia upload sendiri.
 - Selepas post: kemas kini `queue.json` (status `posted`, `ig_media_id`, `ig_posted_at`), commit dan push.

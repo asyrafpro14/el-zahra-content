@@ -54,4 +54,9 @@
 - Teguran Asyraf: staff post tanpa mengkaji hasil; tiada video melepasi 10,000 views; mahu upgrade. Analisis: strategi/analisis-prestasi-2027-01-01.md.
 - Arahan: kaji 10 kompetitor umrah Malaysia dan Indonesia dan buat konsep tiru versi El Zahra. Siap: strategi/kajian-kompetitor-2027-01-01.md.
 - Asyraf: El Zahra syarikat baru, belum ada mutawif sepenuh masa; staff AI yang buat semua. Dibaca sebagai: konsep mesti boleh dihasilkan tanpa rakaman sebenar. 6 video pilot dengan peraturan pembukaan baru disenaraikan dalam fail kajian; Idris tulis skrip pilot, Zaid semak sebelum rakaman.
-- BELUM diputuskan Asyraf: kurangkan 5 video sehari. Sehingga dia jawab, jadual 5 sehari kekal.
+- Asyraf: "Kau decide mana yang terbaik" (tentang jumlah post). KEPUTUSAN Maryam, berkuat kuasa 1 Jan 2027:
+  - Instagram: SATU video sehari, 5:13 petang (ganti 5 sehari). Sebab: 45% video minggu lepas bawah 10 views, dan stok tinggal 5.
+  - Ditahan: tips jemaah buah pinggang dan tips jemaah alahan (tips penyakit hampir tidak diedarkan). Tips penyakit baru tidak dihasilkan.
+  - Idris: berhenti format lama. Maksimum 2 skrip sehari, hanya daripada senarai pilot dan peraturan pembukaan dalam strategi/kajian-kompetitor-2027-01-01.md. Zaid semak sebelum rakaman. Rakaman suara BARU ditangguh sehingga 11 Jan 2027 (link mp3 luput dalam sehari dan perlu di-attach oleh Asyraf); sementara itu siapkan skrip, semakan dan render tanpa suara, supaya satu rakaman sahaja diperlukan.
+  - Maryam: setiap run catat views, skip 3 saat dan purata tontonan 5 post terakhir dalam log sebelum post.
+  - Semak semula keputusan ini selepas 6 pilot ada angka. Asyraf boleh batalkan bila-bila masa.
