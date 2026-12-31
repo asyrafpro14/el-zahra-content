@@ -49,3 +49,9 @@
 
 ## 2026-12-31 (malam, balasan kepada laporan malam Yusuf)
 - Asyraf attach mp3 rakaman 31 Dis dalam sesi (tanpa mesej lain). Dibaca sebagai: render 3 video rakaman 31 Dis (ibu dan tiga biji kurma, beg ubat kecil, lantai marmar dataran tawaf); kerja Idris dijalankan dalam sesi laporan malam Yusuf ini. Ketiga-tiganya masuk giliran sebagai menunggu-semakan untuk semakan frame Zaid. Tiada arahan lain (tiada "tahan", tiada "lulus" untuk Fathu Makkah).
+
+## 2027-01-01 (awal pagi, balasan dalam sesi slot 5 Maryam)
+- Teguran Asyraf: staff post tanpa mengkaji hasil; tiada video melepasi 10,000 views; mahu upgrade. Analisis: strategi/analisis-prestasi-2027-01-01.md.
+- Arahan: kaji 10 kompetitor umrah Malaysia dan Indonesia dan buat konsep tiru versi El Zahra. Siap: strategi/kajian-kompetitor-2027-01-01.md.
+- Asyraf: El Zahra syarikat baru, belum ada mutawif sepenuh masa; staff AI yang buat semua. Dibaca sebagai: konsep mesti boleh dihasilkan tanpa rakaman sebenar. 6 video pilot dengan peraturan pembukaan baru disenaraikan dalam fail kajian; Idris tulis skrip pilot, Zaid semak sebelum rakaman.
+- BELUM diputuskan Asyraf: kurangkan 5 video sehari. Sehingga dia jawab, jadual 5 sehari kekal.

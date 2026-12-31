@@ -47,8 +47,33 @@ Tukar daripada kuliah beranimasi kepada rakaman sebenar dengan suara Shahrul dan
 
 Kekal: fakta disemak Zaid, tiada khilaf, tiada pakej atau harga (MOTAC), ayat "Rujuk mutawwif anda" untuk hukum, CTA follow.
 
-## Halangan
-Konsep ini perlukan rakaman sebenar dari Makkah dan Madinah, dan peraturan sekarang ialah "tanpa muka, tanpa manusia". Dua keputusan Asyraf diperlukan: sumber rakaman, dan sama ada jemaah boleh dirakam dari belakang atau tangan sahaja.
+## Kemas kini (1 Jan 2027, jawapan Asyraf): tiada mutawif, tiada rakaman sebenar
+El Zahra syarikat baru dan belum ada mutawif sepenuh masa. Semua kandungan dihasilkan oleh staff AI. Jadi dua siri digugurkan kerana ia hanya jujur dengan rakaman sebenar: "Hari ini di Haram" (laporan keadaan semasa) dan "Kisah jemaah" (kisah benar). Kita tidak mereka rakaman, kisah atau testimoni.
+
+Yang ditiru ialah TOPIK dan PEMBUKAAN kompetitor, dihasilkan dengan enjin 3D sendiri dan berlabel ilustrasi.
+
+### Peraturan video baru
+1. Ayat pertama ialah konflik, rahsia atau amaran, dan disebut dalam saat pertama. Tiada ayat pengenalan.
+2. Gerakan kamera bermula pada frame pertama. Nama jenama kecil sahaja, bukan di atas sebagai tajuk.
+3. Satu idea satu video. Kisah atau satu tempat, bukan senarai tiga perkara.
+4. Jawapan kepada pembukaan ditahan sehingga selepas saat ke-10.
+5. 25 hingga 35 saat. Penutup: satu pengajaran, satu soalan ringan untuk komen (bukan soalan hukum), CTA follow.
+6. Ukuran lulus: skip 3 saat bawah 40% dan purata tontonan melebihi 15 saat (paras Badar: 37%, 20.4 s). Purata sekarang: 55%, 7.2 s.
+
+### 6 video pilot (semua fakta menunggu semakan Zaid, dua sumber, sebelum rakaman)
+| # | Siri | Topik | Pembukaan cadangan |
+|---|---|---|---|
+| 1 | Tempat yang ramai tak tahu | Bangunan perpustakaan berhampiran Masjidil Haram yang dipercayai tapak kelahiran Rasulullah SAW | "Ramai jemaah lalu di depan bangunan ini. Hampir tiada yang berhenti." |
+| 2 | Tempat yang ramai tak tahu | Kenapa pintu Kaabah tinggi dari lantai | "Pintu Kaabah tidak sepatutnya setinggi ini." |
+| 3 | Jangan kena | Penipuan dan tawaran tidak rasmi yang menyasar jemaah (hanya daripada amaran rasmi Saudi, Tabung Haji atau MOTAC) | "Jika ada orang tawar benda ini di luar Masjidil Haram, jalan terus." |
+| 4 | Tunjuk, bukan cerita | Selipar, duit dan telefon ketika tawaf | "Selipar anda ketika tawaf: bukan di rak." |
+| 5 | Sirah 3D | Suraqah mengejar ketika hijrah | "Seratus ekor unta untuk sesiapa yang menangkap mereka. Seorang penunggang hampir berjaya." |
+| 6 | Sirah 3D | Umar dan Hajarul Aswad (skrip sudah ada, menunggu Zaid) | "Umar berdiri di depan Hajarul Aswad dan berkata sesuatu yang mengejutkan." |
+
+Pilot diuji sebagai Trial Reel dahulu jika boleh, dan angka dibandingkan dengan ukuran lulus di atas sebelum format itu dibuat banyak.
+
+### Had yang jujur
+Rujukan yang meletup semuanya rakaman sebenar. Tanpa rakaman sebenar, siling kita lebih rendah daripada mereka; sasaran ialah mengalahkan angka sendiri dahulu. Bila rombongan pertama El Zahra berangkat, klip telefon daripada jemaah (dengan izin) boleh membuka dua siri yang digugurkan.
 
 ## Sumber
 - https://www.sinarharian.com.my/article/661715/berita/nasional/mutawif-pimpin-jemaah-istimewa-tunai-umrah-guna-tongkat
