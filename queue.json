@@ -3310,7 +3310,7 @@
    "slug": "el-zahra-sirah-hanzalah-sesaat-dan-sesaat",
    "tajuk": "Hanzalah: \"sesaat dan sesaat\"",
    "file": "videos/el-zahra-sirah-hanzalah-sesaat-dan-sesaat.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-sirah",
@@ -3318,19 +3318,20 @@
    "dibuat": "2026-12-31",
    "jenis": "sirah",
    "sumber": [
+    "https://sunnah.com/muslim:2750a",
+    "https://quranx.com/Hadith/Muslim/Reference/Hadith-2750",
     "https://dorar.net/hadith/sharh/20437",
     "https://hadeethenc.com/ar/browse/hadith/5846.md",
-    "https://hadithunlocked.com/muslim:2750a",
-    "https://quranx.com/Hadith/Muslim/Reference/Hadith-2750"
+    "https://hadithunlocked.com/muslim:2750a"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip lulus Zaid 29 Dis (dengan pembetulan 'dan dalam zikir'). Enjin engine/hanzalah.py. Tiada manusia, malaikat tidak digambarkan. Tunggu semakan frame Zaid."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "Lulus Zaid 31 Dis. Fakta disahkan sendiri daripada dua sumber (Sahih Muslim 2750, dibuka hari ini): Hanzalah al-Usayyidi antara penulis Rasulullah; 'Hanzalah telah munafik'; jawapan Abu Bakar; diingatkan neraka dan syurga seolah-olah melihatnya; banyak lupa apabila bersama keluarga dan urusan; Abu Bakar turut merasainya; berdua menemui Rasulullah; sabda dengan syarat 'seperti ketika bersamaku dan dalam zikir', malaikat berjabat tangan, 'sesaat dan sesaat'. 'Iman ada pasang surutnya' dipaparkan sebagai pengajaran, bukan sabda. Frame sebenar (setiap 3 s): tiada manusia, tiada gambaran Nabi, sahabat atau malaikat; label ilustrasi, kad HR Muslim dan Follow ada. Had: audio tidak didengar (teks skrin ikut skrip)."
   },
   {
    "slug": "el-zahra-tips-jemaah-alahan",
    "tajuk": "Jemaah ada alahan: 3 nasihat umrah",
    "file": "videos/el-zahra-tips-jemaah-alahan.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -3338,18 +3339,20 @@
    "dibuat": "2026-12-31",
    "jenis": "tips",
    "sumber": [
+    "https://www.moh.gov.sa/en/HealthAwareness/Pilgrims-Health/Pages/Allergy-Patients.aspx",
     "https://www.moh.gov.sa/en/HealthAwareness/Pilgrims-Health/Pages/Health-tips-for-some-patients-during-Hajj.aspx",
+    "https://mohap.gov.ae/en/more/awareness-center/health-guidelines-during-hajj",
     "https://www.dha.gov.ae/uploads/062022/AlHajj%20Awareness%20Guide_EN202268929.pdf",
     "https://www.moh.gov.sa/en/healthawareness/pilgrims-health/pages/pre-hajj-health-guidelines.aspx"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip lulus Zaid 29 Dis tanpa perubahan. tips_batch preset haram. Tunggu semakan frame Zaid (arah tawaf pada video sebenar)."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "Lulus Zaid 31 Dis. Tiga nasihat disahkan sendiri (dibuka hari ini): ubat alahan ikut arahan perubatan (Kementerian Kesihatan Arab Saudi; MOHAP UAE: bawa ubat ikut nasihat doktor); elak pencetus seperti matahari terik dan kesesakan (Saudi, UAE); gelang pengenalan yang menyatakan alahan (Saudi, bahagian alahan; UAE: gelang dengan diagnosis). Catatan: sumber menyebut GELANG untuk alahan; 'kad' ialah bentuk setara (Saudi sebut kad perubatan untuk pesakit jantung), diterima sebagai nasihat kesihatan umum, bukan hukum. Arah tawaf diukur pada frame berturutan video sebenar (7 titik masa): sisi dekat bergerak ke kanan, sisi jauh ke kiri = LAWAN ARAH JAM, betul. Tiada manusia (blok sahaja); label ilustrasi dan Follow ada. Bukan video hukum, ayat mutawwif tidak diperlukan. Had: audio tidak didengar."
   },
   {
    "slug": "el-zahra-sirah-salman-dan-abu-darda",
    "tajuk": "Salman dan Abu Darda: setiap yang berhak akan haknya",
    "file": "videos/el-zahra-sirah-salman-dan-abu-darda.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-sirah",
@@ -3357,13 +3360,14 @@
    "dibuat": "2026-12-31",
    "jenis": "sirah",
    "sumber": [
+    "https://hadithunlocked.com/bukhari:1968",
+    "https://hadeethenc.com/en/browse/hadith/5801",
     "https://dorar.net/h/ZNNfN6uV",
     "https://dorar.net/hadith/sharh/15224",
-    "https://surahquran.com/Hadith-14173.html",
-    "https://hadeethenc.com/en/browse/hadith/5801"
+    "https://surahquran.com/Hadith-14173.html"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip lulus Zaid 29 Dis (hook dibetulkan). Enjin engine/salman.py. Tiada manusia. Tunggu semakan frame Zaid."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "Lulus Zaid 31 Dis. Fakta disahkan sendiri daripada dua sumber (Sahih al-Bukhari 1968, dibuka hari ini): Rasulullah mempersaudarakan Salman dengan Abu Darda; hidangan dan Abu Darda berpuasa; 'aku tidak akan makan sehingga engkau makan', lalu dia makan; malamnya disuruh tidur; di hujung malam mereka berdua solat; kemudian kata Salman tentang hak Tuhan, diri dan keluarga; sabda 'benar kata Salman'. Urutan dalam video sama dengan hadis. Tiada hukum puasa sunat disentuh. Frame sebenar (setiap 3 s): tiada manusia, rumah tidak dilabel sebagai rumah sesiapa; label ilustrasi, kad HR Bukhari dan Follow ada. Had: audio tidak didengar (teks skrin ikut skrip)."
   }
  ]
 }
