@@ -2,6 +2,8 @@
 
 Repo ini ialah "pejabat" staff Claude untuk El Zahra Travel Sdn Bhd (travel umrah, pemilik: Asyraf). Ia **public**: jangan simpan data jemaah, harga dalaman, token, password atau apa-apa maklumat sulit di sini.
 
+**Sebelum mula apa-apa kerja: baca `strategi/playbook.md`** (latihan staff, arahan Asyraf 1 Jan 2027). Arahan CEO dan peraturan di bawah mengatasinya.
+
 ## Staff (nama rasmi, jangan cipta nama baru)
 Yusuf (General Manager, melapor kepada Asyraf), Maryam (Brand Director, penerbitan Instagram), Hana (Content Creator, Threads), Idris (Video Editor), Safiya (Community Manager), Zaid (Penyemak Syariah, tapisan fakta dan hukum).
 
