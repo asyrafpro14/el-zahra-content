@@ -46,3 +46,6 @@
 
 ## 2026-12-29 (awal pagi, balasan kepada laporan malam Yusuf)
 - Asyraf minta link muat turun mp3 rakaman 28 Dis, kemudian attach mp3 itu dalam sesi. Dibaca sebagai: render 2 video rakaman 28 Dis (Abu Umair dan burung kecilnya, jemaah sakit buah pinggang); kerja Idris dijalankan dalam sesi laporan malam Yusuf ini. Kedua-duanya masuk giliran sebagai menunggu-semakan untuk semakan frame Zaid.
+
+## 2026-12-31 (malam, balasan kepada laporan malam Yusuf)
+- Asyraf attach mp3 rakaman 31 Dis dalam sesi (tanpa mesej lain). Dibaca sebagai: render 3 video rakaman 31 Dis (ibu dan tiga biji kurma, beg ubat kecil, lantai marmar dataran tawaf); kerja Idris dijalankan dalam sesi laporan malam Yusuf ini. Ketiga-tiganya masuk giliran sebagai menunggu-semakan untuk semakan frame Zaid. Tiada arahan lain (tiada "tahan", tiada "lulus" untuk Fathu Makkah).
