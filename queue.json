@@ -3373,7 +3373,7 @@
    "slug": "el-zahra-sirah-ibu-dan-tiga-biji-kurma",
    "tajuk": "Ibu dan tiga biji kurma",
    "file": "videos/el-zahra-sirah-ibu-dan-tiga-biji-kurma.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-sirah",
@@ -3385,14 +3385,14 @@
     "https://hadeethenc.com/id/browse/hadith/3133",
     "https://www.thehouseofislam.com/hadiths/muslim?n=2630"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip lulus Zaid 30 Dis sebelum rakaman (lihat skrip/2026-12-30.md). Dirender 31 Dis malam dalam sesi Asyraf (mp3 di-attach); frame fail akhir dilihat setiap 3 s oleh Idris: tiada manusia, teks selari dengan skrip, label ilustrasi dan Follow ada. BELUM: semakan frame bebas Zaid. Had: audio tidak didengar."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS Zaid 1 Jan 2027 (semakan akhir). Fakta: Sahih Muslim 2630 dibuka semula hari ini pada tiga halaman (satu hadis sahih, tiga salinan): Aisyah, wanita miskin, dua anak perempuan, tiga biji kurma, sebiji setiap anak, kurma ketiga dibelah, sabda dengan 'atau' (أو); setiap ayat skrip dan caption ada dalam matan. Frame fail akhir dilihat setiap 2 s: tiada manusia (kurma, rumah dan Madinah sahaja), pengajaran tidak ditulis sebagai sabda, kad 'HR Muslim', label ilustrasi dan Follow ada. Had: audio tidak didengar (AI); frame pertama hitam (fade masuk lebih kurang 0.3 s), untuk perhatian Idris dan Maryam."
   },
   {
    "slug": "el-zahra-tips-beg-ubat-kecil",
    "tajuk": "Beg ubat kecil untuk umrah: 3 isi",
    "file": "videos/el-zahra-tips-beg-ubat-kecil.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -3400,19 +3400,20 @@
    "dibuat": "2026-12-31",
    "jenis": "tips",
    "sumber": [
-    "https://www.moh.gov.sa/en/HealthAwareness/Pilgrims-Health/Pages/Pre-Hajj-Health-Guidelines.aspx",
+    "https://www.moh.gov.sa/en/HealthAwareness/Pilgrims-Health/Pages/pre-hajj-health-guidelines.aspx",
     "https://www.moh.gov.sa/en/Hajj1432/DataCenter/Articles/Pages/Medical-Bag-during-Hajj-Season.aspx",
-    "https://www.moh.gov.sa/en/ministry/mediacenter/news/pages/news-2013-10-09-002.aspx",
-    "https://www.emro.who.int/cpi/programmes/umrah-hajj-safety.html"
+    "https://www.moh.gov.sa/en/Ministry/MediaCenter/News/Pages/News-2013-10-09-002.aspx",
+    "https://www.emro.who.int/cpi/programmes/umrah-hajj-safety.html",
+    "https://www.emro.who.int/media/news/general-health-advice-and-guidelines-for-pilgrims.html"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip lulus Zaid 30 Dis sebelum rakaman (lihat skrip/2026-12-30.md). Dirender 31 Dis malam dalam sesi Asyraf (mp3 di-attach); frame fail akhir dilihat setiap 3 s oleh Idris: tiada manusia, teks selari dengan skrip, label ilustrasi dan Follow ada. BELUM: semakan frame bebas Zaid. Had: audio tidak didengar."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS Zaid 1 Jan 2027 (semakan akhir). Fakta dibuka semula hari ini: senarai lima barang tepat pada halaman Kementerian Kesihatan Arab Saudi (haji dan umrah, kemas kini 2023), dan video menisbahkannya kepada kementerian itu; ubat demam, tahan sakit dan antiseptik juga pada dua halaman kementerian (2011, 2013); pensanitasi tangan, pelitup dan 'ubat secukupnya' disokong WHO EMRO. Bukan video hukum. Frame dilihat setiap 2 s: tiada manusia, kad selari dengan skrip, label ilustrasi dan Follow ada. Nota untuk Maryam: ini format senarai lama bertema kesihatan (bukan tips penyakit); keputusan bila dipost terserah Maryam ikut keputusan 1 Jan. Had: audio tidak didengar; frame pertama hitam."
   },
   {
    "slug": "el-zahra-ziarah-lantai-marmar-dataran-tawaf",
    "tajuk": "Lantai dataran tawaf: 3 fakta",
    "file": "videos/el-zahra-ziarah-lantai-marmar-dataran-tawaf.mp4",
-   "status": "menunggu-semakan",
+   "status": "sedia",
    "ig_media_id": null,
    "ig_posted_at": null,
    "gaya": "3d-low-poly-tips",
@@ -3420,13 +3421,14 @@
    "dibuat": "2026-12-31",
    "jenis": "ziarah",
    "sumber": [
+    "https://www.arabnews.pk/saudi-arabia/why-the-marble-flooring-of-saudi-arabias-two-holy-mosques-remains-cool-even-in-summer-2286636",
+    "https://saudipedia.com/en/what-keeps-the-marble-of-the-two-holy-mosques-cool",
+    "https://greekcitytimes.com/2026/02/22/thassos-marble-kaaba-floor-cool-mecca-mataf/",
     "https://saudigazette.com.sa/article/631539/SAUDI-ARABIA/What-keeps-the-mataf-floors-cool-despite-the-searing-heat-of-Makkah",
-    "https://www.arabnews.com/node/2286491",
-    "https://khaleejtimes.com/article/what-keeps-makkahs-floor-cool-in-soaring-temperatures",
-    "https://saudipedia.com/en/what-keeps-the-marble-of-the-two-holy-mosques-cool"
+    "https://khaleejtimes.com/article/what-keeps-makkahs-floor-cool-in-soaring-temperatures"
    ],
-   "disemak_oleh": null,
-   "nota_semakan": "Skrip lulus Zaid 30 Dis sebelum rakaman (lihat skrip/2026-12-30.md). Dirender 31 Dis malam dalam sesi Asyraf (mp3 di-attach); frame fail akhir dilihat setiap 3 s oleh Idris: tiada manusia, teks selari dengan skrip, label ilustrasi dan Follow ada. BELUM: semakan frame bebas Zaid dan arah tawaf (lawan arah jam) pada frame berturutan. Had: audio tidak didengar."
+   "disemak_oleh": "Zaid",
+   "nota_semakan": "LULUS Zaid 1 Jan 2027 (semakan akhir). Fakta dibuka hari ini: marmar Thassos dari pulau Greece (Arab News, Saudipedia Kementerian Media Saudi, Greek City Times); memantulkan cahaya dan haba (Arab News, Greek City Times); tebal lima sentimeter (Arab News memetik pegawai Presidensi Dua Masjid Suci dan seorang profesor; Greek City Times). Saudi Gazette dan Khaleej Times TIDAK dapat dibuka hari ini (dibuka 30 Dis); tiga sumber lain memadai. Visual: tawaf LAWAN ARAH JAM disahkan (sudut bertambah dengan masa dalam tips_batch.py, unjuran kamera tidak dicerminkan; frame berturutan dilihat), tiada manusia (blok sahaja), label ilustrasi dan Follow ada. Had: audio tidak didengar; frame pertama hitam."
   }
  ]
 }
