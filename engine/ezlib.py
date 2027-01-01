@@ -51,6 +51,7 @@ def run(cfg):
     if os.environ.get("EVENTS"): json.dump(EV, open(os.environ["EVENTS"], "w")); print("events", END, [round(x, 2) for x in S.TS]); sys.exit(0)
     t_simpan, t_lesson, t_handle = cfg["cta"]; ST = cfg["build"]().arrays()
     MARK = mk_text("EL ZAHRA TRAVEL", "serif", 40, (246, 226, 170), 9); ILU = mk_text("Ilustrasi, bukan skala sebenar", "med", 24, (250, 246, 236)); HANDLE = mk_text("Follow @elzahratravel", "bold", 40, (255, 214, 120))
+    PILOT = cfg.get("pilot", False); MARKS = mk_text("EL ZAHRA TRAVEL", "serif", 26, (246, 226, 170), 6)
     LESSON = mk_text(cfg["lesson"], "bold", 42, (252, 248, 238))
     if LESSON.width > 1040: LESSON = LESSON.resize((1040, int(LESSON.height * 1040 / LESSON.width)), Image.LANCZOS)
     VIG = vignette(); WHITE = Image.new("RGB", (W, H), (255, 240, 214)); RED = Image.new("RGB", (W, H), (150, 30, 30)); CAPT = Captions(S, t_simpan - 0.1); GLOW = glow()
@@ -79,7 +80,9 @@ def run(cfg):
         if t >= t_simpan - 0.08:
             kk = (t - t_simpan + 0.08) * FPS; paste(base, pill((("Simpan video ini", INK),), 56, pad=(60, 30), bg=(255, 214, 120)), W / 2, 1300, 1, (0.4 + 0.6 * back(kk / 11.0)) * (1 + 0.035 * math.sin(kk / 3.0)))
             ps = ease((t - t_lesson + 0.08) / 0.3); paste(base, LESSON, W / 2, 1404 + (1 - ps) * 22, ps); paste(base, HANDLE, W / 2, 1474, ease((t - t_handle) / 0.3))
-        paste(base, MARK, W / 2, 150); paste(base, ILU, W - 40 - ILU.width / 2, 262, 0.75)
+        if PILOT: paste(base, MARKS, W / 2, 1720, 0.8)   # pilot 2027: nama jenama kecil di bawah, bukan tajuk di atas
+        else: paste(base, MARK, W / 2, 150)
+        paste(base, ILU, W - 40 - ILU.width / 2, 262, 0.75)
         pw = 924 * gf / float(TOTAL); d.rounded_rectangle([78, 222, 1002, 228], 3, fill=(250, 246, 236, 70)); d.rounded_rectangle([78, 222, 78 + max(6, pw), 228], 3, fill=(255, 214, 120, 255))
         for ts_ in S.TS[1:]:
             if 0 <= t - ts_ < 0.27: base = Image.blend(base, WHITE, 0.45 * (1 - (t - ts_) / 0.27) ** 2)
@@ -87,5 +90,5 @@ def run(cfg):
             if 0 <= t - te < 0.5: base = Image.blend(base, RED, 0.35 * (1 - (t - te) / 0.5) ** 2)
         for te in cfg.get("white", []):
             if 0 <= t - te < 0.6: base = Image.blend(base, WHITE, 0.5 * (1 - (t - te) / 0.6) ** 2)
-        return fades(base, gf, TOTAL)
+        return fades(base, gf + 10 if PILOT and gf < 10 else gf, TOTAL)   # pilot: tiada fade masuk hitam, gambar penuh dari frame pertama
     main(frame, TOTAL, cfg["out"], cfg["tag"])
