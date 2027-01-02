@@ -1,0 +1,619 @@
+[
+ {
+  "slug": "el-zahra-kenapa-pintu-kaabah-tinggi",
+  "jenis": "ziarah",
+  "preset": null,
+  "tajuk": "Kenapa pintu Kaabah tinggi dari lantai",
+  "teks": "Kenapa pintu Kaabah begitu tinggi dari lantai? Aisyah pernah bertanya soalan yang sama kepada Rasulullah. Pintu itu tinggi dari lantai tawaf. Tanpa tangga, tiada siapa boleh masuk. Jawapan Baginda: kaummu berbuat begitu supaya mereka boleh memasukkan sesiapa yang mereka mahu, dan menghalang sesiapa yang mereka mahu. Hadis riwayat Bukhari dan Muslim. Ketika tawaf nanti, pandang pintu itu. Pengajarannya: bertanyalah, seperti Aisyah bertanya. Anda pernah perasan tingginya? Follow El Zahra Travel.",
+  "engine": "pintukaabah.py",
+  "rakaman": 1
+ },
+ {
+  "slug": "el-zahra-sirah-umar-dan-hajarul-aswad",
+  "jenis": "sirah",
+  "preset": null,
+  "tajuk": "Umar dan Hajarul Aswad",
+  "teks": "Umar mengucup Hajarul Aswad. Kemudian dia berkata sesuatu kepada batu itu. Batu itu di penjuru Kaabah, tempat tawaf anda bermula. Kata Umar: aku tahu engkau batu, tidak memberi mudarat dan tidak memberi manfaat. Kalau bukan kerana aku melihat Rasulullah mengucupmu, aku tidak akan mengucupmu. Hadis riwayat Bukhari. Pengajarannya: kita beribadah kerana mengikut Rasulullah. Kalau anda berdiri di situ, apa yang anda akan ingat? Follow El Zahra Travel.",
+  "engine": "umarhajar.py",
+  "rakaman": 1
+ },
+ {
+  "slug": "el-zahra-sirah-julaibib",
+  "jenis": "sirah",
+  "preset": null,
+  "tajuk": "Julaibib: orang yang tidak disebut",
+  "teks": "Selepas satu peperangan, para sahabat ditanya: adakah kamu kehilangan sesiapa? Mereka menyebut beberapa nama. Ditanya lagi, akhirnya mereka menjawab: tidak. Tetapi ada seorang yang tidak disebut. Rasulullah bersabda: tetapi aku kehilangan Julaibib, carilah dia. Mereka menemuinya gugur di sisi tujuh orang musuh. Baginda berdiri di sisinya dan bersabda: dia membunuh tujuh orang, kemudian mereka membunuhnya. Dia daripadaku, dan aku daripadanya. Hadis riwayat Muslim. Pengajarannya: orang yang tidak disebut manusia mungkin sangat mulia di sisi Allah. Siapa yang anda mahu hargai hari ini? Follow El Zahra Travel.",
+  "kad": [
+   "Siapa yang hilang?",
+   "Aku kehilangan Julaibib",
+   "Dia daripadaku"
+  ],
+  "caption": "Selepas satu peperangan, para sahabat ditanya adakah mereka kehilangan sesiapa. Mereka menyebut beberapa nama, kemudian menjawab tidak. Rasulullah SAW bersabda: \"Tetapi aku kehilangan Julaibib.\" Beliau ditemui gugur di sisi tujuh orang musuh, dan baginda bersabda: \"Dia daripadaku, dan aku daripadanya.\" (HR Muslim)\n\nSiapa yang anda mahu hargai hari ini?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#sirah #sahabatnabi #julaibib #madinah #elzahratravel",
+  "sumber": [
+   "https://sunnah.com/muslim:2472",
+   "https://hadithunlocked.com/muslim:2472",
+   "https://hadeethenc.com/ar/browse/hadith/65885",
+   "https://hadithanswers.com/the-martyrdom-of-sayyiduna-julaybib-radiyallahu-anhu/"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: lafaz sabda dipadankan dengan Sahih Muslim 2472 (sahih menurut HadeethEnc); soalan ditanya tiga kali dan sahabat menyebut nama dahulu, jadi ayat jawapan dibetulkan; nama peperangan dan kisah perkahwinan tidak disebut.",
+  "lane": "A",
+  "rakaman": 1
+ },
+ {
+  "slug": "el-zahra-sirah-khubaib-bin-adi",
+  "jenis": "sirah",
+  "preset": null,
+  "tajuk": "Khubaib bin Adi: anggur seorang tawanan",
+  "teks": "Seorang tawanan dirantai besi di Makkah. Tetapi dia dilihat makan setangkai anggur, sedangkan ketika itu tiada buah di Makkah. Namanya Khubaib bin Adi. Seorang wanita daripada keluarga yang menahannya berkata: aku tidak pernah melihat tawanan sebaik Khubaib. Apabila dia dibawa keluar dari Tanah Haram untuk dibunuh, dia meminta: izinkan aku solat dua rakaat. Hadis riwayat Bukhari. Pengajarannya: solat tempat hati mencari tenang, walau pada saat paling getir. Apa yang paling menyentuh hati anda dalam kisah ini? Follow El Zahra Travel.",
+  "kad": [
+   "Tawanan dirantai besi",
+   "Setangkai anggur",
+   "Solat dua rakaat"
+  ],
+  "caption": "Khubaib bin Adi ditawan dan dirantai besi di Makkah. Wanita yang melihatnya berkata beliau makan setangkai anggur sedangkan ketika itu tiada buah di Makkah. Sebelum dibunuh, beliau meminta izin untuk solat dua rakaat. (HR Bukhari)\n\nApa yang paling menyentuh hati anda dalam kisah ini?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#sirah #sahabatnabi #makkah #solat #elzahratravel",
+  "sumber": [
+   "https://quranx.com/Hadith/Bukhari/DarusSalam/Hadith-4086",
+   "https://en.tohed.com/hadith/bukhari/4086",
+   "https://www.abuaminaelias.com/dailyhadithonline/2016/04/10/khubayb-revenge-child/",
+   "https://hadithanswers.com/the-miracle-of-sayyiduna-khubayb-radiyallahuanhu/"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: anggur, rantai besi, kata-kata wanita itu, dibawa keluar dari Tanah Haram dan permintaan dua rakaat disahkan pada Sahih Bukhari 4086 dan HadithAnswers (Bukhari 3045); 'di tangannya' dan 'hanya' digugurkan, tiada hukum solat sebelum dibunuh disentuh.",
+  "lane": "A",
+  "rakaman": 1
+ },
+ {
+  "slug": "el-zahra-sirah-abu-dujanah-pedang-uhud",
+  "jenis": "sirah",
+  "preset": null,
+  "tajuk": "Abu Dujanah: pedang dan haknya",
+  "teks": "Di Uhud, semua tangan dihulurkan untuk mengambil sebilah pedang. Kemudian satu soalan membuatkan semua orang menahan diri. Rasulullah memegang pedang itu dan bertanya: siapa mahu mengambil pedang ini daripadaku? Masing-masing berkata: saya, saya. Baginda bertanya lagi: siapa mahu mengambilnya dengan menunaikan haknya? Semua menahan diri. Lalu Abu Dujanah berkata: saya akan mengambilnya dengan haknya. Beliau mengambilnya dan berjuang dengannya. Hadis riwayat Muslim. Pengajarannya: amanah bukan untuk direbut, tetapi untuk ditunaikan. Amanah apa yang sedang anda pikul? Follow El Zahra Travel.",
+  "kad": [
+   "Siapa mahu pedang ini?",
+   "Dengan menunaikan haknya",
+   "Abu Dujanah"
+  ],
+  "caption": "Di Uhud, Rasulullah SAW memegang sebilah pedang dan bertanya siapa mahu mengambilnya. Semua menawarkan diri. Apabila baginda bertanya siapa mahu mengambilnya dengan menunaikan haknya, semua menahan diri kecuali Abu Dujanah. (HR Muslim)\n\nAmanah apa yang sedang anda pikul?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#sirah #uhud #sahabatnabi #amanah #elzahratravel",
+  "sumber": [
+   "https://sunnah.com/muslim:2470",
+   "https://islamqa.org/hanafi/hadithanswers/119884/a-virtue-of-sayyiduna-abu-dujanah-simak-ibn-kharashah-radiyallahu-anhu/"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: kedua-dua soalan, jawapan 'saya, saya', 'fa-ahjama al-qawm' dan jawapan Abu Dujanah dipadankan dengan matan Arab Sahih Muslim 2470; maksud 'haknya' tidak ditafsir dan ikat kepala merah tidak disebut.",
+  "lane": "A",
+  "rakaman": 1
+ },
+ {
+  "slug": "el-zahra-sirah-anas-bin-an-nadr",
+  "jenis": "sirah",
+  "preset": null,
+  "tajuk": "Anas bin an-Nadr: janji selepas Badar",
+  "teks": "Dia terlepas Perang Badar. Lalu dia berjanji sesuatu yang hanya dapat dibuktikan kemudian, di Uhud. Namanya Anas bin an-Nadr. Katanya kepada Rasulullah: jika Allah memberi aku peluang berperang, Allah pasti melihat apa yang aku lakukan. Di Uhud, ketika ramai berundur, dia mara dan berkata: aku mencium bau syurga berhampiran Uhud. Pada tubuhnya ditemui lebih lapan puluh luka. Hanya saudara perempuannya yang mengenalinya, melalui hujung jarinya. Hadis riwayat Bukhari. Pengajarannya: tunaikan janji anda kepada Allah. Pernahkah anda menziarahi Uhud? Follow El Zahra Travel.",
+  "kad": [
+   "Terlepas Perang Badar",
+   "Lebih lapan puluh luka",
+   "Dikenali hujung jarinya"
+  ],
+  "caption": "Anas bin an-Nadr terlepas Perang Badar, lalu berjanji akan membuktikan kesungguhannya. Di Uhud beliau mara ketika ramai berundur. Pada tubuhnya ditemui lebih lapan puluh luka, dan hanya saudara perempuannya yang mengenalinya, melalui hujung jarinya. (HR Bukhari)\n\nPernahkah anda menziarahi Uhud?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#sirah #uhud #madinah #sahabatnabi #elzahratravel",
+  "sumber": [
+   "https://sunnah.com/bukhari:2805",
+   "https://hadeethenc.com/en/browse/hadith/3855.md",
+   "https://dorar.net/en/ahadith/984"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: janji, bau syurga, lebih lapan puluh luka dan saudara perempuan mengenalinya melalui hujung jari disahkan pada Sahih Bukhari 2805, HadeethEnc (sahih, Bukhari dan Muslim) dan Dorar; ditambah 'kepada Rasulullah' dan 'berhampiran Uhud' supaya ikut matan.",
+  "lane": "A",
+  "rakaman": 1
+ },
+ {
+  "slug": "el-zahra-sirah-ummu-sulaim-pinjaman",
+  "jenis": "sirah",
+  "preset": null,
+  "tajuk": "Ummu Sulaim: soalan barang pinjaman",
+  "teks": "Anaknya meninggal dunia ketika suaminya tiada di rumah. Dia berpesan kepada keluarganya: jangan beritahu Abu Talhah, biar aku sendiri. Dialah Ummu Sulaim. Apabila suaminya pulang, dia menghidangkan makan malam dahulu. Kemudian dia bertanya: jika satu kaum meminjamkan sesuatu, lalu memintanya semula, bolehkah ia ditahan? Jawab Abu Talhah: tidak. Katanya: maka harapkanlah pahala atas anakmu. Rasulullah mendoakan keberkatan untuk mereka, dan mereka dikurniakan seorang anak, Abdullah. Hadis riwayat Muslim. Pengajarannya: apa yang kita sayang ialah pinjaman daripada Allah. Siapa yang mengajar anda erti sabar? Follow El Zahra Travel.",
+  "kad": [
+   "Biar aku sendiri",
+   "Soalan barang pinjaman",
+   "Harapkanlah pahala"
+  ],
+  "caption": "Ketika anaknya meninggal dunia, Ummu Sulaim meminta supaya dialah yang memberitahu suaminya, Abu Talhah. Beliau bertanya dahulu: jika sesuatu yang dipinjamkan diminta semula, bolehkah ia ditahan? Kemudian barulah beliau berkata: harapkanlah pahala atas anakmu. (HR Muslim)\n\nSiapa yang mengajar anda erti sabar?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#sirah #sabar #ummusulaim #madinah #elzahratravel",
+  "sumber": [
+   "https://sunnah.com/muslim/44/152",
+   "https://sunnah.com/bukhari:5470",
+   "https://hadeethenc.com/en/browse/hadith/6612.md"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: pesan kepada keluarga, makan malam, perumpamaan pinjaman, 'fahtasib ibnak', doa keberkatan dan nama Abdullah disahkan pada Sahih Muslim 2144d, Bukhari 5470 dan HadeethEnc (sahih); soalan hukum menangguhkan berita kematian tidak dijawab dalam komen.",
+  "lane": "A",
+  "rakaman": 1
+ },
+ {
+  "slug": "el-zahra-sirah-surat-hatib",
+  "jenis": "sirah",
+  "preset": null,
+  "tajuk": "Surat Hatib dalam ikatan rambut",
+  "teks": "Sepucuk surat rahsia sedang dibawa ke Makkah, tersembunyi dalam ikatan rambut seorang wanita. Isinya memberitahu sebahagian urusan Rasulullah kepada orang musyrikin Makkah. Rasulullah mengutus Ali bersama dua orang sahabat mengejarnya hingga ke Raudhah Khakh, dan surat itu ditemui. Penulisnya seorang sahabat: Hatib bin Abi Balta'ah. Katanya: aku bukan murtad, aku hanya mahu keluargaku di Makkah dilindungi. Rasulullah bersabda: dia berkata benar kepada kamu. Umar meminta izin menghukumnya. Baginda menjawab: dia telah menyertai Badar. Hadis riwayat Bukhari. Pengajarannya: jangan lupakan jasa seseorang kerana satu kesilapan. Follow El Zahra Travel.",
+  "kad": [
+   "Surat rahsia ke Makkah",
+   "Hatib bin Abi Balta'ah",
+   "Dia ahli Badar"
+  ],
+  "caption": "Hatib bin Abi Balta'ah menulis surat kepada orang musyrikin Makkah, dan surat itu ditemui di Raudhah Khakh. Rasulullah SAW bersabda bahawa Hatib berkata benar. Apabila Umar meminta izin menghukumnya, baginda menyebut bahawa beliau telah menyertai Badar. (HR Bukhari)\n\nPernahkah anda memaafkan seseorang kerana mengenang jasanya?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#sirah #sahabatnabi #badar #makkah #elzahratravel",
+  "sumber": [
+   "https://sunnah.com/bukhari:3007",
+   "https://sunnah.com/muslim:2494a"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: Raudhah Khakh, ikatan rambut, alasan Hatib dan sabda disahkan pada Sahih Bukhari 3007 dan Sahih Muslim 2494a; susunan dibetulkan (sabda 'berkata benar' sebelum permintaan Umar, Badar selepasnya), nama dua sahabat digeneralkan, dan ini bukan hukum tentang membocorkan rahsia.",
+  "lane": "A",
+  "rakaman": 1
+ },
+ {
+  "slug": "el-zahra-sirah-umair-bin-al-humam",
+  "jenis": "sirah",
+  "preset": null,
+  "tajuk": "Umair bin al-Humam: kurma yang dibuang",
+  "teks": "Di tangannya ada beberapa biji kurma. Dia baru mula makan, kemudian dia membuangnya. Kenapa? Ini berlaku di Badar. Apabila musuh menghampiri, Rasulullah bersabda: bangkitlah menuju syurga yang luasnya seluas langit dan bumi. Umair bin al-Humam bertanya: seluas langit dan bumi? Baginda menjawab: ya. Umair berharap menjadi ahlinya, dan baginda memberitahunya bahawa dia termasuk ahlinya. Lalu Umair berkata: jika aku hidup sehingga habis makan kurma ini, itu hidup yang panjang. Hadis riwayat Muslim. Pengajarannya: jangan tangguhkan kebaikan. Kebaikan apa yang sedang anda tangguhkan? Follow El Zahra Travel.",
+  "kad": [
+   "Kurma yang dibuang",
+   "Seluas langit dan bumi",
+   "Jangan tangguhkan kebaikan"
+  ],
+  "caption": "Di Badar, Rasulullah SAW bersabda: \"Bangkitlah menuju syurga yang luasnya seluas langit dan bumi.\" Umair bin al-Humam yang sedang makan kurma berkata, jika beliau hidup sehingga habis kurma itu, itu hidup yang panjang, lalu membuangnya. (HR Muslim)\n\nKebaikan apa yang sedang anda tangguhkan?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#sirah #badar #sahabatnabi #kurma #elzahratravel",
+  "sumber": [
+   "https://www.sunnah.com/muslim:1901",
+   "https://hadeethenc.com/en/browse/hadith/3915.md"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: sabda, soal jawab, 'engkau termasuk ahlinya' dan kata-kata tentang kurma dipadankan dengan matan Arab Sahih Muslim 1901 dan HadeethEnc (sahih, riwayat Muslim); 'terlalu lama' dibetulkan kepada 'panjang' dan harapan Umair ditambah supaya susunan tepat.",
+  "lane": "A",
+  "rakaman": 2
+ },
+ {
+  "slug": "el-zahra-ziarah-multazam",
+  "jenis": "ziarah",
+  "preset": "haram",
+  "tajuk": "Multazam: dinding di antara batu dan pintu",
+  "teks": "Ada satu bahagian dinding Kaabah yang ada namanya sendiri. Ramai jemaah tawaf di sebelahnya tanpa tahu nama itu. Ia bukan Hajarul Aswad, dan bukan pintu Kaabah. Ia terletak di antara kedua-duanya. Namanya Multazam. Nama itu berasal daripada perkataan Arab yang bermaksud berpaut. Jadi Multazam bukan batu dan bukan pintu, tetapi sebahagian dinding. Jika kawasan itu sesak, cukup anda kenal tempatnya dari jauh. Anda sudah tahu nama ini? Follow El Zahra Travel.",
+  "kad": [
+   "Dinding yang bernama",
+   "Antara batu, pintu",
+   "Namanya Multazam"
+  ],
+  "caption": "Di antara sudut Hajarul Aswad dan pintu Kaabah ada satu bahagian dinding yang bernama Multazam. Nama itu berasal daripada perkataan Arab yang bermaksud berpaut. Jika kawasan itu sesak, cukup kenal tempatnya dari jauh.\n\nAnda sudah tahu nama ini?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#multazam #kaabah #umrah #masjidilharam #elzahratravel",
+  "sumber": [
+   "https://saudipedia.com/en/article/1664/religion/the-grand-mosque/al-kaabas-multazam",
+   "https://saudigazette.com.sa/article/541940/SAUDI-ARABIA/Area-around-Kaaba-cleaned-before-each-prayer-call",
+   "https://www.islamweb.net/en/ramadan/article/181411/al-multazam-its-location-and-supplication-at-it-i",
+   "https://houseofsaud.com/travel/masjid-al-haram-guide/"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: lokasi Multazam (antara Hajarul Aswad dan pintu) disahkan tiga sumber dan makna nama (berpaut) dua sumber; had: tiada doa, hadis, amalan melekap atau ukuran, dan visual tanpa manusia rapat ke dinding.",
+  "lane": "B",
+  "rakaman": 2
+ },
+ {
+  "slug": "el-zahra-ziarah-syadzarwan-gelang-kiswah",
+  "jenis": "ziarah",
+  "preset": "haram",
+  "tajuk": "Syadzarwan: gelang emas di kaki Kaabah",
+  "teks": "Lihat bahagian paling bawah dinding Kaabah. Ada sesuatu di situ yang ramai jemaah tidak perasan. Ia binaan batu yang mengelilingi kaki dinding Kaabah. Namanya Syadzarwan. Di situ ada gelang-gelang berwarna emas, dan pada gelang itulah kiswah diikat supaya kekal kemas di tempatnya. Jadi kain hitam itu tidak tergantung begitu sahaja. Apabila anda tawaf nanti, cuba lihat ke bawah dari jauh. Pernah perasan gelang ini? Follow El Zahra Travel.",
+  "kad": [
+   "Lihat ke bawah",
+   "Namanya Syadzarwan",
+   "Gelang pengikat kiswah"
+  ],
+  "caption": "Di kaki dinding Kaabah ada binaan batu yang mengelilinginya, bernama Syadzarwan. Di situ ada gelang-gelang berwarna emas, tempat kiswah diikat supaya kekal kemas di tempatnya.\n\nPernah perasan gelang ini?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#kaabah #kiswah #umrah #masjidilharam #elzahratravel",
+  "sumber": [
+   "https://alriyadhdaily.com/article/edeb822e0dd84df7a65acabe59a6b7af",
+   "https://saudipedia.com/en/article/1663/religion/the-grand-mosque/al-kaabas-shadherwaan"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: binaan di kaki dinding Kaabah dan gelang emas pengikat kiswah disahkan dua sumber (SPA dan Saudipedia); had: perkataan condong, bilangan gelang, sisi gelang dan hukum tawaf digugurkan, ejaan Syadzarwan belum dipadankan dengan panduan Tabung Haji.",
+  "lane": "B",
+  "rakaman": 2
+ },
+ {
+  "slug": "el-zahra-ziarah-garisan-mula-tawaf",
+  "jenis": "ziarah",
+  "preset": "haram",
+  "tajuk": "Garisan mula tawaf yang sudah dibuang",
+  "teks": "Jangan cari garisan di lantai dataran tawaf. Garisan itu sudah dibuang, tetapi ramai jemaah masih tercari-cari. Dahulu, satu garisan dilukis selari dengan Hajarul Aswad, sebagai tanda mula dan tamat tawaf. Kenapa dibuang? Kerana ia menyebabkan kesesakan. Menurut panduan rasmi Arab Saudi, tawaf bermula dari sudut Hajarul Aswad, dan ada penanda hijau yang menunjukkannya. Jadi jangan cari di lantai. Anda pernah tercari-cari garisan itu? Follow El Zahra Travel.",
+  "kad": [
+   "Jangan cari garisan",
+   "Garisan sudah dibuang",
+   "Cari penanda hijau"
+  ],
+  "caption": "Dahulu ada garisan di lantai dataran tawaf, selari dengan Hajarul Aswad, sebagai tanda mula dan tamat tawaf. Garisan itu sudah dibuang kerana menyebabkan kesesakan. Menurut panduan rasmi Arab Saudi, tawaf bermula dari sudut Hajarul Aswad, dan ada penanda hijau yang menunjukkannya.\n\nAnda pernah tercari-cari garisan itu?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#tawaf #hajarulaswad #umrah #masjidilharam #elzahratravel",
+  "sumber": [
+   "https://saudipedia.com/en/article/1662/religion/the-grand-mosque/mataf-of-the-grand-mosque",
+   "https://saudigazette.com.sa/article/167274",
+   "https://haj.gov.sa/en/Hajj/Tawaf",
+   "https://media1.haj.gov.sa/storage/uploads/EN-105.pdf",
+   "https://houseofsaud.com/travel/masjid-al-haram-guide/"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: garisan lantai dibuang kerana kesesakan disahkan dua sumber, dan penanda hijau sudut Hajarul Aswad disahkan panduan rasmi Kementerian Haji dan Umrah; had: kedudukan tepat penanda dan ayat lihat ke atas digugurkan, dan video lain yang melukis garisan lantai perlu disemak.",
+  "lane": "B",
+  "rakaman": 2
+ },
+ {
+  "slug": "el-zahra-ziarah-menara-jam-makkah",
+  "jenis": "ziarah",
+  "preset": "haram",
+  "tajuk": "Menara jam Makkah: berapa besar muka jamnya",
+  "teks": "Semua jemaah nampak jam ini. Ramai yang tidak tahu betapa besar mukanya. Ia berada di menara di sebelah Masjidil Haram, dan boleh dilihat dari beberapa kilometer jauhnya. Cuba teka garis pusat muka jamnya. Lebih kurang empat puluh tiga meter. Ia tercatat dalam Guinness World Records sebagai muka jam terbesar. Jika anda terpisah daripada rombongan, menara ini boleh menjadi penanda arah. Berapa tekaan anda tadi? Follow El Zahra Travel.",
+  "kad": [
+   "Jam yang semua nampak",
+   "Lebih kurang 43 meter",
+   "Penanda arah anda"
+  ],
+  "caption": "Muka jam di menara sebelah Masjidil Haram bergaris pusat lebih kurang 43 meter, dan tercatat dalam Guinness World Records sebagai muka jam terbesar. Jika terpisah daripada rombongan, menara ini boleh menjadi penanda arah.\n\nBerapa tekaan anda?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#makkah #menarajam #umrah #masjidilharam #elzahratravel",
+  "sumber": [
+   "https://www.guinnessworldrecords.com/world-records/105132-largest-clock-face",
+   "https://gulfnews.com/world/gulf/saudi/mecca-clock-the-worlds-largest-clock-tower-illuminating-the-skies-of-islams-holiest-city-in-saudi-arabia-1.1727534130209",
+   "https://www.arabnews.com/node/347572"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: garis pusat lebih kurang 43 meter dan rekod muka jam terbesar disahkan dua sumber (Guinness World Records dan Gulf News); had: jarak kelihatan disebut umum sahaja, tiada nama hotel, tinggi menara atau jenama dalam suara dan visual.",
+  "lane": "B",
+  "rakaman": 2
+ },
+ {
+  "slug": "el-zahra-ziarah-tiang-taubat-abu-lubabah",
+  "jenis": "ziarah",
+  "preset": "madinah",
+  "tajuk": "Tiang Taubat di Masjid Nabawi",
+  "teks": "Di Masjid Nabawi ada satu tiang yang mempunyai nama sendiri. Ramai jemaah tidak tahu kisah di sebaliknya. Namanya Ustuwanah at-Taubah, iaitu Tiang Taubat. Ia juga dikenali sebagai Tiang Abu Lubabah. Menurut riwayat, di tempat inilah seorang sahabat, Abu Lubabah, mengikat dirinya selepas melakukan satu kesilapan, dan menunggu sehingga taubatnya diterima. Pengajarannya: mengaku silap itu bukan kelemahan. Pernah dengar kisah tiang ini? Follow El Zahra Travel.",
+  "kad": [
+   "Tiang yang bernama",
+   "Ustuwanah at-Taubah",
+   "Mengaku silap"
+  ],
+  "caption": "Di Masjid Nabawi ada tiang bernama Ustuwanah at-Taubah, juga dikenali sebagai Tiang Abu Lubabah. Menurut riwayat, di tempat inilah seorang sahabat mengikat dirinya dan menunggu sehingga taubatnya diterima. Pengajarannya: mengaku silap itu bukan kelemahan.\n\nPernah dengar kisah tiang ini?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#masjidnabawi #madinah #sirah #umrah #elzahratravel",
+  "sumber": [
+   "https://saudipedia.com/en/article/1584/religion/the-prophet-mosque/pillars-of-the-prophets-mosque",
+   "https://alriyadhdaily.com/article/4dff861cdde540388bdd9440a111fb9a",
+   "https://www.islamiclandmarks.com/?p=889",
+   "https://en.wikipedia.org/wiki/Abu_Lubaba_ibn_Abd_al-Mundhir"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: nama tiang dan kisah Abu Lubabah mengikat diri sehingga taubat diterima disahkan sekurang-kurangnya dua sumber; had: letak dalam Raudhah dan nama tertulis pada tiang (satu sumber sahaja) digugurkan, sebab kesilapan tidak disebut, tiada ajakan solat atau mengambil berkat, tiada manusia digambarkan.",
+  "lane": "B",
+  "rakaman": 2
+ },
+ {
+  "slug": "el-zahra-ziarah-mihrab-masjid-nabawi",
+  "jenis": "ziarah",
+  "preset": "madinah",
+  "tajuk": "Mihrab Masjid Nabawi: ceruknya datang kemudian",
+  "teks": "Ada satu perkara tentang mihrab Masjid Nabawi yang ramai jemaah tidak tahu. Pada zaman Rasulullah dan Khulafa ar-Rasyidin, Masjid Nabawi tidak mempunyai mihrab berbentuk ceruk. Menurut catatan sejarah, ceruk yang pertama hanya ditambah kemudian, pada zaman Umaiyah. Ini catatan sejarah binaan sahaja, bukan soal hukum. Jadi binaan masjid boleh berubah mengikut zaman, tetapi sejarahnya terus dikenang. Anda sudah tahu tentang ini? Follow El Zahra Travel.",
+  "kad": [
+   "Mihrab Masjid Nabawi",
+   "Dahulu tiada ceruk",
+   "Ditambah zaman Umaiyah"
+  ],
+  "caption": "Pada zaman Rasulullah SAW dan Khulafa ar-Rasyidin, Masjid Nabawi tidak mempunyai mihrab berbentuk ceruk. Menurut catatan sejarah, ceruk yang pertama ditambah kemudian, pada zaman Umaiyah. Ini catatan sejarah binaan sahaja, bukan soal hukum.\n\nAnda sudah tahu tentang ini?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#masjidnabawi #madinah #sejarah #umrah #elzahratravel",
+  "sumber": [
+   "https://saudipedia.com/en/mihrab-of-the-prophet’s-mosque",
+   "https://www.arabnews.com/saudi-arabia/history-of-mihrab-of-prophets-mosque-986011",
+   "https://madainproject.com/mehrab_of_the_prophet"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: tiada mihrab berceruk pada zaman Rasulullah dan khalifah serta ceruk pertama pada zaman Umaiyah disahkan tiga sumber (Saudipedia, Arab News, Madain Project); had: nama Umar bin Abdul Aziz, tahun dan letak dalam Raudhah digugurkan, dan skrip ini sejarah binaan sahaja tanpa sebarang hukum.",
+  "lane": "B",
+  "rakaman": 2
+ },
+ {
+  "slug": "el-zahra-perpustakaan-tapak-kelahiran-rasulullah",
+  "jenis": "ziarah",
+  "preset": "haram",
+  "tajuk": "Perpustakaan di tapak yang dipercayai tempat kelahiran Rasulullah SAW",
+  "teks": "Berhampiran Masjidil Haram, ada sebuah bangunan yang biasanya tertutup. Ramai jemaah lalu di depannya tanpa tahu kisahnya. Ia sebuah perpustakaan, di kawasan Syi'b Bani Hasyim. Tapak ini dipercayai tapak rumah tempat Rasulullah dilahirkan. Rumah asalnya sudah tiada. Perpustakaan ini dibina pada awal tahun seribu sembilan ratus lima puluhan. Kami sebut dipercayai, kerana itulah yang tertulis dalam sumber. Pengajarannya: kenali sejarah Makkah sebelum anda tiba. Anda pernah lalu di sini? Follow El Zahra Travel.",
+  "kad": [
+   "Bangunan biasanya tertutup",
+   "Sebuah perpustakaan",
+   "Tapak yang dipercayai"
+  ],
+  "caption": "Berhampiran Masjidil Haram ada sebuah perpustakaan di kawasan Syi'b Bani Hasyim. Tapaknya dipercayai tapak rumah tempat Rasulullah SAW dilahirkan. Rumah asalnya sudah tiada, dan kami sebut \"dipercayai\" kerana begitulah yang tertulis dalam sumber.\n\nAnda pernah lalu di sini?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#makkah #umrah #sirah #masjidilharam #elzahratravel",
+  "sumber": [
+   "https://saudigazette.com.sa/article/82275",
+   "https://en.wikipedia.org/wiki/Makkah_Al_Mukarramah_Library",
+   "https://www.detik.com/hikmah/foto/d-8550773/potret-terkini-rumah-kelahiran-rasulullah",
+   "https://www.islamiclandmarks.com/makkah-other/birthplace-of-the-prophet-saw",
+   "https://pwmu.co/36861/09/16/mengapa-perpustakaan-mekah-disakralkan-oleh-sebagian-jamaah-haji"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: perpustakaan di tapak yang dipercayai tempat kelahiran, kawasan Syi'b Bani Hasyim, rumah asal sudah tiada dan binaan awal 1950-an disahkan dua sumber atau lebih; had: kata dipercayai wajib kekal pada suara, kad dan caption, tiada tahun tepat atau nama pembina, tiada ajakan berdoa, solat atau mengambil berkat, rumah asal tidak dilukis.",
+  "lane": "B",
+  "rakaman": 2
+ },
+ {
+  "slug": "el-zahra-jangan-kena-visa-umrah-tamat",
+  "jenis": "tips",
+  "preset": "madinah",
+  "tajuk": "Visa umrah tamat",
+  "teks": "Visa umrah anda ada tarikh tamat, dan melepasinya bukan kesalahan kecil di Arab Saudi. Jangan sangka lewat beberapa hari tidak mengapa. Kementerian Dalam Negeri Arab Saudi mengingatkan: sesiapa yang tidak keluar selepas visa masuk tamat boleh didenda sehingga lima puluh ribu riyal, dipenjara sehingga enam bulan, dan dihantar pulang. Jadi semak tarikh tamat visa anda, dan pastikan penerbangan pulang lebih awal daripadanya. Anda tahu bila visa anda tamat? Follow El Zahra Travel.",
+  "kad": [
+   "Visa ada tarikh tamat",
+   "Denda, penjara, dihantar pulang",
+   "Semak tarikh visa"
+  ],
+  "caption": "Visa umrah ada tarikh tamat. Kementerian Dalam Negeri Arab Saudi mengingatkan bahawa sesiapa yang tidak keluar selepas visa masuk tamat boleh didenda, dipenjara dan dihantar pulang. Semak tarikh tamat visa anda dan pastikan penerbangan pulang lebih awal daripadanya.\n\nAnda tahu bila visa anda tamat?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#umrah #visaumrah #tipsumrah #arabsaudi #elzahratravel",
+  "sumber": [
+   "https://saudigazette.com.sa/article/667275/saudi-arabia/visa-overstayers-in-saudi-arabia-face-maximum-fine-of-sr50000-six-month-jail-and-deportation",
+   "https://gulfnews.com/world/gulf/saudi/saudi-arabia-visa-overstayers-face-sr50000-fine-six-month-jail-and-deportation-1.500799969",
+   "https://gulfnews.com/world/gulf/saudi/saudi-arabia-to-jail-umrah-pilgrims-who-overstay-visa-deadline-of-april-29-1.500090684"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: denda sehingga SR50,000, penjara sehingga enam bulan dan dihantar pulang disahkan dalam dua laporan (Saudi Gazette 28 Dis 2026, Gulf News 30 Dis 2026) bagi satu kenyataan Kementerian Dalam Negeri; kenyataan itu tentang visa masuk secara umum, bukan visa umrah khusus, dan angka ialah had maksimum.",
+  "lane": "C",
+  "rakaman": 3
+ },
+ {
+  "slug": "el-zahra-jangan-kena-peminta-sedekah",
+  "jenis": "tips",
+  "preset": "haram",
+  "tajuk": "Peminta sedekah di Arab Saudi",
+  "teks": "Ada satu perbuatan yang nampak baik, tetapi di Arab Saudi ia ada peraturannya. Memberi wang kepada peminta sedekah di tepi jalan. Di Arab Saudi, mengemis dilarang dalam apa jua bentuk, dan Kementerian Dalam Negeri pernah melarangnya di Masjidil Haram serta datarannya. Pihak berkuasa meminta orang ramai menyalurkan sumbangan melalui platform rasmi dan badan berlesen. Jadi salurkan sedekah anda melalui saluran yang sah. Siapa yang patut tahu tentang ini? Follow El Zahra Travel.",
+  "kad": [
+   "Nampak baik, tetapi",
+   "Mengemis dilarang",
+   "Guna saluran yang sah"
+  ],
+  "caption": "Di Arab Saudi, mengemis dilarang dalam apa jua bentuk, dan Kementerian Dalam Negeri pernah melarangnya di Masjidil Haram serta datarannya. Pihak berkuasa meminta orang ramai menyalurkan sumbangan melalui platform rasmi dan badan berlesen. Niat sedekah anda tetap baik: salurkan melalui saluran yang sah.\n\nSiapa yang patut tahu tentang ini?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#umrah #masjidilharam #tipsumrah #arabsaudi #elzahratravel",
+  "sumber": [
+   "https://www.arabnews.com/node/2646856",
+   "https://saudigazette.com.sa/article/649989",
+   "https://gulfnews.com/world/gulf/saudi/saudi-arabia-announces-new-rules-to-manage-ramadan-crowds-at-meccas-grand-mosque-1.500056588",
+   "https://saudigazette.com.sa/article/618759/SAUDI-ARABIA/Saudi-Arabia-security-agencies-to-arrest-anyone-practicing-beggary-Official",
+   "https://english.alarabiya.net/amp/News/gulf/2022/04/05/Saudi-authorities-warn-against-donating-to-strangers-due-to-terrorism-financing"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: larangan mengemis (Keselamatan Awam, Jun 2026), larangan di Masjidil Haram dan datarannya (Kementerian Dalam Negeri, Mac 2025, garis panduan Ramadan) dan gesaan platform rasmi (2022 dan 2026) disahkan; ayat 'minta anda jangan lakukannya' dibuang kerana tiada larangan terus kepada pemberi, tiada hukuman pemberi, tiada hukum sedekah.",
+  "lane": "C",
+  "rakaman": 3
+ },
+ {
+  "slug": "el-zahra-jangan-kena-tidur-di-laluan-masjidil-haram",
+  "jenis": "pantang-larang",
+  "preset": "haram",
+  "tajuk": "Jangan baring di laluan",
+  "teks": "Ada empat tempat di Masjidil Haram yang anda diminta jangan baring atau tidur, walaupun anda sangat penat. Kementerian Haji dan Umrah Arab Saudi pernah mengingatkan jemaah tentangnya: laluan pejalan kaki, tempat solat, laluan kenderaan kecemasan, dan laluan kerusi roda. Jadi jika letih, pulang berehat di hotel dahulu, kemudian datang semula. Rujuk mutawwif anda untuk situasi khusus. Di mana anda biasa berehat selepas tawaf? Follow El Zahra Travel.",
+  "kad": [
+   "Empat tempat, jangan baring",
+   "Laluan dan tempat solat",
+   "Letih? Berehat di hotel"
+  ],
+  "caption": "Kementerian Haji dan Umrah Arab Saudi pernah mengingatkan jemaah supaya tidak baring atau tidur di laluan pejalan kaki, tempat solat, laluan kenderaan kecemasan dan laluan kerusi roda di Masjidil Haram. Jika letih, berehat di hotel dahulu, kemudian datang semula.\n\nRujuk mutawwif anda untuk situasi khusus.\n\nDi mana anda biasa berehat selepas tawaf?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#umrah #masjidilharam #adabumrah #tipsumrah #elzahratravel",
+  "sumber": [
+   "https://saudigazette.com.sa/article/634736/SAUDI-ARABIA/Hajj-and-Umrah-Ministry-asks-pilgrims-to-avoid-sleeping-in-Grand-Mosque",
+   "https://gulfnews.com/world/gulf/saudi/saudi-arabia-worshippers-advised-against-sleeping-at-islams-holiest-site-1.97384178",
+   "https://gulfnews.com/world/gulf/saudi/saudi-arabia-advises-pilgrims-against-sleeping-in-corridors-to-ensure-safety-during-hajj-1.500131307",
+   "https://tribune.com.pk/story/2546529/saudi-arabia-urges-pilgrims-not-to-sleep-in-corridors-during-hajj"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: empat tempat disahkan dalam dua laporan kenyataan Kementerian Haji dan Umrah Ogos 2023, dan gesaan serupa (laluan; berehat di hotel) diulang Mei 2025 untuk tapak suci; kerana kenyataan asal 2023, ayat ditukar kepada 'pernah mengingatkan' dan ayat 'melanggar peraturan' dibuang; tiada hukum tidur di masjid disentuh.",
+  "lane": "C",
+  "rakaman": 3
+ },
+ {
+  "slug": "el-zahra-jangan-kena-kereta-sorong-bayi-mataf",
+  "jenis": "pantang-larang",
+  "preset": "haram",
+  "tajuk": "Kereta sorong bayi di Masjidil Haram",
+  "teks": "Ada satu barang yang tidak boleh dibawa ke semua kawasan Masjidil Haram, dan ibu bapa yang membawa anak kecil perlu tahu sebelum tiba. Kereta sorong bayi. Pihak berkuasa Dua Masjid Suci pernah mengumumkan kereta sorong tidak dibenarkan di dataran tawaf tingkat bawah. Ia hanya dibenarkan di kawasan dan laluan yang ditetapkan. Jadi tanya petugas masjid laluannya. Rujuk mutawwif anda untuk situasi khusus. Anda pernah bawa anak kecil menunaikan umrah? Follow El Zahra Travel.",
+  "kad": [
+   "Kereta sorong bayi",
+   "Bukan di dataran tawaf",
+   "Kawasan yang ditetapkan sahaja"
+  ],
+  "caption": "Bawa anak kecil menunaikan umrah? Pihak berkuasa Dua Masjid Suci pernah mengumumkan kereta sorong bayi tidak dibenarkan di dataran tawaf tingkat bawah. Ia hanya dibenarkan di kawasan dan laluan yang ditetapkan. Tanya petugas masjid laluan mana yang dibenarkan.\n\nRujuk mutawwif anda untuk situasi khusus.\n\nAnda pernah bawa anak kecil menunaikan umrah?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#umrah #umrahbersamaanak #masjidilharam #tipsumrah #elzahratravel",
+  "sumber": [
+   "https://saudigazette.com.sa/article/640021/SAUDI-ARABIA/Childrens-strollers-not-allowed-in-mataf",
+   "https://gulfnews.com/world/gulf/saudi/saudi-arabia-childrens-prams-banned-at-grand-mosques-encircling-site-1.100741995",
+   "https://bernama.com/en/world/news.php?id=2636494"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: larangan di dataran tawaf tingkat bawah disahkan dalam dua laporan Jan 2024 (Pihak Berkuasa Am Dua Masjid Suci melalui Okaz), dan Bernama-SPA 19 Nov 2026 mengesahkan kereta sorong dibenarkan di kawasan dan laluan yang ditetapkan sahaja; nama tingkat dan pintu tidak disebut kerana satu sumber, 'tingkat atas' dan 'dukung anak' dibuang, visual jangan tunjuk kereta sorong di tingkat tertentu.",
+  "lane": "C",
+  "rakaman": 3
+ },
+ {
+  "slug": "el-zahra-jangan-kena-pen-laser-dalam-beg",
+  "jenis": "tips",
+  "preset": "madinah",
+  "tajuk": "Pen laser dalam beg",
+  "teks": "Ada satu barang kecil yang mungkin ada di dalam beg anda sekarang, dan jemaah umrah diminta jangan membawanya ke Arab Saudi. Ia nampak seperti alat tulis biasa. Pen laser. Kementerian Haji dan Umrah Arab Saudi pernah menyenaraikannya bersama bunga api, kamera tersembunyi dan alat renjatan elektrik sebagai barang yang tidak boleh dibawa oleh jemaah. Jadi semak beg anda sebelum berlepas. Siapa dalam rombongan anda yang perlu tahu? Follow El Zahra Travel.",
+  "kad": [
+   "Nampak seperti pen",
+   "Pen laser: jangan bawa",
+   "Semak beg anda"
+  ],
+  "caption": "Kementerian Haji dan Umrah Arab Saudi pernah menyenaraikan beberapa barang yang tidak boleh dibawa masuk oleh jemaah umrah, antaranya pen laser, bunga api, kamera tersembunyi dan alat renjatan elektrik. Semak beg anda sebelum berlepas.\n\nSiapa dalam rombongan anda yang perlu tahu?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#umrah #tipsumrah #persiapanumrah #arabsaudi #elzahratravel",
+  "sumber": [
+   "https://gulfnews.com/world/gulf/saudi/umrah-pilgrims-beware-these-items-can-land-you-in-trouble-saudi-arabia-warns-overseas-muslims-1.103728561",
+   "https://gulfnews.com/world/gulf/saudi/saudi-arabia-list-of-items-pilgrims-need-to-avoid-when-travelling-for-umrah-1.500052811",
+   "https://gulfnews.com/world/gulf/saudi/saudi-arabia-umrah-pilgrims-put-on-notice-over-banned-items-1.101885098",
+   "https://viva.co.id/english/1701441-saudi-arabia-announces-banned-items-list-for-umrah-pilgrims"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: pen laser, bunga api, kamera tersembunyi dan alat renjatan disahkan dalam kenyataan Kementerian Haji dan Umrah Ogos 2024 dan Mac 2025, dan 'laser' dalam kenyataan Mac 2024 (Gulf News, Viva); ayat petikan 'mendedahkan anda kepada masalah' dibuang kerana satu laporan, senarai ZATCA sendiri tidak dibuka, tiada hukuman disebut.",
+  "lane": "C",
+  "rakaman": 3
+ },
+ {
+  "slug": "el-zahra-jangan-kena-semak-lesen-agensi-umrah",
+  "jenis": "tips",
+  "preset": "haram",
+  "tajuk": "Semak lesen sebelum bayar",
+  "teks": "Ratusan aduan penipuan pakej umrah pernah dilaporkan di Dewan Rakyat. Sebelum anda membayar kepada mana-mana agensi, ada satu semakan yang perlu dibuat dahulu. Semak lesennya. Kementerian Pelancongan, Seni dan Budaya meminta orang ramai sentiasa menyemak status lesen agensi pelancongan sebelum membuat sebarang bayaran, dan segera melaporkan salah laku. Jadi semak status lesen itu dengan kementerian sendiri. Siapa yang sedang memilih agensi umrah sekarang? Follow El Zahra Travel.",
+  "kad": [
+   "Sebelum bayar",
+   "Semak status lesen",
+   "Semak dengan kementerian"
+  ],
+  "caption": "Kementerian Pelancongan, Seni dan Budaya meminta orang ramai sentiasa menyemak status lesen agensi pelancongan sebelum membuat sebarang bayaran, dan segera melaporkan salah laku. Semak dengan kementerian sendiri, untuk mana-mana agensi.\n\nSiapa yang sedang memilih agensi umrah sekarang?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#umrah #tipsumrah #persiapanumrah #motac #elzahratravel",
+  "sumber": [
+   "https://www.sinarharian.com.my/article/763176/berita/nasional/umrah-laksana-segera-syarat-jaminan-bank-ke-atas-agensi-pelancongan---king-sing",
+   "https://bernama.com/en/news.php?id=2510089",
+   "https://www.utusan.com.my/nasional/2025/04/agensi-berdaftar-tipu-jemaah-dibatal-lesen-serta-merta/",
+   "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/349-aduan-kes-penipuan-pakej-umrah-diterima/",
+   "https://www.malaymail.com/amp/news/malaysia/2024/07/10/tourism-ministry-says-349-haj-fraud-reports-made-since-last-year/143241",
+   "https://www.sinarharian.com.my/article/674251/berita/nasional/akta-industri-pelancongan-1992-diperkasa-tingkat-penguatkuasaan",
+   "https://www.motac.gov.my/en/enforcement-of-umrah-operating-companies/"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: gesaan MOTAC semak lesen sebelum bayar (7 Jan 2026, Bernama dan Sinar Harian), gesaan serupa Menteri Agama (Utusan, 20 Apr 2025) dan 349 aduan di Dewan Rakyat (tiga laporan, 10 Jul 2024) disahkan; ayat 'Itu termasuk kami.' DIBUANG (had MOTAC), tiada dakwaan tentang lesen El Zahra, dan Asyraf perlu pastikan lesen El Zahra sendiri boleh disemak sebelum video ini dipost.",
+  "lane": "C",
+  "rakaman": 3
+ },
+ {
+  "slug": "el-zahra-jangan-kena-badal-haji-murah",
+  "jenis": "pantang-larang",
+  "preset": "madinah",
+  "tajuk": "Badal haji terlalu murah",
+  "teks": "Tawaran badal haji yang terlalu murah. Sebelum anda bayar untuk arwah ibu atau ayah, dengar ini dahulu. Tawaran begini muncul di masjid, surau dan media sosial. Tabung Haji mengingatkan: ada harga lebih rendah daripada kos yang ditetapkan Arab Saudi. Arab Saudi pernah menahan pengiklan kempen haji palsu, termasuk haji bagi pihak orang lain. Jadi semak kesahihan tawaran dahulu. Rujuk mutawwif anda untuk situasi khusus. Siapa yang patut tahu tentang ini? Follow El Zahra Travel.",
+  "kad": [
+   "Badal haji terlalu murah",
+   "Tabung Haji mengingatkan",
+   "Semak kesahihan dahulu"
+  ],
+  "caption": "Tabung Haji mengingatkan orang ramai supaya berhati-hati dengan tawaran badal haji yang terlalu murah, termasuk yang diiklankan di masjid, surau dan media sosial. Semak kesahihan tawaran sebelum membayar.\n\nRujuk mutawwif anda untuk situasi khusus.\n\nSiapa yang patut tahu tentang ini?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#badalhaji #haji #umrah #tabunghaji #elzahratravel",
+  "sumber": [
+   "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/badal-haji-semak-kesahihan-tawaran-elak-diperdaya/",
+   "https://thesun.my/malaysia-news/beware-of-fake-badal-haj-offers-warns-tabung-haji-AF14665702",
+   "https://www.tabunghaji.gov.my/en/press-release/sat-05202023-1200/waspada-dengan-tawaran-badal-haji",
+   "https://saudigazette.com.sa/article/651251",
+   "https://english.aawsat.com/gulf/5136421-saudi-ministry-interior-arrests-hajj-fraudsters-advertising-fake-campaigns",
+   "https://www.thenationalnews.com/news/mena/2025/04/26/saudi-arabia-arrests-fraudsters-behind-fake-hajj-campaigns-on-social-media"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: amaran Tabung Haji tentang badal haji terlalu murah (kenyataan 20 Mei 2023 dan 12 Ogos 2025) dan tangkapan Kementerian Dalam Negeri Arab Saudi April 2025 (tiga laporan) disahkan; angka RM1,500 DIBUANG daripada suara dan kad supaya tiada harga dipaparkan (had MOTAC), hukum badal haji tidak disentuh, visual jangan tunjuk tanda harga.",
+  "lane": "C",
+  "rakaman": 3
+ },
+ {
+  "slug": "el-zahra-hadis-seribu-solat-masjid-nabawi",
+  "jenis": "ziarah",
+  "preset": "madinah",
+  "tajuk": "Satu solat, lebih baik daripada seribu",
+  "teks": "Satu solat yang lebih baik daripada seribu solat. Di mana tempatnya? Di sebuah masjid yang anda akan ziarahi. Rasulullah bersabda: satu solat di masjidku ini lebih baik daripada seribu solat di masjid lain, kecuali Masjidil Haram. Hadis riwayat Bukhari dan Muslim. Masjid itu ialah Masjid Nabawi di Madinah. Pengajarannya: di Madinah, hargai setiap waktu solat di masjid ini. Solat mana yang paling anda nantikan di sana? Follow El Zahra Travel.",
+  "kad": [
+   "Satu solat",
+   "Lebih baik daripada seribu",
+   "Masjid Nabawi, Madinah"
+  ],
+  "caption": "Rasulullah SAW bersabda: satu solat di masjidku ini lebih baik daripada seribu solat di masjid lain, kecuali Masjidil Haram. (HR Bukhari dan Muslim) Masjid itu ialah Masjid Nabawi di Madinah.\n\nSolat mana yang paling anda nantikan di sana?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#masjidnabawi #madinah #ziarahmadinah #umrah #elzahratravel",
+  "sumber": [
+   "https://sunnah.com/bukhari:1190",
+   "https://sunnah.com/muslim:1394a"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: lafaz disahkan pada Bukhari 1190 (khayr) dan Muslim 1394a (afdal), Abu Hurairah; frasa \"bukan di semua masjid, hanya di satu masjid\" digugurkan; had: tiada angka ganjaran Masjidil Haram, tiada khilaf kawasan perluasan.",
+  "lane": "D",
+  "rakaman": 4
+ },
+ {
+  "slug": "el-zahra-hadis-umrah-ke-umrah",
+  "jenis": "adab",
+  "preset": "haram",
+  "tajuk": "Di antara dua umrah",
+  "teks": "Umrah pertama, kemudian umrah kedua. Apa yang disebut hadis tentang tempoh di antara keduanya? Jawapannya ada dalam satu hadis yang sangat pendek. Rasulullah bersabda: umrah ke umrah ialah penghapus bagi apa yang ada di antara keduanya. Hadis riwayat Bukhari dan Muslim. Jadi apabila anda melihat Kaabah dan memulakan tawaf, ingat hadis ini. Pengajarannya: umrah bukan sekadar perjalanan, ia peluang memohon keampunan. Umrah kali ke berapa yang sedang anda doakan? Follow El Zahra Travel.",
+  "kad": [
+   "Umrah ke umrah",
+   "Penghapus di antara keduanya",
+   "HR Bukhari dan Muslim"
+  ],
+  "caption": "Rasulullah SAW bersabda: umrah ke umrah ialah penghapus bagi apa yang ada di antara keduanya. (HR Bukhari dan Muslim) Apabila anda melihat Kaabah dan memulakan tawaf, ingat hadis ini.\n\nUmrah kali ke berapa yang sedang anda doakan?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#umrah #kaabah #hadis #masjidilharam #elzahratravel",
+  "sumber": [
+   "https://sunnah.com/bukhari:1773",
+   "https://sunnah.com/muslim:1349"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: lafaz \"kaffarah lima baynahuma\" disahkan pada Bukhari 1773 dan Muslim 1349a; perkataan \"dosa\" dibuang dari pembukaan supaya ikut matan; had: tiada huraian jenis dosa, tiada hukum mengulang umrah.",
+  "lane": "D",
+  "rakaman": 4
+ },
+ {
+  "slug": "el-zahra-hadis-umrah-ramadan",
+  "jenis": "adab",
+  "preset": "haram",
+  "tajuk": "Umrah pada bulan Ramadan",
+  "teks": "Ada satu umrah yang disebut menyamai haji. Bila masanya? Seorang wanita Ansar tidak dapat menunaikan haji bersama Rasulullah, kerana unta keluarganya sudah digunakan. Baginda bersabda: apabila tiba Ramadan, tunaikanlah umrah, kerana umrah pada bulan Ramadan menyamai haji. Hadis riwayat Bukhari. Ulama menjelaskan: menyamai dari segi ganjaran, bukan menggantikan haji yang wajib. Rujuk mutawwif anda untuk situasi khusus. Pengajarannya: jangan putus harap apabila terlepas satu peluang. Siapa teman umrah Ramadan impian anda? Follow El Zahra Travel.",
+  "kad": [
+   "Terlepas haji",
+   "Umrah bulan Ramadan",
+   "Ganjaran, bukan pengganti haji"
+  ],
+  "caption": "Seorang wanita Ansar tidak dapat menunaikan haji bersama Rasulullah SAW. Baginda bersabda: apabila tiba Ramadan, tunaikanlah umrah, kerana umrah pada bulan Ramadan menyamai haji. (HR Bukhari) Ulama menjelaskan: menyamai dari segi ganjaran, bukan menggantikan haji yang wajib.\n\nRujuk mutawwif anda untuk situasi khusus.\n\nSiapa teman umrah Ramadan impian anda?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#umrah #ramadan #hadis #makkah #elzahratravel",
+  "sumber": [
+   "https://sunnah.com/bukhari:1782",
+   "https://sunnah.com/bukhari:1863",
+   "https://hadeethenc.com/ar/browse/hadith/2753.md",
+   "https://dorar.net/feqhia/2661",
+   "https://islamqa.info/ar/104926"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: hadis disahkan pada Bukhari 1782 dan 1863 (Ibnu Abbas) serta hadeethenc 2753 (sahih); ayat \"ganjaran, bukan pengganti haji wajib\" dikekalkan kerana disahkan pada hadeethenc dan dorar.net (ijmak, petikan Ibnu Hajar dan an-Nawawi); had: dipetik Bukhari sahaja kerana halaman Muslim 1256 gagal dibuka, tiada tarikh atau pakej.",
+  "lane": "D",
+  "rakaman": 4
+ },
+ {
+  "slug": "el-zahra-hadis-iman-kembali-ke-madinah",
+  "jenis": "ziarah",
+  "preset": "madinah",
+  "tajuk": "Iman pulang ke Madinah",
+  "teks": "Dalam satu hadis, iman diumpamakan seperti ular yang pulang ke lubangnya. Ke mana iman itu pulang? Jawapannya sebuah kota yang anda akan ziarahi. Rasulullah bersabda: sesungguhnya iman akan kembali ke Madinah, sebagaimana ular kembali ke lubangnya. Hadis riwayat Bukhari dan Muslim. Apabila anda tiba di Madinah dan melihat Masjid Nabawi, ingat hadis ini. Pengajarannya: Madinah bukan sekadar persinggahan, ia kota yang disebut bersama iman. Apa yang paling anda rindu tentang Madinah? Follow El Zahra Travel.",
+  "kad": [
+   "Iman akan kembali",
+   "Ke Madinah",
+   "HR Bukhari dan Muslim"
+  ],
+  "caption": "Rasulullah SAW bersabda: sesungguhnya iman akan kembali ke Madinah, sebagaimana ular kembali ke lubangnya. (HR Bukhari dan Muslim) Apabila anda tiba di Madinah dan melihat Masjid Nabawi, ingat hadis ini.\n\nApa yang paling anda rindu tentang Madinah?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#madinah #masjidnabawi #hadis #ziarahmadinah #elzahratravel",
+  "sumber": [
+   "https://sunnah.com/bukhari:1876",
+   "https://sunnah.com/muslim:147"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: lafaz \"inna al-iman laya'rizu ila al-Madinah\" disahkan pada Bukhari 1876 dan Muslim 147; \"kota iman\" ditukar kepada \"kota yang disebut bersama iman\"; had: tiada huraian bila atau kenapa, visual tanpa haiwan (garis cahaya sahaja).",
+  "lane": "D",
+  "rakaman": 4
+ },
+ {
+  "slug": "el-zahra-hadis-malaikat-pintu-madinah",
+  "jenis": "ziarah",
+  "preset": "madinah",
+  "tajuk": "Kota yang tidak dimasuki Dajjal",
+  "teks": "Ada sebuah kota yang tidak akan dimasuki Dajjal. Dan jemaah umrah berjalan di dalamnya setiap hari. Kota yang mana? Rasulullah bersabda: di jalan-jalan masuk ke Madinah ada malaikat. Taun dan Dajjal tidak akan memasukinya. Hadis riwayat Bukhari dan Muslim. Jadi apabila bas anda memasuki Madinah, ingat hadis ini. Pengajarannya: masuklah ke Madinah dengan hati yang tenang dan penuh hormat. Siapa yang anda mahu bawa ke Madinah? Follow El Zahra Travel.",
+  "kad": [
+   "Jalan masuk Madinah",
+   "Ada malaikat",
+   "HR Bukhari dan Muslim"
+  ],
+  "caption": "Rasulullah SAW bersabda: di jalan-jalan masuk ke Madinah ada malaikat. Taun dan Dajjal tidak akan memasukinya. (HR Bukhari dan Muslim) Apabila bas anda memasuki Madinah, ingat hadis ini.\n\nSiapa yang anda mahu bawa ke Madinah?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#madinah #hadis #ziarahmadinah #umrah #elzahratravel",
+  "sumber": [
+   "https://sunnah.com/bukhari:1880",
+   "https://sunnah.com/muslim:1379"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: lafaz \"'ala anqab al-Madinah mala'ikah, la yadkhuluha at-ta'un wa la ad-Dajjal\" disahkan pada Bukhari 1880 dan Muslim 1379; \"kota yang dijaga\" dan kad \"Dijaga malaikat\" ditukar ikut matan; had: malaikat dan Dajjal TIDAK digambarkan (termasuk siluet, sayap), taun tidak dikaitkan dengan wabak semasa, Zaid semak frame.",
+  "lane": "D",
+  "rakaman": 4
+ },
+ {
+  "slug": "el-zahra-hadis-mula-di-safa",
+  "jenis": "ziarah",
+  "preset": "masa",
+  "tajuk": "Kenapa sa'i bermula di Safa",
+  "teks": "Kenapa sa'i bermula di Safa, bukan di Marwah? Jawapannya ada pada satu ayat pendek yang dibaca Rasulullah. Ketika menghampiri Safa, Baginda membaca ayat: sesungguhnya Safa dan Marwah itu antara syiar Allah. Kemudian Baginda bersabda: aku mulakan dengan apa yang Allah mulakan. Hadis riwayat Muslim. Dalam ayat itu, Safa disebut dahulu. Rujuk mutawwif anda untuk situasi khusus. Pengajarannya: ibadah kita mengikut tertib wahyu. Anda sudah hafal ayat itu? Follow El Zahra Travel.",
+  "kad": [
+   "Safa atau Marwah?",
+   "Al-Baqarah, ayat 158",
+   "Safa disebut dahulu"
+  ],
+  "caption": "Ketika menghampiri Safa, Rasulullah SAW membaca ayat: sesungguhnya Safa dan Marwah itu antara syiar Allah (al-Baqarah: 158), lalu bersabda: aku mulakan dengan apa yang Allah mulakan. (HR Muslim) Dalam ayat itu, Safa disebut dahulu.\n\nRujuk mutawwif anda untuk situasi khusus.\n\nAnda sudah hafal ayat itu?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#sai #safamarwah #umrah #masjidilharam #elzahratravel",
+  "sumber": [
+   "https://sunnah.com/muslim:1218a",
+   "https://sunnah.com/nasai:2962"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: lafaz \"abda'u bima bada'a Allahu bihi\" selepas bacaan al-Baqarah 158 disahkan pada Muslim 1218a (Jabir), disokong Nasa'i 2962 (sahih, lafaz suruhan); had: tiada hukum sah atau batal, ayat rujuk mutawwif dikekalkan.",
+  "lane": "D",
+  "rakaman": 4
+ },
+ {
+  "slug": "el-zahra-hadis-makkah-sejak-langit-dan-bumi",
+  "jenis": "ziarah",
+  "preset": "haram",
+  "tajuk": "Sejak bila Makkah menjadi Tanah Haram",
+  "teks": "Sejak bila Makkah menjadi Tanah Haram? Jawapannya lebih awal daripada yang ramai sangka. Pada hari pembukaan Makkah, Rasulullah bersabda: sesungguhnya negeri ini telah Allah jadikan tanah haram pada hari Dia mencipta langit dan bumi, dan ia kekal haram hingga hari kiamat. Hadis riwayat Bukhari dan Muslim. Jadi apabila anda melangkah masuk ke Makkah, ingat betapa lamanya tanah ini dimuliakan. Pengajarannya: jaga adab di sini. Apa perasaan anda ketika pertama kali tiba? Follow El Zahra Travel.",
+  "kad": [
+   "Makkah, Tanah Haram",
+   "Sejak langit dan bumi",
+   "Hingga hari kiamat"
+  ],
+  "caption": "Pada hari pembukaan Makkah, Rasulullah SAW bersabda: sesungguhnya negeri ini telah Allah jadikan tanah haram pada hari Dia mencipta langit dan bumi, dan ia kekal haram hingga hari kiamat. (HR Bukhari dan Muslim)\n\nApa perasaan anda ketika pertama kali tiba di Makkah?\n\nFollow @elzahratravel untuk ilmu umrah setiap hari.\n\n#makkah #tanahharam #umrah #masjidilharam #elzahratravel",
+  "sumber": [
+   "https://sunnah.com/muslim:1353a",
+   "https://sunnah.com/bukhari:1834"
+  ],
+  "nota_semakan": "LULUS skrip Zaid 2 Jan 2027: lafaz \"harramahu Allah yawma khalaqa as-samawati wal-ard\" dan \"haram bihurmatillah ila yawm al-qiyamah\" disahkan pada Muslim 1353a dan Bukhari 1834 (Ibnu Abbas, hari Fathu Makkah); had: tiada larangan diulang (beza idea daripada el-zahra-larangan-tanah-haram), Maryam jarakkan dua video ini.",
+  "lane": "D",
+  "rakaman": 4
+ }
+]
