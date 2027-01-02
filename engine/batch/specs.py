@@ -420,3 +420,5 @@ add("tips-beg-ubat-kecil", "tips", "madinah", "Beg ubat kecil untuk umrah: 3 isi
 add("ziarah-lantai-marmar-masjidil-haram", "ziarah", "haram", "Lantai dataran tawaf: kenapa tetap sejuk", "LANTAI TAWAF: 3 FAKTA", ["Lantai tawaf ", "tetap sejuk?"], "Simpan untuk umrah anda",
     ["Marmar Thassos, dari Greece", "Memantulkan cahaya dan haba", "Tebal lebih kurang 5 sentimeter"],
     [["Kenapa lantai dataran tawaf", "tetap sejuk, walaupun", "panas terik? Tiga fakta."], ["Satu: lantainya marmar Thassos,", "dari sebuah pulau di Greece."], ["Dua: marmar ini memantulkan", "cahaya dan haba matahari."], ["Tiga: tebal setiap kepingnya", "lebih kurang lima sentimeter."], ["Jadi, bukan kerana penyaman", "udara di bawah lantai."], ["#Simpan video ini", "untuk umrah anda."]])
+
+import specs_stok0102   # stok 2 Jan 2027 (fail berasingan)

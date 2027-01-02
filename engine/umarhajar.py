@@ -2,14 +2,14 @@
 # TANPA manusia: Umar RA dan Rasulullah SAW TIDAK digambarkan dalam apa-apa bentuk (tiada susuk, bayang atau cahaya penanda); kata-kata hanya teks.
 # Hukum mengucup atau isyarat TIDAK disentuh. Cahaya pada batu dipadamkan ketika "engkau batu" (batu biasa, tidak memberi mudarat atau manfaat).
 # Orientasi (sama seperti hajarulaswad.py): +y utara, +x timur. Hajarul Aswad di sudut TIMUR Kaabah (+x, -y); pintu pada dinding +x; Hijr Ismail di sisi +y.
-# Tawaf (blok putih) LAWAN ARAH JAM: sudut BERTAMBAH dengan masa. Garisan hijau mula tawaf ialah ilustrasi.
+# Tawaf (blok putih) LAWAN ARAH JAM: sudut BERTAMBAH dengan masa.
 from ezlib import *
 random.seed(89)
 SC = [["Umar mengucup Hajarul Aswad.", "Kemudian dia berkata sesuatu", "kepada batu itu."],
       ["Batu itu di penjuru Kaabah,", "tempat tawaf anda bermula."],
       ["Kata Umar:", "aku tahu engkau batu,", "tidak memberi mudarat", "dan tidak memberi manfaat.", "Kalau bukan kerana aku melihat Rasulullah mengucupmu,", "aku tidak akan mengucupmu.", "Hadis riwayat Bukhari."],
       ["Pengajarannya:", "kita beribadah kerana mengikut Rasulullah.", "Kalau anda berdiri di situ,", "apa yang anda akan ingat?", "#Follow El Zahra Travel."]]
-S = Script(SC, os.environ.get("WORDS", "pilot-umar-dan-hajarul-aswad.json")); T1, T2, T3, T4 = S.TS
+S = Script(SC, os.environ.get("WORDS", "sirah-umar-dan-hajarul-aswad.json")); T1, T2, T3, T4 = S.TS
 t_kemudian = S.t("Kemudian"); t_penjuru = S.t("penjuru", 1); t_tempat = S.t("tempat", 1)
 t_kata = S.t("Kata", 2); t_aku = S.t("aku", 2); t_batu = S.t("batu", 2); t_mudarat = S.t("mudarat", 2); t_manfaat = S.t("manfaat", 2); t_kalau = S.t("Kalau", 2); t_rasul = S.t("Rasulullah", 2); t_tidak = S.t("aku", 2, 2); t_hadis = S.t("Hadis", 2)
 t_peng = S.t("Pengajarannya", 3); t_kita = S.t("kita", 3); t_kalau2 = S.t("Kalau", 3); t_apa = S.t("apa", 3); t_follow = S.t("Follow", 3); t_travel = S.t("Travel", 3)
@@ -41,10 +41,7 @@ def dynamic(t):
         far = max(smooth((t - T2 - 0.3) / 1.0) * (1 - smooth((t - T3 + 0.6) / 0.8)), smooth((t - t_kalau2) / 1.2))
         k = max(smooth((math.hypot(x - 4.2, y + 4.2) - 3.6) / 0.8), far)   # ruang di hadapan sudut dikosongkan ketika syot dekat (ilustrasi)
         if k > 0.04: d.box(x, y, 0.05, 0.22 * k, 0.22 * k, 0.32 * k, (248, 246, 240), rot=ang)
-    g = ease((t - t_tempat + 0.2) / 0.6) * (1 - smooth((t - T3 + 0.4) / 0.5)) + smooth((t - t_kalau2) / 0.8)   # garisan mula tawaf dari sudut Hajarul Aswad
-    if g > 0.03:
-        L = 5.6 * min(1.0, g); nx, ny = 0.7071, -0.7071; w = 0.07
-        d.quad((HX + ny * w, -HX - nx * w, 0.06), (HX - ny * w, -HX + nx * w, 0.06), (HX + nx * L - ny * w, -HX + ny * L + nx * w, 0.06), (HX + nx * L + ny * w, -HX + ny * L - nx * w, 0.06), (60, 200, 120), layer=1, ds=True, emit=True)
+    # tiada garisan lantai: garisan mula tawaf di dataran sebenar sudah dibuang (lihat video ziarah-garisan-mula-tawaf); label sahaja
     gl = (1.0 + 0.15 * math.sin(t * 3)) * (1 - 0.92 * smooth((t - t_batu + 0.1) / 0.5) * (1 - smooth((t - t_rasul) / 1.0)))
     glows.append((CORNER[0] + 0.1, CORNER[1] - 0.1, CORNER[2] + 0.15, gl))
     return d, glows

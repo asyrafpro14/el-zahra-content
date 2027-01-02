@@ -60,3 +60,10 @@
   - Idris: berhenti format lama. Maksimum 2 skrip sehari, hanya daripada senarai pilot dan peraturan pembukaan dalam strategi/kajian-kompetitor-2027-01-01.md. Zaid semak sebelum rakaman. Rakaman suara BARU ditangguh sehingga 11 Jan 2027 (link mp3 luput dalam sehari dan perlu di-attach oleh Asyraf); sementara itu siapkan skrip, semakan dan render tanpa suara, supaya satu rakaman sahaja diperlukan.
   - Maryam: setiap run catat views, skip 3 saat dan purata tontonan 5 post terakhir dalam log sebelum post.
   - Semak semula keputusan ini selepas 6 pilot ada angka. Asyraf boleh batalkan bila-bila masa.
+
+## 2027-01-02 (petang, balasan dalam sesi run pagi Idris)
+- Asyraf: "aku nak kau get ready 30 ke 40 video siap-siap. Sebab aku nak pergi umrah ni 10 hari, jangan kacau aku nanti." Jawapan kepada soalan Idris: berlepas lagi 9 jam; format campur (sirah 3D dan tempat dengan pembukaan baru, jangan kena, hadis, tiada tips penyakit); Maryam post 3 SEHARI sepanjang dia tiada; had 15,000 kredit seminggu DILEPASKAN untuk batch ini sahaja.
+- Ini mengatasi keputusan 1 Jan (1 video sehari, maksimum 2 skrip sehari, rakaman ditangguh ke 11 Jan) untuk batch ini. Peraturan pembukaan baru 1 Jan kekal.
+- Dilaksanakan dalam sesi ini: 30 skrip (28 baru + 2 pilot) ditulis Idris dan disemak Zaid sebelum rakaman (1 ditahan: lampu hijau sa'i; 1 digugurkan Idris: bendera dan slogan), 4 rakaman (15,553 kredit), Asyraf attach 4 mp3 (skrip/rakaman-2027-01-02/). Butiran: skrip/2027-01-02-stok/.
+- Jadual Maryam ditukar kepada 3 kali sehari (12:13, 17:13, 21:13). Tiada notifikasi kepada Asyraf 3 hingga 12 Jan 2027.
+- Soalan yang TIDAK dijawab Asyraf: adakah El Zahra ada lesen umrah MOTAC yang aktif. Jadi video `el-zahra-jangan-kena-semak-lesen-agensi-umrah` DITAHAN sehingga dia balik dan sahkan.

@@ -9,7 +9,7 @@ SC = [["Kenapa pintu Kaabah begitu tinggi dari lantai?", "Aisyah pernah bertanya
       ["Pintu itu tinggi dari lantai tawaf.", "Tanpa tangga,", "tiada siapa boleh masuk."],
       ["Jawapan Baginda:", "kaummu berbuat begitu", "supaya mereka boleh memasukkan sesiapa yang mereka mahu,", "dan menghalang sesiapa yang mereka mahu.", "Hadis riwayat Bukhari dan Muslim."],
       ["Ketika tawaf nanti,", "pandang pintu itu.", "Pengajarannya: bertanyalah,", "seperti Aisyah bertanya.", "Anda pernah perasan tingginya?", "#Follow El Zahra Travel."]]
-S = Script(SC, os.environ.get("WORDS", "pilot-kenapa-pintu-kaabah-tinggi.json")); T1, T2, T3, T4 = S.TS
+S = Script(SC, os.environ.get("WORDS", "kenapa-pintu-kaabah-tinggi.json")); T1, T2, T3, T4 = S.TS
 t_aisyah = S.t("Aisyah"); t_lantai = S.t("lantai", 1); t_tanpa = S.t("Tanpa", 1); t_tiada = S.t("tiada", 1)
 t_jawapan = S.t("Jawapan", 2); t_kaummu = S.t("kaummu", 2); t_masuk = S.t("memasukkan", 2); t_halang = S.t("menghalang", 2); t_hadis = S.t("Hadis", 2)
 t_pandang = S.t("pandang", 3); t_peng = S.t("Pengajarannya", 3); t_anda = S.t("Anda", 3); t_follow = S.t("Follow", 3); t_travel = S.t("Travel", 3)

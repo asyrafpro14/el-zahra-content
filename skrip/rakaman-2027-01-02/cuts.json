@@ -1,0 +1,182 @@
+{
+ "kenapa-pintu-kaabah-tinggi": {
+  "src": "a",
+  "start": -0.145,
+  "end": 35.745,
+  "pad": 0.25
+ },
+ "sirah-umar-dan-hajarul-aswad": {
+  "src": "a",
+  "start": 35.745,
+  "end": 69.025,
+  "pad": 0.25
+ },
+ "sirah-julaibib": {
+  "src": "a",
+  "start": 69.025,
+  "end": 115.105,
+  "pad": 0.25
+ },
+ "sirah-khubaib-bin-adi": {
+  "src": "a",
+  "start": 115.105,
+  "end": 153.705,
+  "pad": 0.25
+ },
+ "sirah-abu-dujanah-pedang-uhud": {
+  "src": "a",
+  "start": 153.705,
+  "end": 199.665,
+  "pad": 0.25
+ },
+ "sirah-anas-bin-an-nadr": {
+  "src": "a",
+  "start": 199.665,
+  "end": 243.665,
+  "pad": 0.25
+ },
+ "sirah-ummu-sulaim-pinjaman": {
+  "src": "a",
+  "start": 243.665,
+  "end": 292.625,
+  "pad": 0.25
+ },
+ "sirah-surat-hatib": {
+  "src": "a",
+  "start": 292.625,
+  "end": 341.28,
+  "pad": 0.25
+ },
+ "sirah-umair-bin-al-humam": {
+  "src": "b",
+  "start": -0.083,
+  "end": 47.567,
+  "pad": 0.25
+ },
+ "ziarah-multazam": {
+  "src": "b",
+  "start": 47.567,
+  "end": 82.267,
+  "pad": 0.25
+ },
+ "ziarah-syadzarwan-gelang-kiswah": {
+  "src": "b",
+  "start": 82.267,
+  "end": 113.047,
+  "pad": 0.25
+ },
+ "ziarah-garisan-mula-tawaf": {
+  "src": "b",
+  "start": 113.047,
+  "end": 145.767,
+  "pad": 0.25
+ },
+ "ziarah-menara-jam-makkah": {
+  "src": "b",
+  "start": 145.767,
+  "end": 176.047,
+  "pad": 0.25
+ },
+ "ziarah-tiang-taubat-abu-lubabah": {
+  "src": "b",
+  "start": 176.047,
+  "end": 212.367,
+  "pad": 0.25
+ },
+ "ziarah-mihrab-masjid-nabawi": {
+  "src": "b",
+  "start": 212.367,
+  "end": 246.287,
+  "pad": 0.25
+ },
+ "perpustakaan-tapak-kelahiran-rasulullah": {
+  "src": "b",
+  "start": 246.287,
+  "end": 285.52,
+  "pad": 0.25
+ },
+ "jangan-kena-visa-umrah-tamat": {
+  "src": "c",
+  "start": 0.064,
+  "end": 30.86,
+  "pad": 0.25
+ },
+ "jangan-kena-peminta-sedekah": {
+  "src": "c",
+  "start": 30.86,
+  "end": 61.72,
+  "pad": 0.25
+ },
+ "jangan-kena-tidur-di-laluan-masjidil-haram": {
+  "src": "c",
+  "start": 61.72,
+  "end": 91.32,
+  "pad": 0.25
+ },
+ "jangan-kena-kereta-sorong-bayi-mataf": {
+  "src": "c",
+  "start": 91.32,
+  "end": 121.64,
+  "pad": 0.25
+ },
+ "jangan-kena-pen-laser-dalam-beg": {
+  "src": "c",
+  "start": 121.64,
+  "end": 149.58,
+  "pad": 0.25
+ },
+ "jangan-kena-semak-lesen-agensi-umrah": {
+  "src": "c",
+  "start": 149.58,
+  "end": 184.1,
+  "pad": 0.25
+ },
+ "jangan-kena-badal-haji-murah": {
+  "src": "c",
+  "start": 184.1,
+  "end": 219.68,
+  "pad": 0.25
+ },
+ "hadis-seribu-solat-masjid-nabawi": {
+  "src": "d",
+  "start": -0.08,
+  "end": 33.49,
+  "pad": 0.25
+ },
+ "hadis-umrah-ke-umrah": {
+  "src": "d",
+  "start": 33.49,
+  "end": 69.35,
+  "pad": 0.25
+ },
+ "hadis-umrah-ramadan": {
+  "src": "d",
+  "start": 69.35,
+  "end": 109.09,
+  "pad": 0.25
+ },
+ "hadis-iman-kembali-ke-madinah": {
+  "src": "d",
+  "start": 109.09,
+  "end": 146.61,
+  "pad": 0.25
+ },
+ "hadis-malaikat-pintu-madinah": {
+  "src": "d",
+  "start": 146.61,
+  "end": 179.63,
+  "pad": 0.25
+ },
+ "hadis-mula-di-safa": {
+  "src": "d",
+  "start": 179.63,
+  "end": 218.43,
+  "pad": 0.25
+ },
+ "hadis-makkah-sejak-langit-dan-bumi": {
+  "src": "d",
+  "start": 218.43,
+  "end": 256.48,
+  "pad": 0.25
+ }
+}

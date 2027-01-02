@@ -8,6 +8,7 @@ MIZAB = SP["slug"] == "ziarah-mizab-kaabah"   # pancur kecil berwarna emas di te
 RAHMAH = SP["slug"] == "ziarah-jabal-rahmah"   # PRESET hira tanpa gua: bukit rendah di Arafah dengan sebatang tiang putih di puncak; tiada cahaya, tiada manusia
 PEMANAH = SP["slug"] == "ziarah-bukit-pemanah-uhud"   # PRESET uhud: label kedua pada bukit kecil di selatan makam syuhada (Jabal Rumat); label Jabal Uhud kekal
 KUBAH = SP["slug"] == "ziarah-kubah-hijau"   # kubah hijau lebih besar dan berlabel; makam TIDAK digambarkan atau dilabel
+JAM = SP["slug"] == "ziarah-menara-jam-makkah"   # menara jam ringkas di selatan dataran; label "Menara jam"
 MAQAM = SP["slug"] == "ziarah-maqam-ibrahim"   # bekas kecil emas di sisi TIMUR Kaabah (x positif, sisi pintu), di dalam jejari tawaf minimum 2.0; tiada tapak kaki atau susuk
 TAJUK, SC, ROWS, LESSON = SP["kad"], SP["sc"], SP["rows"], SP["lesson"]
 HOOK = [(SP["hook"][0], GOLDT), (SP["hook"][1], INK)]
@@ -46,6 +47,10 @@ def mosque(sc, wx, wy, nmin, dome):
 def build():
     sc = Scene(); terrain(sc, hgt, col, n=66, ext=84.0)
     if PRESET == "haram":
+        if JAM:   # menara jam (ilustrasi ringkas) di selatan Masjidil Haram; tiada angka pada muka jam
+            tx, ty = 0.0, -4.3; sc.box(tx, ty, 0, 2.2, 1.8, 1.8, (196, 170, 132), top=(214, 190, 150)); sc.box(tx, ty, 1.8, 1.7, 1.7, 1.4, (206, 182, 144)); sc.box(tx, ty, 3.2, 2.0, 2.0, 1.5, (60, 70, 62), top=(40, 110, 80))
+            for dx, dy, sx, sy in ((0, 1.02, 1.3, 0.05), (0, -1.02, 1.3, 0.05), (1.02, 0, 0.05, 1.3), (-1.02, 0, 0.05, 1.3)): sc.box(tx + dx, ty + dy, 3.35, sx, sy, 1.2, (250, 244, 222), emit=True)
+            sc.pyramid(tx, ty, 4.7, 0.7, 1.3, (212, 170, 70)); sc.box(tx, ty, 6.0, 0.1, 0.1, 0.5, (212, 170, 70), emit=True)
         city(sc, hgt, 0, 0, 10.5, 200, hole=3.6); sc.quad((-3.2, -3.2, 0.04), (3.2, -3.2, 0.04), (3.2, 3.2, 0.04), (-3.2, 3.2, 0.04), (236, 226, 204), layer=1, ds=True)
         sc.box(0, 0, 0, 1.5, 1.5, 1.8, (26, 24, 26), top=(40, 38, 40)); sc.box(0, 0, 1.25, 1.54, 1.54, 0.16, (212, 170, 70))
         # Hijr Ismail: tembok rendah melengkung di sisi UTARA Kaabah (y positif). Jejari luar 1.75 < jejari tawaf minimum 2.0, jadi jemaah sentiasa di LUAR Hijr.
@@ -117,6 +122,8 @@ def cam(t):
     R, Hh, Rp, Hp = RR[(k - 1) % 6], HH[(k - 1) % 6], RR[(k - 2) % 6], HH[(k - 2) % 6]
     R = lerp(Rp, R, u) if k > 1 else R; Hh = lerp(Hp, Hh, u) if k > 1 else Hh; a = -1.4 + 1.57 * VAR + (0.10 if VAR % 2 == 0 else -0.10) * t + 0.5 * (k - 1 + u - 1)
     if MOSQ: R, Hh = R * 1.5, Hh * 1.3
+    if JAM:   # kamera di sisi TIMUR memandang ke barat dari jauh, supaya menara jam (di selatan, kiri gambar) kelihatan di sisi Kaabah
+        w_ = smooth(t / 1.5) * (1 - smooth((t - TS[-1] + 0.5) / 1.2)); am = -0.12 + 0.004 * t; da = (am - a + math.pi) % (2 * math.pi) - math.pi; a = a + w_ * da; R = lerp(R, 21.0, w_); Hh = lerp(Hh, Hh * 1.5, w_)
     if MAQAM:   # blok 3 (batu itu terletak berhampiran Kaabah): kamera di sisi TIMUR supaya bekas Maqam kelihatan penuh di hadapan Kaabah dan titik label jatuh padanya
         w_ = smooth((t - TS[2]) / 1.2) * (1 - smooth((t - TS[3]) / 1.2)); am = 0.18 + 0.05 * (t - TS[2]); da = (am - a + math.pi) % (2 * math.pi) - math.pi; a = a + w_ * da; R = lerp(R, 9.5, w_); Hh = lerp(Hh, 6.0, w_)
     if MIZAB:   # blok 2 hingga 4 (tiga fakta): kamera di sisi BARAT LAUT supaya pancur dan Hijr Ismail kelihatan bersama
@@ -137,7 +144,8 @@ def overlay(base, d, t, proj):
     im = Image.new("RGBA", (960, hh), (0, 0, 0, 0)); dd = ImageDraw.Draw(im); dd.rounded_rectangle([0, 0, 959, hh - 1], 34, fill=NAVYG + (236,), outline=(201, 162, 75, 255), width=3)
     f = font("serif", 40); tw = f.getlength(TAJUK); dd.text((40, 26), TAJUK, font=font("serif", int(40 * min(1.0, 880.0 / tw))), fill=(246, 226, 170))
     for k, txt in enumerate(ROWS):
-        y = 104 + 82 * k; t0 = TS[k + 1] + 0.2; t1 = TS[k + 2] - 0.1 if k + 2 < len(TS) else 1e9; p = ease((t - t0) / 0.3)
+        y = 104 + 82 * k; t0 = ((TS[k + 1] + (TS[k + 2] if k + 2 < len(TS) else t_simpan)) / 2 if SP.get("pilot") else TS[k + 1] + 0.2);   # pilot: kad muncul di tengah babak, supaya jawapan tidak terdedah awal
+        t1 = TS[k + 2] - 0.1 if k + 2 < len(TS) else 1e9; p = ease((t - t0) / 0.3)
         if p <= 0: dd.rounded_rectangle([40, y + 8, 920, y + 66], 14, fill=(22, 74, 56, 240)); continue
         on = t >= t1; dd.rounded_rectangle([40, y + 4, 920, y + 70], 16, fill=(34, 96, 72, 244)); dd.ellipse([54, y + 10, 108, y + 64], fill=((70, 200, 140) if on else (201, 162, 75)) + (255,))
         if on: dd.line([68, y + 38, 78, y + 50, 96, y + 26], fill=NAVYG + (255,), width=6, joint="curve")
@@ -155,7 +163,7 @@ def overlay(base, d, t, proj):
 LBL = {"haram": ("Kaabah", (0, 0, 2.4)), "madinah": ("Masjid Nabawi", (0, 0, 2.4)), "quba": ("Masjid Quba", (0, 0, 2.4)), "qiblatain": ("Masjid Qiblatain", (0, 0, 2.4)), "birali": ("Masjid Aisyah (Tan'im)" if TANIM else "Bir Ali (Zulhulaifah)", (0, 0, 2.4)), "masa": ("Laluan sa'i (Mas'a)", (0, 0, 0.6)), "hira": ("Gua Hira", (GUA[0], GUA[1], GUA[2] + 0.8)), "uhud": ("Jabal Uhud", (0, 4, 15.5))}[PRESET]
 if SP.get("label"): LBL = (SP["label"], LBL[1])
 if RAHMAH: LBL = ("Jabal Rahmah", (0, 0, hgt_g(0, 0) + 2.3))   # label tempat khusus (contoh Masjid Jumu'ah guna PRESET quba)
-run(dict(S=S, tag="tb", out=os.environ.get("OUT", "tips.mp4"), build=build, dynamic=dynamic, cam=cam, env=env, overlay=overlay, fogd=0.006,
-    hook=[(0.1, HOOK, 330)], labels=[(LBL[0], None, LBL[1], 0.8, T2 - 0.2, GOLDT)] + ([("Bukit Pemanah (Jabal Rumat)", None, (-7.0, -25, 4.3), 0.8, TS[3] + 0.1, GOLDT), ("Makam syuhada Uhud", None, (UH[0] + 3.6, UH[1], 1.0), TS[3] + 0.3, t_simpan - 0.5, GOLDT)] if PEMANAH else []) + ([("Hijr Ismail", None, (0, 1.9, 0.5), 0.8, T2 - 0.2, GOLDT)] if SP["slug"] == "ziarah-hijr-ismail" else []) + ([("Maqam Ibrahim", None, (1.42, 0.25, 0.7), TS[2] + 1.3, TS[3] - 0.2, GOLDT)] if MAQAM else []) + ([("Mizab", None, (0, 1.05, 1.8), TS[1] + 1.3, TS[2] + 1.2, GOLDT), ("Hijr Ismail", None, (0, 1.75, 0.4), TS[2] + 1.6, TS[3] - 0.2, GOLDT)] if MIZAB else []), caps=[],
+run(dict(S=S, pilot=SP.get("pilot", False), tag="tb", out=os.environ.get("OUT", "tips.mp4"), build=build, dynamic=dynamic, cam=cam, env=env, overlay=overlay, fogd=0.006,
+    hook=[(-0.6 if SP.get("pilot") else 0.1, HOOK, 330)], labels=[(LBL[0], None, LBL[1], 0.8, T2 - 0.2, GOLDT)] + ([("Bukit Pemanah (Jabal Rumat)", None, (-7.0, -25, 4.3), 0.8, TS[3] + 0.1, GOLDT), ("Makam syuhada Uhud", None, (UH[0] + 3.6, UH[1], 1.0), TS[3] + 0.3, t_simpan - 0.5, GOLDT)] if PEMANAH else []) + ([("Hijr Ismail", None, (0, 1.9, 0.5), 0.8, T2 - 0.2, GOLDT)] if SP["slug"] == "ziarah-hijr-ismail" else []) + ([("Maqam Ibrahim", None, (1.42, 0.25, 0.7), TS[2] + 1.3, TS[3] - 0.2, GOLDT)] if MAQAM else []) + ([("Mizab", None, (0, 1.05, 1.8), TS[1] + 1.3, TS[2] + 1.2, GOLDT), ("Hijr Ismail", None, (0, 1.75, 0.4), TS[2] + 1.6, TS[3] - 0.2, GOLDT)] if MIZAB else []), caps=[],
     cta=(t_simpan, t_simpan + 0.8, t_simpan + 1.6), lesson=LESSON,
     events={"whoosh": list(TS[1:]), "boom": [[0.05, 0.6]], "ticks": [x + 0.2 for x in TS[1:-1]], "riser_end": T2, "shimmer": TL, "pop": [t_simpan, t_simpan + 0.8]}))
